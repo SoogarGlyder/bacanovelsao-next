@@ -1,6 +1,7 @@
 import './globals.css';
 import Script from 'next/script'; 
 import { GoogleAnalytics } from '@next/third-parties/google'; 
+import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next"; 
 import { Analytics } from "@vercel/analytics/next"; 
 import { Providers } from './providers'; 
@@ -144,6 +145,7 @@ export default async function RootLayout({ children }) {
           <FloatingSettings />
         </Providers>
         
+        <Analytics />
         <SpeedInsights />
         <Analytics /> 
         <GoogleAnalytics gaId="G-3Y3LMERW26" />
