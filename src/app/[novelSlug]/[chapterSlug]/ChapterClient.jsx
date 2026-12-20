@@ -3,9 +3,6 @@
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import Image from 'next/image';
-import parse, { domToReact } from 'html-react-parser';
-import sanitizeHtml from 'sanitize-html';
 import { useFontSize } from '@/contexts/FontSizeContext'; 
 import styles from './ChapterReadPage.module.css';
 import { useNovelList } from '@/hooks/useNovelData';
@@ -14,6 +11,7 @@ import { useGlobalContext } from '@/app/providers';
 import { saveReadingHistory } from '@/utils/readingHistory';
 import CommentSection from '@/components/CommentSection';
 import RightSidebar from '@/components/RightSidebar';
+import RichContentRenderer from '@/components/RichContentRenderer';
 
 export default function ChapterClient({
   novel, 
@@ -72,50 +70,6 @@ export default function ChapterClient({
   const wordCount = chapter.content ? chapter.content.replace(/<[^>]*>/g, '').split(/\s+/).length : 0;
   const readingTime = Math.ceil(wordCount / 200);
 
-  const options = {
-    replace: (domNode) => {
-      if (domNode.type === 'tag' && domNode.name === 'img') {
-        const { src, alt } = domNode.attribs;
-        return (
-          <div className={styles.optimizedImageWrapper}>
-            <Image 
-              src={src}
-              alt={alt || 'Ilustrasi Novel'}
-              width={0}
-              height={0}
-              sizes="(max-width: 768px) 100vw, 800px"
-              style={{ width: '100%', height: 'auto' }}
-              loading="lazy"
-              quality={85}
-            />
-          </div>
-        );
-      }
-      
-      if (domNode.attribs && domNode.attribs.class === 'chapter-image-center') {
-         return (
-             <div className={styles.imageContainer}>
-                 {domToReact(domNode.children, options)}
-             </div>
-         );
-      }
-    }
-  };
-
-  const contentWithBreaks = (chapter.content || '').replace(/\n/g, '<div style="height: 0.75em;"></div>');
-  const cleanContent = sanitizeHtml(contentWithBreaks, {
-    allowedTags: sanitizeHtml.defaults.allowedTags.concat([ 'img', 'div', 'span', 'br', 'hr' ]),
-    allowedAttributes: {
-        ...sanitizeHtml.defaults.allowedAttributes,
-        'img': ['src', 'alt', 'width', 'height', 'title'],
-        'div': ['class', 'style', 'id'],
-        'span': ['class', 'style', 'id'], 
-        'p': ['class', 'style', 'id'],
-        'a': ['href', 'target', 'id']
-    },
-    allowedSchemes: [ 'http', 'https', 'data', 'mailto' ]
-  });
-
   return (
     <div className={styles.holyGrailLayout}>
        <aside className={styles.leftSidebar}>
@@ -169,7 +123,13 @@ export default function ChapterClient({
             
             <hr className={styles.divider} />
             <div className={styles.content} style={{ fontSize: `${fontSize}px` }}>
-               {parse(cleanContent, options)}
+               <RichContentRenderer
+                 content={chapter.content}
+                 imageLoading="lazy"
+                 defaultImageAlt="Ilustrasi Novel"
+                 imageContainerClassName={styles.imageContainer}
+                 imageWrapperClassName={styles.optimizedImageWrapper}
+               />
             </div>
 
             <div className={styles.navigation}>

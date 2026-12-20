@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import { slugify } from '@/utils/slugify';
 
 export default function ArticleForm({ articleToEdit, onSaveSuccess, styles }) {
   const [formData, setFormData] = useState({
@@ -59,7 +60,7 @@ export default function ArticleForm({ articleToEdit, onSaveSuccess, styles }) {
   const handleChange = (e) => {
     const { name, value } = e.target;
     if (name === 'title' && !articleToEdit) {
-      const slug = value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)+/g, '');
+      const slug = slugify(value);
       setFormData(prev => ({ ...prev, title: value, slug }));
     } else {
       setFormData(prev => ({ ...prev, [name]: value }));

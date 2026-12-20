@@ -9,16 +9,7 @@ import styles from './Header.module.css';
 import { useGlobalContext } from '../app/providers'; 
 import NovelList from './NovelList';
 import ReadingProgressBar from '@/components/ReadingProgressBar';
-
-const seriesTabs = [
-  { id: 'main', name: 'Main' },
-  { id: 'progressive', name: 'Progressive' },
-  { id: 'ggo', name: 'Gun Gale Online' },
-  { id: 'clover', name: "Clover's Regret" },
-  { id: 'anthology', name: 'Anthology' },
-  { id: 'gourmet', name: 'Gourmet Seekers' },
-  { id: 'mystery', name: 'Mystery Labyrinth' },
-];
+import { NOVEL_SERIES } from '@/constants/series';
 
 function Header() {
   const { 
@@ -166,7 +157,7 @@ function Header() {
             onScroll={updateMask}
             style={maskStyle}
             >
-            {seriesTabs.map((tab) => {
+            {NOVEL_SERIES.map((tab) => {
               const isActiveByReading = !isOtherPage && activeSerie === tab.id;
               const isActiveByDropdown = isListOpen && dropdownSerie === tab.id;
               const showAsActive = isActiveByReading || isActiveByDropdown;

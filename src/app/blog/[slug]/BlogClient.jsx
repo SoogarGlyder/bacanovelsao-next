@@ -1,37 +1,25 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import parse, { domToReact } from 'html-react-parser';
-import sanitizeHtml from 'sanitize-html';
 import { useFontSize } from '@/contexts/FontSizeContext'; 
 import styles from './BlogPage.module.css';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import RightSidebar from '@/components/RightSidebar';
-import 'katex/dist/katex.min.css'; 
-import { BlockMath, InlineMath } from 'react-katex';
 import CommentSection from '@/components/CommentSection';
+import RichContentRenderer from '@/components/RichContentRenderer';
+import { extractHeadings } from '@/lib/sanitizeContent';
 
 export default function BlogClient({ article }) {
   const { fontSize } = useFontSize();
   const [isListVisible, setIsListVisible] = useState(false);
-  const [headings, setHeadings] = useState([]);
   const [relatedArticles, setRelatedArticles] = useState([]);
 
-  useEffect(() => {
-    if (article?.content) {
-      const regex = /<h([2-3])(.*?)>(.*?)<\/h\1>/g;
-      const matches = [];
-      let match;
-      while ((match = regex.exec(article.content)) !== null) {
-        const text = match[3].replace(/<[^>]*>/g, '');
-        const id = text.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '-');
-        matches.push({ level: match[1], text: text, id: id });
-      }
-      setHeadings(matches);
-    }
-  }, [article]);
+  const headings = useMemo(
+    () => extractHeadings(article?.content || ''),
+    [article?.content]
+  );
 
   useEffect(() => {
     const fetchRelated = async () => {
@@ -70,65 +58,6 @@ export default function BlogClient({ article }) {
 
   if (!article) return null;
 
-  const options = {
-    replace: (domNode) => {
-      if (domNode.attribs && domNode.attribs.class === 'math-block') {
-        const mathExpression = domNode.attribs['data-math'];
-        return (
-          <div style={{ overflowX: 'auto', margin: '15px 0', textAlign: 'center', padding: '10px', background: 'var(--input-bg)', borderRadius: '8px' }}>
-            <BlockMath math={mathExpression} />
-          </div>
-        );
-      }
-      if (domNode.attribs && domNode.attribs.class === 'math-inline') {
-        const mathExpression = domNode.attribs['data-math'];
-        return (
-           <span className="math-inline-wrapper" style={{ margin: '0 2px' }}>
-              <InlineMath math={mathExpression} />
-           </span>
-        );
-      }
-      if (domNode.type === 'tag' && domNode.name === 'img') {
-        const { src, alt } = domNode.attribs;
-        return (
-          <div className={styles.optimizedImageWrapper}>
-            <Image 
-              src={src}
-              alt={alt || 'Ilustrasi Blog'}
-              width={0}
-              height={0}
-              sizes="(max-width: 768px) 100vw, 800px"
-              style={{ width: '100%', height: 'auto' }}
-              loading="lazy"
-              quality={85}
-            />
-          </div>
-        );
-      }
-      if (domNode.type === 'tag' && ['h2', 'h3'].includes(domNode.name)) {
-         const text = domToReact(domNode.children).toString();
-         const id = text.toLowerCase().replace(/[^\w\s-]/g, '').replace(/\s+/g, '-');
-         if (domNode.name === 'h2') return <h2 id={id}>{domToReact(domNode.children)}</h2>;
-         if (domNode.name === 'h3') return <h3 id={id}>{domToReact(domNode.children)}</h3>;
-      }
-    }
-  };
-  
-  const contentWithBreaks = (article.content || '').replace(/\n/g, '<div style="height: 0.75em;"></div>');
-  
-  const cleanContent = sanitizeHtml(contentWithBreaks, {
-    allowedTags: sanitizeHtml.defaults.allowedTags.concat([ 
-        'img', 'div', 'span', 'br', 'hr', 'h2', 'h3', 'blockquote', 'ul', 'ol', 'li', 'b', 'strong', 'i', 'em' 
-    ]),
-    allowedAttributes: {
-        ...sanitizeHtml.defaults.allowedAttributes,
-        'img': ['src', 'alt', 'width', 'height', 'title'],
-        'h2': ['id'], 'h3': ['id'],
-        'div': ['class', 'style', 'data-math'], 
-        'span': ['class', 'style', 'data-math']
-    }
-  });
-
   const scrollToHeading = (id) => {
     const element = document.getElementById(id);
     if (element) {
@@ -153,8 +82,8 @@ export default function BlogClient({ article }) {
           {isListVisible && (
               <ul className={styles.chapterList}>
                 {headings.length > 0 ? (
-                  headings.map((head, index) => (
-                    <li key={index} style={{ paddingLeft: head.level === '3' ? '0' : '0' }}>
+                  headings.map((head) => (
+                    <li key={head.id} style={{ paddingLeft: head.level === '3' ? '0' : '0' }}>
                       <div onClick={() => scrollToHeading(head.id)} className={styles.chapterLink} title={head.text}>
                         <span>{head.text}</span>
                       </div>
@@ -182,7 +111,15 @@ export default function BlogClient({ article }) {
             <hr className={styles.divider} />
             
             <div className={styles.content} style={{ fontSize: `${fontSize}px` }}>
-               {parse(cleanContent, options)}
+               <RichContentRenderer
+                 content={article.content}
+                 imageLoading="lazy"
+                 defaultImageAlt="Ilustrasi Blog"
+                 imageContainerClassName={styles.imageContainer}
+                 imageWrapperClassName={styles.optimizedImageWrapper}
+                 enableMath={true}
+                 enableHeadingIds={true}
+               />
             </div>
 
             {relatedArticles.length > 0 && (

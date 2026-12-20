@@ -2,16 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import styles from './CategoryFilter.module.css';
-
-const seriesTabs = [
-  { id: 'main', name: 'Main' },
-  { id: 'progressive', name: 'Progressive' },
-  { id: 'ggo', name: 'Gun Gale Online' },
-  { id: 'clover', name: "Clover's Regret" },
-  { id: 'anthology', name: 'Anthology' },
-  { id: 'gourmet', name: 'Gourmet Seekers' },
-  { id: 'mystery', name: 'Mystery Labyrinth' },
-];
+import { NOVEL_SERIES } from '@/constants/series';
 
 export default function CategoryFilter({ activeTab, setActiveTab }) {
   const navRef = useRef(null);
@@ -56,7 +47,7 @@ export default function CategoryFilter({ activeTab, setActiveTab }) {
         onScroll={updateMask}
         style={maskStyle}
       >
-        {seriesTabs.map((tab) => {
+        {NOVEL_SERIES.map((tab) => {
           const isActive = activeTab === tab.id;
           return (
             <div

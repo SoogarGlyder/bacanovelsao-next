@@ -1,19 +1,10 @@
 import React, { useState, useEffect } from 'react';
-
-const seriesOptions = [
-  { id: 'main', name: 'Main (Utama)' },
-  { id: 'progressive', name: 'Progressive' },
-  { id: 'ggo', name: 'Gun Gale Online' },
-  { id: 'clover', name: "Clover's Regret" },
-  { id: 'anthology', name: 'Anthology' },
-  { id: 'gourmet', name: 'Gourmet Seekers' },
-  { id: 'mystery', name: 'Mystery Labyrinth' },
-  { id: 'alternative', name: 'Alternative' },
-];
+import { NOVEL_SERIES, DEFAULT_SERIE_ID } from '@/constants/series';
+import { slugify } from '@/utils/slugify';
 
 const initialFormState = {
   title: '',
-  serie: 'main', 
+  serie: DEFAULT_SERIE_ID, 
   synopsis: '',
   cover_image: '',
   novel_slug: '',
@@ -34,7 +25,7 @@ function NovelForm({ novelToEdit, onSaveSuccess, styles }) {
     if (novelToEdit) {
       setFormData({
         title: novelToEdit.title || '',
-        serie: novelToEdit.serie || 'main',
+        serie: novelToEdit.serie || DEFAULT_SERIE_ID,
         synopsis: novelToEdit.synopsis || '',
         cover_image: novelToEdit.cover_image || '',
         novel_slug: novelToEdit.novel_slug || '',
@@ -64,11 +55,16 @@ function NovelForm({ novelToEdit, onSaveSuccess, styles }) {
         ? `/api/novels/${formData._id}`
         : '/api/novels';
 
+    const payload = {
+      ...formData,
+      novel_slug: slugify(formData.novel_slug || formData.title),
+    };
+
     try {
       const res = await fetch(url, {
         method: method,
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(formData),
+        body: JSON.stringify(payload),
       });
 
       const data = await res.json();
@@ -119,7 +115,7 @@ function NovelForm({ novelToEdit, onSaveSuccess, styles }) {
         onChange={handleChange}
         required
       >
-        {seriesOptions.map(option => (
+        {NOVEL_SERIES.map(option => (
           <option key={option.id} value={option.id}>
             {option.name}
           </option>

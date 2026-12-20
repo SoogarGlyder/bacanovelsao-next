@@ -3,15 +3,13 @@
 import React, { useState, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
-import Image from 'next/image';
-import parse, { domToReact } from 'html-react-parser';
-import sanitizeHtml from 'sanitize-html';
 import { useFontSize } from '@/contexts/FontSizeContext'; 
 import styles from './NovelDetailPage.module.css';
 import Breadcrumbs from '../../components/Breadcrumbs';
 import { useGlobalContext } from '../providers';
 import { getReadingHistory } from '../../utils/readingHistory';
 import RightSidebar from '@/components/RightSidebar';
+import RichContentRenderer from '@/components/RichContentRenderer';
 
 export default function NovelClient({ initialNovel, initialChapters }) {
   const router = useRouter();
@@ -60,49 +58,6 @@ export default function NovelClient({ initialNovel, initialChapters }) {
   if (!novel) return null;
 
   const firstChapterSlug = allChapters.length > 0 ? allChapters[0].chapter_slug : null;
-
-  const options = {
-    replace: (domNode) => {
-      if (domNode.type === 'tag' && domNode.name === 'img') {
-        const { src, alt } = domNode.attribs;
-        return (
-          <div className={styles.optimizedImageWrapper}>
-            <Image 
-              src={src}
-              alt={alt || 'Ilustrasi Novel'}
-              width={0}
-              height={0}
-              sizes="(max-width: 768px) 100vw, 800px"
-              style={{ width: '100%', height: 'auto' }}
-              loading="eager"
-              quality={85}
-            />
-          </div>
-        );
-      }
-      
-      if (domNode.attribs && domNode.attribs.class === 'chapter-image-center') {
-         return (
-             <div className={styles.imageContainer}>
-                 {domToReact(domNode.children, options)}
-             </div>
-         );
-      }
-    }
-  };
-
-  const contentWithBreaks = (novel.synopsis || '').replace(/\n/g, '<div style="height: 0.75em;"></div>');
-  const cleanContent = sanitizeHtml(contentWithBreaks, {
-    allowedTags: sanitizeHtml.defaults.allowedTags.concat([ 'img', 'div', 'span', 'br', 'hr' ]),
-    allowedAttributes: {
-      ...sanitizeHtml.defaults.allowedAttributes,
-      'img': ['src', 'alt', 'width', 'height', 'title'],
-      'div': ['class', 'style', 'id'],
-      'span': ['class', 'style'],
-      'p': ['class', 'style']
-    },
-    allowedSchemes: [ 'http', 'https', 'data', 'mailto' ]
-    });
 
   return (
     <div className={styles.holyGrailLayout}>
@@ -158,7 +113,13 @@ export default function NovelClient({ initialNovel, initialChapters }) {
         <hr className={styles.divider} />
         
         <div className={styles.content} style={{ fontSize: `${fontSize}px` }}>
-          {parse(cleanContent, options)}
+          <RichContentRenderer
+            content={novel.synopsis}
+            imageLoading="eager"
+            defaultImageAlt="Ilustrasi Novel"
+            imageContainerClassName={styles.imageContainer}
+            imageWrapperClassName={styles.optimizedImageWrapper}
+          />
         </div>
 
         <div className={styles.navigation}>
