@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Chapter from '@/models/Chapter';
 import Novel from '@/models/Novel';
@@ -25,6 +26,17 @@ export async function POST(request) {
       { last_updated: new Date() },
       { new: true }
     );
+
+    revalidateTag('novels', { expire: 0 });
+    revalidatePath('/');
+    if (parentNovel?.novel_slug) {
+      revalidatePath(`/${parentNovel.novel_slug}`);
+      if (newChapter.chapter_slug) {
+        revalidatePath(`/${parentNovel.novel_slug}/${newChapter.chapter_slug}`);
+      }
+    }
+    revalidatePath('/[novelSlug]/[chapterSlug]', 'page');
+    revalidatePath('/sitemap.xml');
 
     // 3. 🚀 PING INDEXNOW: Mengirim URL chapter yang baru rilis ke Bing
     if (parentNovel && newChapter.chapter_slug) {

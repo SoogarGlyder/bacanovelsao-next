@@ -136,6 +136,29 @@
   justify-content: space-between;
 }
 
+.navButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color 0.25s, background-color 0.25s, color 0.25s;
+  background-color: var(--button-bg);
+  color: var(--button-text);
+}
+
+.navButton:hover {
+  background-color: var(--primary);
+  color: white;
+  font-weight: bold;
+}
+
 .disclaimer {
   font-size: 0.85rem;
   background: var(--input-bg);
@@ -197,7 +220,8 @@
   .chapterHeader h1 {
     font-size: 1.8em;
   }
-  .navigation button{
+  .navigation .navButton,
+  .navigation button {
     border-radius: 4px;
     font-size: 0.85rem;
     padding: 8px;

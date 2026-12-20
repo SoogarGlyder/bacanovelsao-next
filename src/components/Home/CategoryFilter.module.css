@@ -38,6 +38,7 @@
   font-weight: bold;
   cursor: pointer;
   white-space: nowrap;
+  text-decoration: none;
   transition: background-color 0.2s, font-size 0.2s, color 0.2s;
   background: transparent;
   border: none;

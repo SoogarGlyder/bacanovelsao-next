@@ -1,33 +1,39 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useFontSize } from '@/contexts/FontSizeContext'; 
 import styles from './ChapterReadPage.module.css';
-import { useNovelList } from '@/hooks/useNovelData';
 import Breadcrumbs from '@/components/Breadcrumbs';
 import { useGlobalContext } from '@/app/providers'; 
 import { saveReadingHistory } from '@/utils/readingHistory';
 import CommentSection from '@/components/CommentSection';
 import RightSidebar from '@/components/RightSidebar';
 import RichContentRenderer from '@/components/RichContentRenderer';
+import { useTrackView } from '@/hooks/useTrackView';
 
 export default function ChapterClient({
   novel, 
   chapter, 
   allChapters, 
   prevChapter, 
-  nextChapter 
+  nextChapter,
+  nextNovelSlug = null,
+  readingTime: initialReadingTime,
 }) {
-  const router = useRouter();
   const { setPageSerie } = useGlobalContext();
   const { fontSize } = useFontSize(); 
   const [isListVisible, setIsListVisible] = useState(false);
 
-  const novelSlug = novel.novel_slug;
-  const chapterSlug = chapter.chapter_slug;
-  const { novels: serieNovels } = useNovelList(novel.serie);
+  const novelSlug = novel?.novel_slug;
+  const chapterSlug = chapter?.chapter_slug;
+
+  useTrackView({
+    type: 'chapter',
+    chapterId: chapter?._id,
+    novelSlug,
+    chapterSlug,
+  });
 
   useEffect(() => {
     if (!window.location.hash) {
@@ -67,8 +73,22 @@ export default function ChapterClient({
   
   if (!chapter || !novel) return null;
 
-  const wordCount = chapter.content ? chapter.content.replace(/<[^>]*>/g, '').split(/\s+/).length : 0;
-  const readingTime = Math.ceil(wordCount / 200);
+  const fallbackWordCount = chapter.content
+    ? chapter.content.replace(/<[^>]*>/g, ' ').trim().split(/\s+/).filter(Boolean).length
+    : 0;
+  const readingTime =
+    typeof initialReadingTime === 'number'
+      ? initialReadingTime
+      : Math.ceil(fallbackWordCount / 200);
+
+  const prevHref = prevChapter
+    ? `/${novelSlug}/${prevChapter.chapter_slug}`
+    : `/${novelSlug}`;
+  const nextHref = nextChapter
+    ? `/${novelSlug}/${nextChapter.chapter_slug}`
+    : nextNovelSlug
+      ? `/${nextNovelSlug}`
+      : '/';
 
   return (
     <div className={styles.holyGrailLayout}>
@@ -125,6 +145,7 @@ export default function ChapterClient({
             <div className={styles.content} style={{ fontSize: `${fontSize}px` }}>
                <RichContentRenderer
                  content={chapter.content}
+                 isSanitized={true}
                  imageLoading="lazy"
                  defaultImageAlt="Ilustrasi Novel"
                  imageContainerClassName={styles.imageContainer}
@@ -133,35 +154,13 @@ export default function ChapterClient({
             </div>
 
             <div className={styles.navigation}>
-              <button 
-                onClick={() => {
-                  if (prevChapter) router.push(`/${novelSlug}/${prevChapter.chapter_slug}`);
-                  else router.push(`/${novelSlug}`);
-                }}
-              >
+              <Link href={prevHref} className={styles.navButton}>
                 {prevChapter ? '« Chapter Sebelumnya' : '« Sinopsis'}
-              </button>
+              </Link>
 
-              <button 
-                onClick={() => {
-                  if (nextChapter) {
-                    router.push(`/${novelSlug}/${nextChapter.chapter_slug}`);
-                  } else {
-                    if (serieNovels && serieNovels.length > 0) {
-                      const idx = serieNovels.findIndex(n => n.novel_slug === novelSlug);
-                      if (idx !== -1 && idx < serieNovels.length - 1) {
-                         router.push(`/${serieNovels[idx + 1].novel_slug}`);
-                      } else {
-                         router.push('/');
-                      }
-                    } else {
-                      router.push('/');
-                    }
-                  }
-                }}
-              >
+              <Link href={nextHref} className={styles.navButton}>
                 {nextChapter ? 'Chapter Selanjutnya »' : 'Novel Selanjutnya »'}
-              </button>
+              </Link>
             </div>
 
             <CommentSection 

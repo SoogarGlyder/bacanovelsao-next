@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Novel from '@/models/Novel';
 import { pingIndexNow } from '@/lib/indexnow'; // 🔥 Tambahkan import ini
@@ -66,8 +67,16 @@ export async function POST(request) {
 
     const newNovel = await Novel.create(newNovelData);
 
+    const createdSlug = newNovel.novel_slug || novel_slug;
+
+    revalidateTag('novels', { expire: 0 });
+    revalidatePath('/');
+    revalidatePath(`/${createdSlug}`);
+    revalidatePath('/[novelSlug]/[chapterSlug]', 'page');
+    revalidatePath('/sitemap.xml');
+
     // 🚀 PING INDEXNOW: Memberitahu mesin pencari bahwa ada novel baru
-    await pingIndexNow(`/${newNovel.novel_slug || novel_slug}`);
+    await pingIndexNow(`/${createdSlug}`);
 
     return NextResponse.json({ success: true, data: newNovel }, { status: 201 });
 

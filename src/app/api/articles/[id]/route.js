@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Article from '@/models/Article';
 import { pingIndexNow } from '@/lib/indexnow'; // 🔥 Import fungsi IndexNow
@@ -22,6 +23,7 @@ export async function PUT(request, { params }) {
   await dbConnect();
   try {
     const body = await request.json();
+    const existingArticle = await Article.findById(id).select('slug').lean();
     
     // Update data berdasarkan ID
     const updatedArticle = await Article.findByIdAndUpdate(id, body, {
@@ -30,6 +32,20 @@ export async function PUT(request, { params }) {
     });
 
     if (!updatedArticle) return NextResponse.json({ error: 'Not found' }, { status: 404 });
+
+    revalidateTag('articles', { expire: 0 });
+    revalidatePath('/blog');
+    if (existingArticle?.slug) {
+      revalidatePath(`/blog/${existingArticle.slug}`);
+    }
+    if (
+      updatedArticle.slug &&
+      updatedArticle.slug !== existingArticle?.slug
+    ) {
+      revalidatePath(`/blog/${updatedArticle.slug}`);
+    }
+    revalidatePath('/blog/[slug]', 'page');
+    revalidatePath('/sitemap.xml');
 
     // 🚀 PING INDEXNOW: Beritahu Bing bahwa konten artikel ini baru saja di-update!
     if (updatedArticle.slug) {
@@ -49,6 +65,14 @@ export async function DELETE(request, { params }) {
   try {
     const deletedArticle = await Article.findByIdAndDelete(id);
     if (!deletedArticle) return NextResponse.json({ error: 'Not found' }, { status: 404 });
+
+    revalidateTag('articles', { expire: 0 });
+    revalidatePath('/blog');
+    if (deletedArticle.slug) {
+      revalidatePath(`/blog/${deletedArticle.slug}`);
+    }
+    revalidatePath('/blog/[slug]', 'page');
+    revalidatePath('/sitemap.xml');
 
     // 🚀 PING INDEXNOW: Beritahu Bing untuk segera menghapus URL ini dari hasil pencarian (mencegah 404)
     if (deletedArticle.slug) {

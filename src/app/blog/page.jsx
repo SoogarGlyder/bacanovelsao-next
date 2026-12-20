@@ -1,80 +1,64 @@
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import Script from 'next/script';
 import styles from './Blog.module.css';
-import dbConnect from '@/lib/dbConnect';
-import Article from '@/models/Article';
+import { getPublicArticles } from '@/services/articleService';
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_ORG_NAME, SITE_URL } from '@/constants/site';
 
-export const dynamic = 'force-dynamic'; 
+export const revalidate = 3600;
+
 export const metadata = {
-  title: 'Blog & Artikel | linkstart.id',
+  title: `Blog & Artikel | ${SITE_NAME}`,
   description: 'Update berita terbaru, panduan, pembahasan mendalam, dan teori menarik seputar dunia novel Sword Art Online dan Underworld hanya di linkstart.id.',
   alternates: {
-    canonical: '/blog', 
+    canonical: '/blog',
   },
   openGraph: {
-    title: 'Blog & Artikel', 
+    title: 'Blog & Artikel',
     description: 'Update berita terbaru, panduan, pembahasan mendalam, dan teori menarik seputar dunia novel Sword Art Online dan Underworld hanya di linkstart.id.',
     url: '/blog',
-    siteName: 'linkstart.id',
+    siteName: SITE_NAME,
     locale: 'id_ID',
     type: 'website',
     images: [
       {
-        url: '/social-cover.png',
+        url: DEFAULT_OG_IMAGE,
         width: 1200,
         height: 630,
-        alt: 'Blog Link Start ID',
+        alt: `Blog ${SITE_ORG_NAME}`,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Blog & Artikel | linkstart.id',
+    title: `Blog & Artikel | ${SITE_NAME}`,
     description: 'Update berita terbaru, panduan, pembahasan mendalam, dan teori menarik seputar dunia novel Sword Art Online dan Underworld hanya di linkstart.id.',
-    images: ['/social-cover.png'],
+    images: [DEFAULT_OG_IMAGE],
   },
 };
 
-async function getArticles() {
-  await dbConnect();
-  const articles = await Article.find({})
-    .select('title slug date image tags excerpt createdAt updatedAt')
-    .sort({ createdAt: -1 })
-    .lean();
-  
-  return articles.map(doc => ({
-    ...doc,
-    _id: doc._id.toString(),
-    createdAt: doc.createdAt?.toISOString(),
-    updatedAt: doc.updatedAt?.toISOString(),
-  }));
-}
-
 export default async function ArticleListPage() {
-  const articles = await getArticles();
+  const articles = await getPublicArticles();
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'Blog & Artikel Link Start ID',
+    name: `Blog & Artikel ${SITE_ORG_NAME}`,
     description: 'Kumpulan artikel dan berita terbaru seputar Sword Art Online.',
-    url: 'https://www.linkstart.id/blog',
+    url: `${SITE_URL}/blog`,
     mainEntity: {
       '@type': 'ItemList',
       itemListElement: articles.map((article, index) => ({
         '@type': 'ListItem',
         position: index + 1,
-        url: `https://www.linkstart.id/blog/${article.slug}`,
-        name: article.title
-      }))
-    }
+        url: `${SITE_URL}/blog/${article.slug}`,
+        name: article.title,
+      })),
+    },
   };
 
   return (
     <div className={styles.container}>
-      <Script
-        id="json-ld-blog"
+      <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
@@ -93,17 +77,17 @@ export default async function ArticleListPage() {
       ) : (
         <div className={styles.grid}>
           {articles.map((article) => {
-            const displayImage = article.image || '/social-cover.png'; 
-            
+            const displayImage = article.image || DEFAULT_OG_IMAGE;
+
             return (
               <Link href={`/blog/${article.slug}`} key={article._id} className={styles.card}>
                 <div className={styles.imageWrapper}>
-                  <Image 
-                    src={displayImage} 
-                    alt={article.title} 
-                    fill 
+                  <Image
+                    src={displayImage}
+                    alt={article.title}
+                    fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                    style={{ objectFit: 'cover' }} 
+                    style={{ objectFit: 'cover' }}
                     className={styles.cardImage}
                   />
                 </div>

@@ -10,38 +10,25 @@ import RightSidebar from '@/components/RightSidebar';
 import CommentSection from '@/components/CommentSection';
 import RichContentRenderer from '@/components/RichContentRenderer';
 import { extractHeadings } from '@/lib/sanitizeContent';
+import { useTrackView } from '@/hooks/useTrackView';
 
-export default function BlogClient({ article }) {
+export default function BlogClient({
+  article,
+  relatedArticles = [],
+  headings: initialHeadings,
+}) {
   const { fontSize } = useFontSize();
   const [isListVisible, setIsListVisible] = useState(false);
-  const [relatedArticles, setRelatedArticles] = useState([]);
+
+  useTrackView({ type: 'article', slug: article?.slug });
 
   const headings = useMemo(
-    () => extractHeadings(article?.content || ''),
-    [article?.content]
+    () =>
+      Array.isArray(initialHeadings)
+        ? initialHeadings
+        : extractHeadings(article?.content || '', { isSanitized: true }),
+    [initialHeadings, article?.content]
   );
-
-  useEffect(() => {
-    const fetchRelated = async () => {
-        try {
-            const res = await fetch('/api/articles');
-            const data = await res.json();
-            
-            if (res.ok && Array.isArray(data)) {
-                const filtered = data
-                    .filter(item => item.slug !== article.slug)
-                    .slice(0, 3); // Ambil 3 saja
-                setRelatedArticles(filtered);
-            }
-        } catch (error) {
-            console.error("Gagal memuat artikel terkait:", error);
-        }
-    };
-
-    if (article?.slug) {
-        fetchRelated();
-    }
-  }, [article]);
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -113,6 +100,7 @@ export default function BlogClient({ article }) {
             <div className={styles.content} style={{ fontSize: `${fontSize}px` }}>
                <RichContentRenderer
                  content={article.content}
+                 isSanitized={true}
                  imageLoading="lazy"
                  defaultImageAlt="Ilustrasi Blog"
                  imageContainerClassName={styles.imageContainer}

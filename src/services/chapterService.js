@@ -1,4 +1,5 @@
 import { cache } from 'react';
+import mongoose from 'mongoose';
 import dbConnect from '@/lib/dbConnect';
 import Chapter from '@/models/Chapter';
 import Novel from '@/models/Novel';
@@ -228,20 +229,21 @@ export async function deleteChapter(chapterId) {
 export async function incrementChapterViews({ chapterId, novelSlug, chapterSlug } = {}) {
   await dbConnect();
 
-  if (chapterId) {
+  if (chapterId && mongoose.Types.ObjectId.isValid(chapterId)) {
     const updated = await Chapter.findByIdAndUpdate(
       chapterId,
       { $inc: { views: 1 } },
-      { new: true }
+      { new: true, strict: false }
     )
       .select('_id views')
       .lean();
 
-    if (!updated) return null;
-    return {
-      _id: updated._id.toString(),
-      views: updated.views ?? 0,
-    };
+    if (updated) {
+      return {
+        _id: updated._id.toString(),
+        views: updated.views ?? 0,
+      };
+    }
   }
 
   if (novelSlug && chapterSlug) {
@@ -254,7 +256,7 @@ export async function incrementChapterViews({ chapterId, novelSlug, chapterSlug 
     const updated = await Chapter.findOneAndUpdate(
       { novel: novel._id, chapter_slug: chapterSlug },
       { $inc: { views: 1 } },
-      { new: true }
+      { new: true, strict: false }
     )
       .select('_id views')
       .lean();

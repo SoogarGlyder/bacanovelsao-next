@@ -1,4 +1,5 @@
 import { cache } from 'react';
+import { unstable_cache } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Novel from '@/models/Novel';
 import Chapter from '@/models/Chapter';
@@ -34,10 +35,17 @@ export async function getNovels({ serie, fields } = {}) {
   return novels.map(serializeNovel);
 }
 
+const getCachedCatalogNovels = unstable_cache(
+  async () =>
+    getNovels({
+      fields: 'title novel_slug serie cover_image last_updated',
+    }),
+  ['catalog-novels'],
+  { revalidate: 3600, tags: ['novels'] }
+);
+
 export async function getCatalogNovels() {
-  return getNovels({
-    fields: 'title novel_slug serie cover_image last_updated',
-  });
+  return getCachedCatalogNovels();
 }
 
 export const getNovelBySlug = cache(async (novelSlug) => {

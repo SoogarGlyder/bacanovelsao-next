@@ -1,44 +1,45 @@
-import dbConnect from '@/lib/dbConnect';
-import Novel from '@/models/Novel';
-import Chapter from '@/models/Chapter';
+import { notFound } from 'next/navigation';
+import { getChapterReadData } from '@/services/chapterService';
+import { getNovelBySlug } from '@/services/novelService';
+import { sanitizeContent } from '@/lib/sanitizeContent';
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_URL } from '@/constants/site';
 import { stripHtml } from '@/utils/stringUtils';
 import ChapterClient from './ChapterClient';
-import { notFound } from 'next/navigation';
-import Script from 'next/script';
+
+export const revalidate = 3600;
+export const dynamicParams = true;
+
+export async function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({ params }) {
   try {
     const { novelSlug, chapterSlug } = await params;
-    await dbConnect();
+    const data = await getChapterReadData(novelSlug, chapterSlug);
 
-    const novel = await Novel.findOne({ novel_slug: novelSlug })
-      .select('title cover_image')
-      .lean();
-    
-    if (!novel) {
-      return { title: 'Novel Tidak Ditemukan | linkstart.id' };
+    if (!data) {
+      const novel = await getNovelBySlug(novelSlug);
+      if (!novel) {
+        return { title: `Novel Tidak Ditemukan | ${SITE_NAME}` };
+      }
+      return {
+        title: `Chapter Tidak Ditemukan | ${novel.title} | ${SITE_NAME}`,
+      };
     }
 
-    const chapter = await Chapter.findOne({ 
-        novel: novel._id, 
-        chapter_slug: chapterSlug 
-    }).select('title content').lean();
-
-    if (!chapter) {
-      return { title: `Chapter Tidak Ditemukan | ${novel.title} | linkstart.id` };
-    }
-
+    const { novel, chapter } = data;
     const rawContent = chapter.content || `Baca ${novel.title} ${chapter.title}`;
     const descPreview = stripHtml(rawContent).substring(0, 160);
-    const ogImage = novel.cover_image || '/social-cover.png';
+    const ogImage = novel.cover_image || DEFAULT_OG_IMAGE;
     const currentUrl = `/${novelSlug}/${chapterSlug}`;
 
     return {
-      title: `${chapter.title} | ${novel.title} | linkstart.id`,
+      title: `${chapter.title} | ${novel.title} | ${SITE_NAME}`,
       description: descPreview,
-      
+
       alternates: {
-        canonical: currentUrl, 
+        canonical: currentUrl,
       },
 
       openGraph: {
@@ -46,7 +47,7 @@ export async function generateMetadata({ params }) {
         description: descPreview,
         url: currentUrl,
         type: 'article',
-        siteName: 'linkstart.id',
+        siteName: SITE_NAME,
         images: [
           {
             url: ogImage,
@@ -58,16 +59,15 @@ export async function generateMetadata({ params }) {
       },
       twitter: {
         card: 'summary_large_image',
-        title: `${chapter.title} | ${novel.title} | linkstart.id`,
+        title: `${chapter.title} | ${novel.title} | ${SITE_NAME}`,
         description: descPreview,
         images: [ogImage],
       },
     };
-
   } catch (error) {
-    console.error("Metadata Error:", error);
+    console.error('Metadata Error:', error);
     return {
-      title: 'linkstart.id',
+      title: SITE_NAME,
       description: 'Baca Novel Sword Art Online Bahasa Indonesia Lengkap.',
     };
   }
@@ -75,48 +75,23 @@ export async function generateMetadata({ params }) {
 
 export default async function Page({ params }) {
   const { novelSlug, chapterSlug } = await params;
-  
-  await dbConnect();
+  const data = await getChapterReadData(novelSlug, chapterSlug);
 
-  const novel = await Novel.findOne({ novel_slug: novelSlug }).lean();
-  if (!novel) notFound();
+  if (!data) {
+    notFound();
+  }
 
-  const currentChapter = await Chapter.findOneAndUpdate(
-    { novel: novel._id, chapter_slug: chapterSlug },
-    { $inc: { views: 1 } },
-    { new: true }
-  ).lean();
+  const { novel, chapter, allChapters, prevChapter, nextChapter, nextNovel } =
+    data;
 
-  if (!currentChapter) notFound();
+  const plainText = stripHtml(chapter.content || '').trim();
+  const wordCount = plainText ? plainText.split(/\s+/).length : 0;
+  const readingTime = Math.ceil(wordCount / 200);
 
-  const allChapters = await Chapter.find({ novel: novel._id })
-    .select('title chapter_slug chapter_number')
-    .sort({ chapter_number: 1 })
-    .lean();
-
-  const currentIndex = allChapters.findIndex(c => c.chapter_slug === chapterSlug);
-  const prevChapter = currentIndex > 0 ? allChapters[currentIndex - 1] : null;
-  const nextChapter = currentIndex < allChapters.length - 1 ? allChapters[currentIndex + 1] : null;
-
-  const serialize = (obj) => {
-    if (!obj) return null;
-    return {
-      ...obj,
-      _id: obj._id.toString(),
-      createdAt: obj.createdAt?.toISOString(),
-      updatedAt: obj.updatedAt?.toISOString(),
-      novel: obj.novel ? obj.novel.toString() : null,
-    };
+  const sanitizedChapter = {
+    ...chapter,
+    content: sanitizeContent(chapter.content || ''),
   };
-
-  const serializedNovel = serialize(novel);
-  const serializedCurrentChapter = serialize(currentChapter);
-  const serializedAllChapters = allChapters.map(c => ({
-    ...c,
-    _id: c._id.toString(), 
-  }));
-  const serializedPrev = serialize(prevChapter);
-  const serializedNext = serialize(nextChapter);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -126,21 +101,21 @@ export default async function Page({ params }) {
         '@type': 'ListItem',
         position: 1,
         name: 'Beranda',
-        item: 'https://www.linkstart.id'
+        item: SITE_URL,
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: novel.title,
-        item: `https://www.linkstart.id/${novelSlug}`
+        item: `${SITE_URL}/${novelSlug}`,
       },
       {
         '@type': 'ListItem',
         position: 3,
-        name: currentChapter.title,
-        item: `https://www.linkstart.id/${novelSlug}/${chapterSlug}`
-      }
-    ]
+        name: chapter.title,
+        item: `${SITE_URL}/${novelSlug}/${chapterSlug}`,
+      },
+    ],
   };
 
   return (
@@ -150,12 +125,14 @@ export default async function Page({ params }) {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <ChapterClient 
-        novel={serializedNovel}
-        chapter={serializedCurrentChapter}
-        allChapters={serializedAllChapters}
-        prevChapter={serializedPrev}
-        nextChapter={serializedNext}
+      <ChapterClient
+        novel={novel}
+        chapter={sanitizedChapter}
+        allChapters={allChapters}
+        prevChapter={prevChapter}
+        nextChapter={nextChapter}
+        nextNovelSlug={nextNovel?.novel_slug || null}
+        readingTime={readingTime}
       />
     </>
   );

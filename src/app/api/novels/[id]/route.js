@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Novel from '@/models/Novel';
 import Chapter from '@/models/Chapter';
@@ -12,6 +13,7 @@ export async function PUT(request, { params }) {
     await dbConnect();
     
     const body = await request.json();
+    const existingNovel = await Novel.findById(id).select('novel_slug').lean();
 
     const updatedNovel = await Novel.findByIdAndUpdate(id, body, {
       new: true,
@@ -24,6 +26,20 @@ export async function PUT(request, { params }) {
         { status: 404 }
       );
     }
+
+    revalidateTag('novels', { expire: 0 });
+    revalidatePath('/');
+    if (existingNovel?.novel_slug) {
+      revalidatePath(`/${existingNovel.novel_slug}`);
+    }
+    if (
+      updatedNovel.novel_slug &&
+      updatedNovel.novel_slug !== existingNovel?.novel_slug
+    ) {
+      revalidatePath(`/${updatedNovel.novel_slug}`);
+    }
+    revalidatePath('/[novelSlug]/[chapterSlug]', 'page');
+    revalidatePath('/sitemap.xml');
 
     if (updatedNovel.novel_slug) {
       await pingIndexNow(`/${updatedNovel.novel_slug}`);
@@ -54,6 +70,14 @@ export async function DELETE(request, { params }) {
     }
 
     await Chapter.deleteMany({ novel: id });
+
+    revalidateTag('novels', { expire: 0 });
+    revalidatePath('/');
+    if (deletedNovel.novel_slug) {
+      revalidatePath(`/${deletedNovel.novel_slug}`);
+    }
+    revalidatePath('/[novelSlug]/[chapterSlug]', 'page');
+    revalidatePath('/sitemap.xml');
 
     if (deletedNovel.novel_slug) {
       await pingIndexNow(`/${deletedNovel.novel_slug}`);

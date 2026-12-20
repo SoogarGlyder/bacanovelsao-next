@@ -1,42 +1,46 @@
-import dbConnect from '@/lib/dbConnect';
-import Novel from '@/models/Novel';
-import Chapter from '@/models/Chapter';
+import { notFound } from 'next/navigation';
+import { getNovelBySlug, getNovelWithChapters } from '@/services/novelService';
+import { sanitizeContent } from '@/lib/sanitizeContent';
+import { DEFAULT_OG_IMAGE, SITE_NAME } from '@/constants/site';
 import { stripHtml } from '@/utils/stringUtils';
 import NovelClient from './NovelClient';
-import { notFound } from 'next/navigation';
+
+export const revalidate = 3600;
+export const dynamicParams = true;
+
+export async function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({ params }) {
   const { novelSlug } = await params;
-  await dbConnect();
-  
-  const novel = await Novel.findOne({ novel_slug: novelSlug })
-    .select('title synopsis cover_image')
-    .lean();
+  const novel = await getNovelBySlug(novelSlug);
 
   if (!novel) {
     return {
-      title: 'Novel Tidak Ditemukan | linkstart.id',
+      title: `Novel Tidak Ditemukan | ${SITE_NAME}`,
       description: 'Halaman yang Anda cari tidak tersedia.',
     };
   }
 
-  const rawDesc = novel.synopsis || `Baca novel ${novel.title} Bahasa Indonesia di LinkStart ID.`;
+  const rawDesc =
+    novel.synopsis || `Baca novel ${novel.title} Bahasa Indonesia di LinkStart ID.`;
   const cleanDescription = stripHtml(rawDesc).substring(0, 160);
-  const ogImage = novel.cover_image || '/social-cover.png';
+  const ogImage = novel.cover_image || DEFAULT_OG_IMAGE;
 
   return {
-    title: `${novel.title} | linkstart.id`,
+    title: `${novel.title} | ${SITE_NAME}`,
     description: cleanDescription,
-    
+
     alternates: {
-      canonical: `/${novelSlug}`, 
+      canonical: `/${novelSlug}`,
     },
 
     openGraph: {
       title: novel.title,
       description: cleanDescription,
       url: `/${novelSlug}`,
-      siteName: 'linkstart.id',
+      siteName: SITE_NAME,
       images: [
         {
           url: ogImage,
@@ -48,7 +52,7 @@ export async function generateMetadata({ params }) {
     },
     twitter: {
       card: 'summary_large_image',
-      title: `${novel.title} | linkstart.id`,
+      title: `${novel.title} | ${SITE_NAME}`,
       description: cleanDescription,
       images: [ogImage],
     },
@@ -57,34 +61,21 @@ export async function generateMetadata({ params }) {
 
 export default async function Page({ params }) {
   const { novelSlug } = await params;
-  await dbConnect();
+  const data = await getNovelWithChapters(novelSlug);
 
-  const novel = await Novel.findOneAndUpdate(
-    { novel_slug: novelSlug },
-    { $inc: { views: 1 } },
-    { new: true }
-  ).lean();
-
-  if (!novel) {
+  if (!data) {
     notFound();
   }
 
-  const chapters = await Chapter.find({ novel: novel._id })
-    .select('title chapter_slug chapter_number') 
-    .sort({ chapter_number: 1 }) 
-    .lean();
-
-  const serializedNovel = {
-    ...novel,
-    _id: novel._id.toString(),
-    createdAt: novel.createdAt?.toISOString(),
-    updatedAt: novel.updatedAt?.toISOString(),
+  const sanitizedNovel = {
+    ...data.novel,
+    synopsis: sanitizeContent(data.novel.synopsis || ''),
   };
 
-  const serializedChapters = chapters.map(chapter => ({
-    ...chapter,
-    _id: chapter._id.toString(),
-  }));
-
-  return <NovelClient initialNovel={serializedNovel} initialChapters={serializedChapters} />;
+  return (
+    <NovelClient
+      initialNovel={sanitizedNovel}
+      initialChapters={data.chapters}
+    />
+  );
 }

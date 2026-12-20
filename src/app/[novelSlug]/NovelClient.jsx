@@ -1,7 +1,6 @@
 'use client'; 
 
 import React, { useState, useEffect } from 'react';
-import { useRouter } from 'next/navigation';
 import Link from 'next/link';
 import { useFontSize } from '@/contexts/FontSizeContext'; 
 import styles from './NovelDetailPage.module.css';
@@ -10,9 +9,9 @@ import { useGlobalContext } from '../providers';
 import { getReadingHistory } from '../../utils/readingHistory';
 import RightSidebar from '@/components/RightSidebar';
 import RichContentRenderer from '@/components/RichContentRenderer';
+import { useTrackView } from '@/hooks/useTrackView';
 
 export default function NovelClient({ initialNovel, initialChapters }) {
-  const router = useRouter();
   const { setPageSerie, setDropdownSerie, setIsListOpen } = useGlobalContext();
   const { fontSize } = useFontSize();
   const [isListVisible, setIsListVisible] = useState(false);
@@ -20,7 +19,9 @@ export default function NovelClient({ initialNovel, initialChapters }) {
 
   const novel = initialNovel;
   const allChapters = initialChapters || [];
-  const novelSlug = novel.novel_slug;
+  const novelSlug = novel?.novel_slug;
+
+  useTrackView({ type: 'novel', novelSlug });
 
   useEffect(() => {
     if (typeof window !== 'undefined') {
@@ -115,6 +116,7 @@ export default function NovelClient({ initialNovel, initialChapters }) {
         <div className={styles.content} style={{ fontSize: `${fontSize}px` }}>
           <RichContentRenderer
             content={novel.synopsis}
+            isSanitized={true}
             imageLoading="eager"
             defaultImageAlt="Ilustrasi Novel"
             imageContainerClassName={styles.imageContainer}
@@ -140,12 +142,12 @@ export default function NovelClient({ initialNovel, initialChapters }) {
           )}
           
           {firstChapterSlug && (
-             <button 
-               onClick={() => router.push(`/${novelSlug}/${firstChapterSlug}`)}
-               className={styles.navButton} 
-             >
-               Chapter Pertama &raquo;
-             </button>
+            <Link
+              href={`/${novelSlug}/${firstChapterSlug}`}
+              className={styles.navButton}
+            >
+              Chapter Pertama &raquo;
+            </Link>
           )}
         </div>
 

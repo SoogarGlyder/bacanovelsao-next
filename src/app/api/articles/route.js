@@ -1,4 +1,5 @@
 import { NextResponse } from 'next/server';
+import { revalidatePath, revalidateTag } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Article from '@/models/Article';
 import { pingIndexNow } from '@/lib/indexnow'; // 🔥 Import fungsi IndexNow
@@ -13,6 +14,14 @@ export async function POST(request) {
     }
 
     const newArticle = await Article.create(body);
+
+    revalidateTag('articles', { expire: 0 });
+    revalidatePath('/blog');
+    if (newArticle.slug) {
+      revalidatePath(`/blog/${newArticle.slug}`);
+    }
+    revalidatePath('/blog/[slug]', 'page');
+    revalidatePath('/sitemap.xml');
 
     // 🚀 PING INDEXNOW: Memberitahu Bing bahwa ada Artikel Blog baru
     if (newArticle.slug) {

@@ -1,4 +1,5 @@
 import { cache } from 'react';
+import { unstable_cache } from 'next/cache';
 import dbConnect from '@/lib/dbConnect';
 import Article from '@/models/Article';
 
@@ -37,6 +38,16 @@ export async function getArticles({ includeContent = false, limit } = {}) {
   return articles.map(serializeArticle);
 }
 
+const getCachedPublicArticles = unstable_cache(
+  async () => getArticles({ includeContent: false }),
+  ['public-articles-list'],
+  { revalidate: 3600, tags: ['articles'] }
+);
+
+export async function getPublicArticles() {
+  return getCachedPublicArticles();
+}
+
 export const getArticleBySlug = cache(async (slug) => {
   if (!slug) return null;
 
@@ -45,17 +56,25 @@ export const getArticleBySlug = cache(async (slug) => {
   return serializeArticle(article);
 });
 
+const getCachedRelatedArticles = unstable_cache(
+  async (excludeSlug, limit) => {
+    await dbConnect();
+
+    const filter = excludeSlug ? { slug: { $ne: excludeSlug } } : {};
+    const articles = await Article.find(filter)
+      .select('title slug date image tags excerpt createdAt')
+      .sort({ createdAt: -1 })
+      .limit(limit)
+      .lean();
+
+    return articles.map(serializeArticle);
+  },
+  ['related-articles'],
+  { revalidate: 3600, tags: ['articles'] }
+);
+
 export async function getRelatedArticles(excludeSlug, limit = 3) {
-  await dbConnect();
-
-  const filter = excludeSlug ? { slug: { $ne: excludeSlug } } : {};
-  const articles = await Article.find(filter)
-    .select('title slug date image tags excerpt createdAt')
-    .sort({ createdAt: -1 })
-    .limit(limit)
-    .lean();
-
-  return articles.map(serializeArticle);
+  return getCachedRelatedArticles(excludeSlug || '', limit);
 }
 
 export async function getArticleById(id) {

@@ -1,34 +1,27 @@
 import React from 'react';
 import { notFound } from 'next/navigation';
-import dbConnect from '@/lib/dbConnect'; 
-import Article from '@/models/Article';   
-import BlogClient from './BlogClient';    
-import Script from 'next/script';
+import { getArticleBySlug, getRelatedArticles } from '@/services/articleService';
+import { sanitizeContent, extractHeadings } from '@/lib/sanitizeContent';
+import { DEFAULT_OG_IMAGE, SITE_NAME, SITE_ORG_NAME, SITE_URL } from '@/constants/site';
+import BlogClient from './BlogClient';
 
-async function getArticleData(slug) {
-  await dbConnect();
-  const article = await Article.findOne({ slug }).lean();
-  
-  if (!article) return null;
+export const revalidate = 3600;
+export const dynamicParams = true;
 
-  return {
-    ...article,
-    _id: article._id.toString(),
-    createdAt: article.createdAt?.toISOString(),
-    updatedAt: article.updatedAt?.toISOString(),
-  };
+export async function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;
-  const article = await getArticleData(slug);
+  const article = await getArticleBySlug(slug);
 
-  if (!article) return { title: 'Artikel Tidak Ditemukan | linkstart.id' };
+  if (!article) return { title: `Artikel Tidak Ditemukan | ${SITE_NAME}` };
 
-  const ogImage = article.image || '/social-cover.png';
-  
+  const ogImage = article.image || DEFAULT_OG_IMAGE;
+
   return {
-    title: `${article.title} | linkstart.id`, 
+    title: `${article.title} | ${SITE_NAME}`,
     description: article.excerpt,
     alternates: {
       canonical: `/blog/${slug}`,
@@ -38,11 +31,11 @@ export async function generateMetadata({ params }) {
       title: article.title,
       description: article.excerpt,
       url: `/blog/${slug}`,
-      siteName: 'linkstart.id', 
+      siteName: SITE_NAME,
       locale: 'id_ID',
       type: 'article',
       publishedTime: article.createdAt,
-      authors: ['Link Start ID'],
+      authors: [SITE_ORG_NAME],
       images: [
         {
           url: ogImage,
@@ -55,7 +48,7 @@ export async function generateMetadata({ params }) {
 
     twitter: {
       card: 'summary_large_image',
-      title: `${article.title} | linkstart.id`,
+      title: `${article.title} | ${SITE_NAME}`,
       description: article.excerpt,
       images: [ogImage],
     },
@@ -64,20 +57,18 @@ export async function generateMetadata({ params }) {
 
 export default async function ArticleDetailPage({ params }) {
   const { slug } = await params;
-  await dbConnect();
-  
-  const articleRaw = await Article.findOneAndUpdate(
-    { slug },
-    { $inc: { views: 1 } },
-    { new: true } 
-  ).lean();
+  const [article, relatedArticles] = await Promise.all([
+    getArticleBySlug(slug),
+    getRelatedArticles(slug, 3),
+  ]);
 
-  if (!articleRaw) return notFound();
-  const article = {
-    ...articleRaw,
-    _id: articleRaw._id.toString(),
-    createdAt: articleRaw.createdAt?.toISOString(),
-    updatedAt: articleRaw.updatedAt?.toISOString(),
+  if (!article) return notFound();
+
+  const sanitizedContent = sanitizeContent(article.content || '');
+  const headings = extractHeadings(sanitizedContent, { isSanitized: true });
+  const sanitizedArticle = {
+    ...article,
+    content: sanitizedContent,
   };
 
   const jsonLd = {
@@ -85,22 +76,22 @@ export default async function ArticleDetailPage({ params }) {
     '@type': 'BlogPosting',
     headline: article.title,
     description: article.excerpt,
-    image: article.image ? [article.image] : ['https://www.linkstart.id/social-cover.png'],
+    image: article.image ? [article.image] : [`${SITE_URL}${DEFAULT_OG_IMAGE}`],
     datePublished: article.createdAt,
     dateModified: article.updatedAt || article.createdAt,
     author: {
       '@type': 'Organization',
-      name: 'Link Start ID',
-      url: 'https://www.linkstart.id'
+      name: SITE_ORG_NAME,
+      url: SITE_URL,
     },
     publisher: {
       '@type': 'Organization',
-      name: 'Link Start ID',
+      name: SITE_ORG_NAME,
       logo: {
         '@type': 'ImageObject',
-        url: 'https://www.linkstart.id/icon-512.png'
-      }
-    }
+        url: `${SITE_URL}/icon-512.png`,
+      },
+    },
   };
 
   return (
@@ -109,7 +100,11 @@ export default async function ArticleDetailPage({ params }) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-      <BlogClient article={article} />
+      <BlogClient
+        article={sanitizedArticle}
+        relatedArticles={relatedArticles}
+        headings={headings}
+      />
     </>
   );
 }

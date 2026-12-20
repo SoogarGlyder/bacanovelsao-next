@@ -45,7 +45,8 @@ export function middleware(request) {
   // 2. Proteksi Route /api
   if (pathname.startsWith('/api')) {
     const publicPostRoutes = [
-      '/api/comments' 
+      '/api/comments',
+      '/api/views',
     ];
 
     if (method === 'POST' && publicPostRoutes.includes(pathname)) {
