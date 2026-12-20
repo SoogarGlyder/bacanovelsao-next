@@ -38,7 +38,7 @@ function NovelList({ activeSerie, onNovelClick }) {
             >
               <div style={{ position: 'relative', width: '100%', height: '100%' }}>
                 <Image 
-                  src={novel.cover_image || 'https://via.placeholder.com/250x350'}
+                  src={novel.cover_image || '/images/placeholder-cover.svg'}
                   alt={novel.title}
                   fill
                   sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 20vw"

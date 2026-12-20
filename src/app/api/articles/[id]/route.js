@@ -33,7 +33,7 @@ export async function PUT(request, { params }) {
 
     // 🚀 PING INDEXNOW: Beritahu Bing bahwa konten artikel ini baru saja di-update!
     if (updatedArticle.slug) {
-      pingIndexNow(`/blog/${updatedArticle.slug}`);
+      await pingIndexNow(`/blog/${updatedArticle.slug}`);
     }
 
     return NextResponse.json({ success: true, article: updatedArticle });
@@ -52,7 +52,7 @@ export async function DELETE(request, { params }) {
 
     // 🚀 PING INDEXNOW: Beritahu Bing untuk segera menghapus URL ini dari hasil pencarian (mencegah 404)
     if (deletedArticle.slug) {
-      pingIndexNow(`/blog/${deletedArticle.slug}`);
+      await pingIndexNow(`/blog/${deletedArticle.slug}`);
     }
 
     return NextResponse.json({ success: true });

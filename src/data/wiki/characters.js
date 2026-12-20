@@ -34,9 +34,9 @@ export const characters = {
       { label: 'Skill Unik', value: 'Dual Blades' }
     ],
     appearances: [
-      { title: 'Mendapatkan Elucidator (Drop Boss)', url: '#' },
-      { title: 'Duel Melawan Heathcliff', url: '/sword-art-online-vol-1/chapter-16' },
-      { title: 'Tragedi Sachi (Moonlit Black Cats)', url: '/sword-art-online-vol-2/red-nosed-reindeer' },
+      { title: 'Mendapatkan Elucidator (Drop Boss)', url: null },
+      { title: 'Duel Melawan Heathcliff', url: null },
+      { title: 'Tragedi Sachi (Moonlit Black Cats)', url: null },
     ]
   },
 
@@ -69,8 +69,8 @@ export const characters = {
       { label: 'Julukan', value: 'The Flash' }
     ],
     appearances: [
-      { title: 'Pertemuan Lantai 1', url: '/sao-progressive-vol-1/chapter-1' },
-      { title: 'Masakan Ragout Rabbit', url: '/sword-art-online-vol-1/chapter-9' }
+      { title: 'Pertemuan Lantai 1', url: null },
+      { title: 'Masakan Ragout Rabbit', url: null }
     ]
   }
 };

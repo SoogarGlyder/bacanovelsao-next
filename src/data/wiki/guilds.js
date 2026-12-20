@@ -15,7 +15,7 @@ export const guilds = {
       { label: 'Warna', value: 'Merah / Putih' }
     ],
     appearances: [
-      { title: 'Duel Kirito vs Kuradeel', url: '/sword-art-online-vol-1/chapter-10' }
+      { title: 'Duel Kirito vs Kuradeel', url: null }
     ]
   }
 };

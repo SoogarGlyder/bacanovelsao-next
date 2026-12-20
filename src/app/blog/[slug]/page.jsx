@@ -25,7 +25,7 @@ export async function generateMetadata({ params }) {
 
   if (!article) return { title: 'Artikel Tidak Ditemukan | linkstart.id' };
 
-  const ogImage = article.image || '/social-cover.jpg';
+  const ogImage = article.image || '/social-cover.png';
   
   return {
     title: `${article.title} | linkstart.id`, 
@@ -85,7 +85,7 @@ export default async function ArticleDetailPage({ params }) {
     '@type': 'BlogPosting',
     headline: article.title,
     description: article.excerpt,
-    image: article.image ? [article.image] : ['https://www.linkstart.id/social-cover.jpg'],
+    image: article.image ? [article.image] : ['https://www.linkstart.id/social-cover.png'],
     datePublished: article.createdAt,
     dateModified: article.updatedAt || article.createdAt,
     author: {

@@ -30,7 +30,7 @@ export async function generateMetadata({ params }) {
 
     const rawContent = chapter.content || `Baca ${novel.title} ${chapter.title}`;
     const descPreview = stripHtml(rawContent).substring(0, 160);
-    const ogImage = novel.cover_image || '/social-cover.jpg';
+    const ogImage = novel.cover_image || '/social-cover.png';
     const currentUrl = `/${novelSlug}/${chapterSlug}`;
 
     return {

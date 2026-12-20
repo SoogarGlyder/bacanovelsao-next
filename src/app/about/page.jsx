@@ -5,6 +5,9 @@ import styles from '../styles/LandPages.module.css';
 export const metadata = {
   title: 'Tentang Kami | linkstart.id',
   description: 'Ketahui lebih lanjut tentang linkstart.id, platform baca novel Sword Art Online terjemahan Bahasa Indonesia dengan antarmuka modern, cepat, dan responsif.',
+  alternates: {
+    canonical: '/about',
+  },
 };
 
 export default function AboutPage() {

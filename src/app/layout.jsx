@@ -1,32 +1,8 @@
 import './globals.css';
-import Script from 'next/script'; 
-import { GoogleAnalytics } from '@next/third-parties/google'; 
-import { SpeedInsights } from "@vercel/speed-insights/next"; 
-import { Analytics } from "@vercel/analytics/next"; 
-import { Providers } from './providers'; 
+import { Providers } from './providers';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
-import FloatingSettings from '@/components/FloatingSettings';
-
-// 🔥 Impor Database & Model
-import dbConnect from '@/lib/dbConnect';
-import Setting from '@/models/Setting';
-
-// Fungsi untuk mengambil status iklan langsung dari database
-async function getAdSettings() {
-  const defaultConfig = { sociobar: true, popunder: true, nativeBanner: true, smartlink: true };
-  
-  try {
-    await dbConnect();
-    const setting = await Setting.findOne({ key: 'adsConfig' }).lean();
-    if (setting && setting.value) {
-      return { ...defaultConfig, ...setting.value };
-    }
-  } catch (e) {
-    console.error("Gagal memuat ads config dari MongoDB di Layout:", e);
-  }
-  return defaultConfig;
-}
+import VisitorScripts from '@/components/VisitorScripts';
 
 export const viewport = {
   themeColor: '#38b6ff',
@@ -59,13 +35,13 @@ export const metadata = {
   openGraph: {
     title: 'linkstart.id',
     description: 'Baca Novel Seri Sword Art Online (SAO) lengkap Bahasa Indonesia.',
-    url: 'https://linkstart.id',
+    url: 'https://www.linkstart.id',
     siteName: 'linkstart.id',
     locale: 'id_ID',
     type: 'website',
     images: [
       {
-        url: '/social-cover.jpg',
+        url: '/social-cover.png',
         width: 1200,
         height: 630,
       }
@@ -82,21 +58,13 @@ export const metadata = {
   },
 }; 
 
-// 🔥 Ubah menjadi async function
-export default async function RootLayout({ children }) {
-  const ads = await getAdSettings(); 
-
+export default function RootLayout({ children }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: 'linkstart.id',
-    alternateName: ['BacaNovelSAO', 'Novel SAO', 'SAO Reader'], 
-    url: 'https://linkstart.id',
-    potentialAction: {
-      "@type": "SearchAction",
-      "target": "https://linkstart.id/?search={search_term_string}",
-      "query-input": "required name=search_term_string"
-    }
+    alternateName: ['BacaNovelSAO', 'Novel SAO', 'SAO Reader'],
+    url: 'https://www.linkstart.id',
   };
 
   return (
@@ -106,27 +74,6 @@ export default async function RootLayout({ children }) {
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <Script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4365395677457990"
-          crossOrigin="anonymous"
-          strategy="afterInteractive"
-        />
-        
-        {/* 🔥 Iklan Global dengan saklar */}
-        {ads.sociobar && (
-          <Script
-            src="https://pl31370948.profitableratecpmnetwork.com/7f/70/c5/7f70c5c98dd19c922e7a96222343bab6.js"
-            strategy="lazyOnload"
-          />
-        )}
-
-        {ads.popunder && (
-          <Script
-            src="https://pl31370947.profitableratecpmnetwork.com/ca/d9/dc/cad9dc4502022243eb3b66190bc09cae.js"
-            strategy="lazyOnload"
-          />
-        )}
       </head>
       <body suppressHydrationWarning>
         <Providers>
@@ -141,12 +88,8 @@ export default async function RootLayout({ children }) {
             {children}
           </main>
           <Footer />
-          <FloatingSettings />
+          <VisitorScripts />
         </Providers>
-        
-        <SpeedInsights />
-        <Analytics /> 
-        <GoogleAnalytics gaId="G-3Y3LMERW26" />
       </body>
     </html>
   );

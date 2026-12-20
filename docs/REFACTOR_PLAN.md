@@ -9,7 +9,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 1. **100% Pertahankan Struktur URL Publik:** Pola URL `/:novelSlug`, `/:novelSlug/:chapterSlug`, `/blog`, `/blog/:slug`, `/wiki`, `/wiki/:slug`, dan `/timeline` **dilarang diubah** demi menjaga indeks dan ranking SEO yang sudah live di Google & Bing.
 2. **Zero Breaking Change pada Data MongoDB Existing:** Seluruh dokumen `Novel`, `Chapter`, `Article`, `Comment`, dan `Setting` yang sudah ada di MongoDB Atlas harus tetap terbaca tanpa kehilangan data maupun komentar.
 3. **Kompatibilitas Penuh Markup Konten HTML:** Mode input HTML mentah di Admin CMS wajib dipertahankan (tanpa editor WYSIWYG yang merusak tag) dan 100% kompatibel dengan class/elemen existing (`chapter-image-center`, `dinkus`, `math-block`, `math-inline`, `data-math`, `<em>`, `<strong>`, `<img>`, `<h2>`, `<h3>`, dll.).
-4. **Monetisasi Aman untuk Google AdSense & SEO:** Hapus script Popunder Adsterra secara permanen. Prioritaskan Google AdSense + Afiliasi Shopee + Saweria, pertahankan saklar kontrol iklan yang aman, dan pastikan **tidak ada satu pun script iklan atau analitik pengunjung yang dimuat pada route `/admin`**.
+4. **Monetisasi Aman untuk Google AdSense & SEO:** Hapus **seluruh format iklan Adsterra** (Popunder, Sociobar, Native Banner, Smartlink) beserta panel/endpoint `adsConfig`-nya secara permanen. Fokus pada **Google AdSense + Afiliasi Shopee + Saweria**, dan pastikan **tidak ada satu pun script iklan atau analitik pengunjung yang dimuat pada route `/admin`**.
 5. **Tanpa Dependency Berat Baru:** Seluruh tahapan di bawah dirancang menggunakan API bawaan Next.js 16, React 19, Node.js / Web Crypto API (`crypto.subtle`), dan library yang sudah ada di `package.json` (**0 npm dependency baru**).
 6. **Commit per Fase:** Setiap fase bersifat independen, diakhiri dengan `npm run lint`, `npm run build`, dan verifikasi manual sehingga dapat di-`git commit` dalam kondisi stabil sebelum lanjut ke fase berikutnya.
 
@@ -19,9 +19,9 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 
 | Fase | Fokus Utama | Risiko Regresi | Dampak Bisnis |
 | :--- | :--- | :--- | :--- |
-| **Fase 1** | Hotfix bug crash runtime, aset fallback 404, SEO teknis dasar (`robots`, `sitemap`, canonical), pembersihan Popunder & isolasi iklan `/admin`, hapus dead code aman | Sangat Rendah | Kritis (Stabilitas, Kepatuhan AdSense, Crawlability) |
+| **Fase 1** | Hotfix gambar 500/LCP, aset fallback 404, SEO teknis dasar (`robots`, `sitemap`, canonical), penghapusan total seluruh iklan Adsterra & `adsConfig`, isolasi `/admin`, hapus dead code aman | Sangat Rendah | Kritis (Stabilitas, Kepatuhan AdSense, Crawlability) |
 | **Fase 2** | Single Source of Truth konstanta (`series`, `site`), Service/Repository Layer + `React.cache()`, penyatuan HTML Sanitizer & Parser | Rendah | Tinggi (Konsistensi Data & Maintainability) |
-| **Fase 3** | SSR/ISR Beranda & Halaman Baca, lepas query DB mentah dari `RootLayout`, pisah Views Counter ke client endpoint, hapus waterfall fetch, navigasi `<Link>` | Sedang | Sangat Tinggi (Kecepatan/CWV, SEO Indexing, Penghematan Query DB) |
+| **Fase 3** | SSR/ISR Beranda & Halaman Baca, pisah Views Counter ke client endpoint, hapus waterfall fetch, navigasi `<Link>` | Sedang | Sangat Tinggi (Kecepatan/CWV, SEO Indexing, Penghematan Query DB) |
 | **Fase 4** | Autentikasi Admin (Signed HTTP-Only Cookie), optimasi payload list Admin (`.select('-content')`), tab Live Preview HTML, & dukungan layar mobile | Sedang | Sangat Tinggi (Keamanan Production & Kecepatan Isi Konten) |
 | **Fase 5** | Perbaikan skema/index DB (`chapter_slug` per novel, fix overwrite `novel_slug`, migrasi aman query `Comment`), standarisasi kontrak API, & uji regresi penuh | Sedang–Tinggi | Tinggi (Integritas Data Jangka Panjang) |
 
@@ -30,20 +30,21 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 ## Fase 1: Hotfix Bug Kritis, Keamanan Aset/Fallback, SEO Dasar, & Pembersihan Dead Code
 
 ### 1.1 Tujuan & Ruang Lingkup
-- **Tujuan:** Menutup bug yang berpotensi membuat halaman pembaca crash di runtime, mengamankan akun AdSense dari script Popunder serta mengisolasi `/admin` dari script iklan/analitik, memperbaiki kesalahan teknis SEO paling mendasar, dan membersihkan file/kode mati yang tidak dipakai.
-- **Ruang Lingkup:** Perbaikan komponen iklan, metadata/SEO statis, aset fallback lokal di `public/`, perbaikan broken links & sanitasi di Wiki/Timeline, `await` pada IndexNow, serta penghapusan dead code.
-- **Apa yang TIDAK Disentuh:** Arsitektur fetching halaman (CSR/SSR), skema database MongoDB, sistem autentikasi `/admin`, komponen form Admin, serta file draft HTML lokal penulis (`moon-cradle.html`, `support.html`, `unital-ring.html`, `progressive.html`).
+- **Tujuan:** Menghapus seluruh iklan Adsterra (Popunder, Sociobar, Native Banner, Smartlink) beserta kode `adsConfig`-nya secara total demi keamanan akun Google AdSense dan performa, mengisolasi `/admin` dari script AdSense/analitik, memperbaiki error `500` gambar proxy `/_next/image` & warning LCP, menutup aset fallback 404, memperbaiki kesalahan teknis SEO dasar, serta membersihkan dead code.
+- **Ruang Lingkup:** Pembersihan total Adsterra & `adsConfig`, isolasi script di `VisitorScripts.jsx`, konfigurasi `images.unoptimized: true` & eager loading LCP, metadata/SEO statis, aset fallback lokal di `public/`, perbaikan broken links & sanitasi di Wiki/Timeline, `await` pada IndexNow, perbaikan config ESLint flat config, serta penghapusan dead code.
+- **Apa yang TIDAK Disentuh:** Arsitektur fetching halaman (CSR/SSR), skema database MongoDB (data koleksi `Setting` tidak dihapus), sistem autentikasi `/admin`, komponen form Admin, fitur Google AdSense / Afiliasi Shopee / Saweria, serta file draft HTML lokal penulis (`moon-cradle.html`, `support.html`, `unital-ring.html`, `progressive.html`).
 
 ### 1.2 Daftar Perubahan File
 - **Dibuat Baru:**
   - `public/images/placeholder-cover.svg` (aset lokal ringan untuk fallback sampul novel/artikel agar `next/image` tidak crash)
-  - `public/social-cover.png` (**WAJIB format raster PNG/JPG asli ukuran 1200×630**, bukan `.svg`, karena crawler WhatsApp, Facebook, dan X/Twitter menolak SVG pada `og:image`; dapat di-generate via `sharp` yang sudah terpasang)
-  - `src/components/VisitorScripts.jsx` (komponen client tipis berbasis `usePathname()` untuk memastikan script iklan/analitik dan `FloatingSettings` tidak pernah dirender di `/admin`)
+  - `public/social-cover.png` (**WAJIB format raster PNG/JPG asli ukuran 1200×630**, bukan `.svg`, karena crawler WhatsApp, Facebook, dan X/Twitter menolak SVG pada `og:image`; di-generate via `sharp` yang sudah terpasang)
+  - `src/components/VisitorScripts.jsx` (komponen client tipis berbasis `usePathname()` untuk memastikan script Google AdSense, analitik, dan `FloatingSettings` tidak pernah dirender di `/admin`)
 - **Diubah:**
-  - `src/components/NativeAd.jsx`
-  - `src/app/layout.jsx`
-  - `src/app/admin/page.jsx`
-  - `src/app/api/admin/ads-config/route.js`
+  - `src/app/layout.jsx` (hapus seluruh Adsterra & query DB `adsConfig`, pindahkan AdSense/analitik/`FloatingSettings` ke `VisitorScripts`)
+  - `src/app/admin/page.jsx` (hapus panel & state kontrol iklan Adsterra)
+  - `src/app/[novelSlug]/NovelClient.jsx` (set `loading="eager"` pada gambar cover utama sinopsis untuk LCP)
+  - `src/app/[novelSlug]/[chapterSlug]/ChapterClient.jsx` (hapus `NativeAd` & fetch `/api/admin/ads-config`)
+  - `src/components/RightSidebar.jsx` & `src/components/RightSidebar.module.css` (hapus tombol Smartlink Adsterra & fetch `/api/admin/ads-config`; pertahankan Shopee & Saweria)
   - `src/app/robots.js`
   - `src/app/sitemap.js`
   - `src/lib/indexnow.js`
@@ -53,7 +54,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
   - `src/app/api/chapters/[id]/route.js`
   - `src/app/api/articles/route.js`
   - `src/app/api/articles/[id]/route.js`
-  - `src/components/Home/HomeGrid.jsx`
+  - `src/components/Home/HomeGrid.jsx` (fallback cover + `loading={index < 4 ? 'eager' : 'lazy'}`)
   - `src/components/NovelList.jsx`
   - `src/app/blog/page.jsx`
   - `src/app/blog/[slug]/page.jsx`
@@ -65,10 +66,14 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
   - `src/data/wiki/characters.js`
   - `src/data/wiki/guilds.js`
   - `src/app/timeline/page.jsx`
+  - `src/app/about/page.jsx`, `src/app/contact/page.jsx`, `src/app/disclaimer/page.jsx`, `src/app/privacy/page.jsx`
   - `public/manifest.json`
-  - `package.json` & `package-lock.json` (sinkronisasi lockfile via `npm install` / `npm uninstall`)
-  - `next.config.mjs`
-- **Dihapus (Dead Code & File Yatim):**
+  - `package.json` & `package-lock.json` (sinkronisasi lockfile via `npm install`)
+  - `next.config.mjs` (tambah `images.unoptimized: true` & hapus `serverExternalPackages` tak terpakai)
+  - `eslint.config.mjs` (migrasikan ke native flat config `eslint-config-next/core-web-vitals`)
+- **Dihapus (Dead Code, Adsterra, & File Yatim):**
+  - `src/components/NativeAd.jsx`
+  - `src/app/api/admin/ads-config/route.js`
   - `src/components/ThemeToggle.jsx`
   - `src/app/api/chapters/all/route.js`
   - `src/app/api/chapters/slug/[chapterSlug]/route.js`
@@ -79,11 +84,15 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
   - *(Pada `src/hooks/useNovelData.js`: hapus fungsi mati `useChapterData` dan `useNovelDetail`, sisakan `useNovelList` untuk sementara hingga Fase 3).*
 
 ### 1.3 Langkah Perubahan Konkret
-1. **Perbaiki Rules of Hooks di `NativeAd.jsx`:** Pindahkan `useEffect` ke atas sebelum *conditional return* (`if (!isEnabled) return null;`), dan masukkan kondisi `if (!isEnabled) return;` di dalam `useEffect` agar tidak memicu crash React saat `nativeAdEnabled` berubah dari `false` ke `true`.
-2. **Bersihkan Popunder & Isolasi `/admin` dari Iklan/Analitik (Aman dari Error `data-nscript` AdSense):**
-   - Hapus pemuatan script Popunder Adsterra (`cad9dc45...`) di `src/app/layout.jsx` dan hapus opsi checkbox Popunder di `src/app/admin/page.jsx` serta default `popunder` di `src/app/api/admin/ads-config/route.js`.
-   - Pindahkan perenderan script iklan/analitik dan `<FloatingSettings>` ke `src/components/VisitorScripts.jsx` yang langsung me-return `null` bila `pathname?.startsWith('/admin')`.
-   - **Catatan Pengaman AdSense:** Google AdSense menolak atribut `data-nscript` yang disuntikkan otomatis oleh komponen `next/script` (`<Script>`). Gunakan injeksi script standar tanpa atribut `data-nscript` (atau tag `<script async src="...adsbygoogle.js..." crossOrigin="anonymous" />` yang bersih) dan pastikan di Console browser tidak muncul error `data-nscript` maupun pemblokiran script AdSense pada halaman publik.
+1. **Perbaiki Gambar Error `500` & Warning LCP:**
+   - Tambahkan `unoptimized: true` pada konfigurasi `images` di `next.config.mjs` agar gambar `.webp` eksternal (`i.postimg.cc`, `i.imgur.com`) dimuat langsung oleh browser tanpa error `500` dari proxy `/_next/image`.
+   - Set `loading="eager"` pada gambar cover utama di `NovelClient.jsx` dan `loading={index < 4 ? 'eager' : 'lazy'}` pada kartu di `HomeGrid.jsx`.
+2. **Hapus Total Seluruh Iklan Adsterra & Isolasi `/admin` dari AdSense/Analitik (Aman dari Error `data-nscript` AdSense):**
+   - Hapus seluruh format iklan Adsterra: **Popunder** & **Sociobar** (`layout.jsx` / `VisitorScripts.jsx`), **Native Banner** (hapus `NativeAd.jsx` dan pemanggilannya di `ChapterClient.jsx`), serta **Smartlink** (`RightSidebar.jsx` & `.smartlinkBtn` di `RightSidebar.module.css`).
+   - Karena `adsConfig`, `/api/admin/ads-config`, dan query `Setting.findOne({ key: 'adsConfig' })` di `layout.jsx` hanya dipakai untuk Adsterra, hapus query tersebut dari `layout.jsx` (sehingga `RootLayout` sekaligus bersih dari query DB uncached), hapus fetch `/api/admin/ads-config` di `ChapterClient.jsx` & `RightSidebar.jsx`, hapus panel kontrol iklan Adsterra di `src/app/admin/page.jsx`, serta hapus route `src/app/api/admin/ads-config/route.js` (koleksi `Setting` di MongoDB tidak disentuh).
+   - Pertahankan **Google AdSense**, **Afiliasi Shopee**, dan **Saweria**.
+   - Pindahkan perenderan script Google AdSense, analitik (`GoogleAnalytics`, `SpeedInsights`, `Analytics`), dan `<FloatingSettings>` ke `src/components/VisitorScripts.jsx` yang langsung me-return `null` bila `pathname?.startsWith('/admin')`.
+   - **Catatan Pengaman AdSense:** Google AdSense menolak atribut `data-nscript` yang disuntikkan otomatis oleh komponen `next/script` (`<Script>`). Gunakan tag `<script async src="...adsbygoogle.js..." crossOrigin="anonymous" />` yang bersih dan pastikan di Console browser tidak muncul error `data-nscript` maupun pemblokiran script AdSense pada halaman publik.
 3. **Perbaiki Aset Fallback 404 & Crash `next/image`:**
    - Buat `public/images/placeholder-cover.svg` dan ganti seluruh fallback `https://via.placeholder.com/250x350` (`HomeGrid.jsx`, `NovelList.jsx`) serta `/images/no-image.jpg` (`BlogClient.jsx`) ke `/images/placeholder-cover.svg`.
    - Sediakan file **raster PNG asli** `public/social-cover.png` (dimensi `1200×630`, bukan SVG agar terbaca crawler WhatsApp, Facebook, dan X/Twitter) dan sesuaikan referensi fallback OG image di `layout.jsx`, `blog/page.jsx`, `blog/[slug]/page.jsx`, `[novelSlug]/page.jsx`, dan `[novelSlug]/[chapterSlug]/page.jsx`.
@@ -105,9 +114,9 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 - [ ] `npm run build` lulus tanpa error.
 - [ ] Buka `/robots.txt` di browser: `/_next/` sudah tidak diblokir, `/admin/` dan `/api/` tetap diblokir.
 - [ ] Buka `/sitemap.xml`: URL memakai `https://www.linkstart.id`, halaman `/wiki`, `/wiki/kirito`, `/timeline`, novel, chapter, dan blog muncul lengkap.
-- [ ] Buka halaman publik (Beranda/Chapter) dan cek DevTools Console: script Google AdSense termuat bersih tanpa warning/error `data-nscript` atau script terblokir.
-- [ ] Buka halaman chapter dan nyalakan/matikan toggle *Native Banner* di `/admin`: halaman chapter tidak mengalami error React Hooks.
-- [ ] Inspect Element (Network/Elements) pada `/admin`: tidak ada script `adsbygoogle.js`, `profitableratecpmnetwork.com`, maupun Google Analytics yang dimuat.
+- [ ] Buka halaman publik (Beranda/Novel/Chapter) dan cek DevTools Console & Network: script Google AdSense termuat bersih tanpa warning/error `data-nscript`, tidak ada sisa request Adsterra (`profitableratecpmnetwork.com`) maupun `/api/admin/ads-config`, gambar cover tidak mengalami error `500` dari `/_next/image`, dan tidak muncul warning LCP.
+- [ ] Pastikan Afiliasi Shopee dan QR Saweria di `RightSidebar` tetap tampil normal.
+- [ ] Inspect Element (Network/Elements) pada `/admin`: tidak ada script `adsbygoogle.js`, Adsterra, maupun Google Analytics yang dimuat.
 
 ---
 
@@ -120,7 +129,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 
 ### 2.2 Daftar Perubahan File
 - **Dibuat Baru:**
-  - `src/constants/site.js` (konstanta `SITE_URL`, `SITE_NAME`, `DEFAULT_OG_IMAGE`, `DEFAULT_ADS_CONFIG`)
+  - `src/constants/site.js` (konstanta `SITE_URL`, `SITE_NAME`, `DEFAULT_OG_IMAGE`)
   - `src/constants/series.js` (daftar tunggal seri novel + helper `getSerieLabel`)
   - `src/utils/slugify.js` (fungsi tunggal normalisasi slug URL)
   - `src/lib/sanitizeContent.js` (fungsi sanitasi HTML terpusat yang 100% kompatibel dengan class lama & KaTeX)
@@ -129,7 +138,6 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
   - `src/services/chapterService.js`
   - `src/services/articleService.js`
   - `src/services/commentService.js`
-  - `src/services/settingService.js`
 - **Diubah:**
   - `src/components/Header.jsx` (impor daftar seri dari `src/constants/series.js` + ekstrak hook/helper scroll mask bila perlu)
   - `src/components/Home/CategoryFilter.jsx` (impor daftar seri dari `src/constants/series.js`)
@@ -148,9 +156,9 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
      - Untuk tag `<img>`: periksa apakah `src` berasal dari path lokal (`/`) atau domain yang diizinkan di `next.config.mjs` (`i.postimg.cc`, `i.imgur.com`). Jika ya, render `<Image>` Next.js; jika dari domain eksternal lain, fallback otomatis ke `<img loading="lazy" style={{ maxWidth: '100%', height: 'auto' }} />` agar halaman **tidak pernah crash** karena host gambar belum didaftarkan.
      - Untuk `<h2>` dan `<h3>` (mode artikel): ekstrak teks murni secara rekursif dari node AST (bukan `.toString()` pada elemen React) sehingga heading yang mengandung `<em>`/`<strong>` tetap menghasilkan `id` anchor yang bersih dan cocok 100% dengan Daftar Isi.
 3. **Bangun Service Layer + `React.cache()` (Dengan Scoping Chapter ke Novel Sejak Awal):**
-   - Enkapsulasi semua query Mongoose beserta serialisasi `_id` dan `Date` ke dalam `novelService`, `chapterService`, `articleService`, `commentService`, dan `settingService`.
+   - Enkapsulasi semua query Mongoose beserta serialisasi `_id` dan `Date` ke dalam `novelService`, `chapterService`, `articleService`, dan `commentService`.
    - **Catatan Pengaman Query Chapter:** Sebagai fondasi untuk Fase 5 (di mana dua novel berbeda boleh memiliki `chapter_slug` yang sama seperti `prolog`), seluruh fungsi di `chapterService.js` **dilarang keras** mencari chapter hanya dengan `{ chapter_slug }`. Setiap query baca/update chapter wajib selalu mengikat novel induknya: `{ novel: novel._id, chapter_slug }` (setelah me-resolve `novel_slug` -> `novel._id`) atau langsung menggunakan `{ _id: chapterId }`.
-   - Bungkus fungsi baca detail (`getNovelBySlug`, `getChapterReadData(novelSlug, chapterSlug)`, `getArticleBySlug`, `getAdSettings`) dengan `React.cache()` untuk menghilangkan query database ganda antara `generateMetadata()` dan `Page()`.
+   - Bungkus fungsi baca detail (`getNovelBySlug`, `getChapterReadData(novelSlug, chapterSlug)`, `getArticleBySlug`) dengan `React.cache()` untuk menghilangkan query database ganda antara `generateMetadata()` dan `Page()`.
 
 ### 2.4 Kriteria Verifikasi Fase 2
 - [ ] `npm run lint` dan `npm run build` lulus tanpa error.
@@ -162,8 +170,8 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 ## Fase 3: Optimasi Performa & SEO Rendering (SSR/ISR, Pisah Views Counter, Hapus Waterfall, & `<Link>`)
 
 ### 3.1 Tujuan & Ruang Lingkup
-- **Tujuan:** Mengaktifkan SSR/ISR pada Beranda dan halaman konten agar cepat dan mudah di-crawl mesin pencari, melepaskan hambatan query DB uncached di `RootLayout`, memindahkan perhitungan `views` keluar dari proses render server, memutus request API berulang di client, serta mengubah tombol navigasi chapter menjadi `<Link>`.
-- **Ruang Lingkup:** `src/app/page.jsx`, `src/app/layout.jsx`, `src/app/providers.jsx`, halaman detail novel/chapter/blog, `RightSidebar.jsx`, serta endpoint baru `POST /api/views`.
+- **Tujuan:** Mengaktifkan SSR/ISR pada Beranda dan halaman konten agar cepat dan mudah di-crawl mesin pencari, memindahkan perhitungan `views` keluar dari proses render server, memutus request API berulang di client, serta mengubah tombol navigasi chapter menjadi `<Link>`. *(Catatan: `RootLayout` sudah dibersihkan dari query DB uncached dan fetch `/api/admin/ads-config` di `ChapterClient`/`RightSidebar` sudah dihapus sejak Fase 1.)*
+- **Ruang Lingkup:** `src/app/page.jsx`, halaman detail novel/chapter/blog, serta endpoint baru `POST /api/views`.
 - **Apa yang TIDAK Disentuh:** Pola URL halaman, halaman `/admin`, dan struktur index MongoDB.
 
 ### 3.2 Daftar Perubahan File
@@ -173,28 +181,25 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
   - `src/hooks/useTrackView.js` (hook client dengan deduplikasi `sessionStorage` agar tidak dihitung ganda saat refresh dan tidak terpicu oleh bot/prefetch)
 - **Diubah:**
   - `src/app/page.jsx` (ubah dari `'use client'` menjadi Server Component dengan ISR + on-demand revalidation)
-  - `src/app/layout.jsx` (gunakan `settingService.getAdSettings()` berbasis `unstable_cache` dan teruskan `adsConfig` ke `Providers`)
-  - `src/app/providers.jsx` (sediakan `adsConfig` di `GlobalContext`)
   - `src/middleware.js` (tambahkan `/api/views` ke daftar `publicPostRoutes` bersama `/api/comments`)
   - `src/app/[novelSlug]/page.jsx` (gunakan `novelService`, sanitasi HTML di server, hapus `$inc: { views: 1 }`, aktifkan `revalidate`)
   - `src/app/[novelSlug]/NovelClient.jsx` (terima HTML yang sudah bersih dari server, panggil `useTrackView`, ubah tombol "Chapter Pertama" menjadi `<Link>`)
   - `src/app/[novelSlug]/[chapterSlug]/page.jsx` (gunakan `chapterService`, hitung `nextNovelSlug` di server, sanitasi HTML di server, hapus `$inc: { views: 1 }`, aktifkan `revalidate`)
-  - `src/app/[novelSlug]/[chapterSlug]/ChapterClient.jsx` (hapus `useNovelList` & `fetch('/api/admin/ads-config')`, baca `adsConfig` dari context, panggil `useTrackView`, ubah tombol Prev/Next Chapter menjadi `<Link>`)
+  - `src/app/[novelSlug]/[chapterSlug]/ChapterClient.jsx` (hapus `useNovelList`, panggil `useTrackView`, ubah tombol Prev/Next Chapter menjadi `<Link>`)
   - `src/app/blog/page.jsx` (gunakan `articleService` + ISR `revalidate` alih-alih `force-dynamic`)
   - `src/app/blog/[slug]/page.jsx` (ambil `relatedArticles` ringan tanpa field `content` di server, sanitasi HTML di server, hapus `$inc: { views: 1 }`, aktifkan `revalidate`)
   - `src/app/blog/[slug]/BlogClient.jsx` (terima `relatedArticles` dari props server, hapus `fetch('/api/articles')` di client, panggil `useTrackView`)
-  - `src/components/RightSidebar.jsx` (hapus `fetch('/api/admin/ads-config')`, baca `adsConfig.smartlink` langsung dari `useGlobalContext()`)
-  - `src/app/api/admin/ads-config/route.js`, `src/app/api/novels/**`, `src/app/api/chapters/**`, `src/app/api/articles/**` (tambahkan `revalidateTag` / `revalidatePath` setiap kali ada perubahan data dari Admin agar cache ISR langsung segar seketika).
+  - `src/app/api/novels/**`, `src/app/api/chapters/**`, `src/app/api/articles/**` (tambahkan `revalidateTag` / `revalidatePath` setiap kali ada perubahan data dari Admin agar cache ISR langsung segar seketika).
 
 ### 3.3 Langkah Perubahan Konkret
 1. **SSR + ISR Beranda & Crawlability Seluruh Seri (`HomeCatalog.jsx`):**
    - `src/app/page.jsx` mengambil seluruh daftar novel dari semua 8 seri (hanya field kartu: `title`, `novel_slug`, `serie`, `cover_image`, `last_updated`) di server dan merender `HomeCatalog`.
    - **Catatan Pengaman Crawlability Tab Non-`main`:** Agar novel dari seri selain `main` (`progressive`, `ggo`, `alternative`, dll.) tetap 100% ditemukan crawler tanpa mengorbankan canonical `/`, `HomeCatalog.jsx` tetap me-render seluruh daftar `<Link href="/[novelSlug]">` dari ke-8 seri di dalam HTML SSR awal (menyembunyikan grup seri yang tidak aktif menggunakan CSS class/`hidden`, bukan meng-unmount dari DOM), sekaligus mendukung query opsional `/?serie=<id>` melalui `<Link>` pada tab `CategoryFilter` (dengan `<link rel="canonical" href="https://www.linkstart.id/" />` tetap mengarah ke root `/`). Hasilnya: Googlebot langsung menemukan seluruh novel dari semua seri dalam 1 hop dari Beranda, dan perpindahan tab di browser tetap `0 ms`.
-2. **Cache `adsConfig`, Hilangkan Fetch Ganda, & Kepatuhan Signature Cache Next.js `16.1.6`:**
-   - **Catatan Pengaman Next.js 16.1.6 (Terverifikasi dari `node_modules/next/cache.d.ts` & `revalidate.js`):**
+2. **Invalidasi Cache ISR & Kepatuhan Signature Cache Next.js `16.x`:**
+   - **Catatan Pengaman Next.js 16.x (Terverifikasi dari `node_modules/next/cache.d.ts` & `revalidate.js`):**
      - `unstable_cache(cb, keyParts, { revalidate, tags })` didukung penuh dari `'next/cache'`.
-     - Pada Next.js 16.1.6, memanggil `revalidateTag(tag)` dengan 1 argumen sudah *deprecated*, sedangkan `updateTag(tag)` akan melempar runtime error `E872` bila dipanggil dari Route Handler (`/api/*`). Oleh karena itu, di seluruh Route Handlers gunakan signature 2 argumen resmi: **`revalidateTag(tag, { expire: 0 })`** untuk invalidasi instan (atau `revalidateTag(tag, 'max')` untuk *stale-while-revalidate*), serta pastikan pemanggilan `revalidatePath` menggunakan path konkret (mis. `revalidatePath('/' + novelSlug)`) atau menyertakan argumen kedua `'page'`/`'layout'` bila menggunakan pola dinamis.
-   - Simpan hasil `getAdSettings()` dengan `unstable_cache` (tag: `'ads-settings'`) dan suplai lewat `Providers`. Saat Admin mengubah saklar iklan di `POST /api/admin/ads-config`, panggil `revalidateTag('ads-settings', { expire: 0 })`. `ChapterClient` dan `RightSidebar` tidak lagi menembak `/api/admin/ads-config` dari browser.
+     - Pada Next.js 16.x, memanggil `revalidateTag(tag)` dengan 1 argumen sudah *deprecated*, sedangkan `updateTag(tag)` akan melempar runtime error `E872` bila dipanggil dari Route Handler (`/api/*`). Oleh karena itu, di seluruh Route Handlers gunakan signature 2 argumen resmi: **`revalidateTag(tag, { expire: 0 })`** untuk invalidasi instan (atau `revalidateTag(tag, 'max')` untuk *stale-while-revalidate*), serta pastikan pemanggilan `revalidatePath` menggunakan path konkret (mis. `revalidatePath('/' + novelSlug)`) atau menyertakan argumen kedua `'page'`/`'layout'` bila menggunakan pola dinamis.
+   - Setiap mutasi `POST`/`PUT`/`DELETE` pada `/api/novels/**`, `/api/chapters/**`, dan `/api/articles/**` memanggil `revalidatePath` / `revalidateTag(..., { expire: 0 })` agar halaman ISR langsung segar seketika.
 3. **Pisahkan Views Counter (Dengan Ikatan `chapterId` / `novel + chapter_slug`):**
    - Pindahkan increment `views` ke `POST /api/views` yang dipanggil oleh `useTrackView` setelah halaman benar-benar dibuka pembaca di browser (1x per sesi per item via `sessionStorage`).
    - **Catatan Pengaman Views Chapter:** Untuk `type: 'chapter'`, kirimkan `chapterId` (`chapter._id`) atau pasangan `{ novelSlug, chapterSlug }` sehingga query update di `POST /api/views` memfilter `{ _id: chapterId }` (atau `{ novel: novel._id, chapter_slug: chapterSlug }`), **tidak pernah** hanya `{ chapter_slug }`, agar aman saat beberapa novel memiliki `chapter_slug` yang sama di Fase 5.
@@ -203,7 +208,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 ### 3.4 Kriteria Verifikasi Fase 3
 - [ ] `npm run lint` dan `npm run build` lulus tanpa error maupun deprecation warning `revalidateTag`; output `next build` menunjukkan halaman `/`, `/blog`, `/[novelSlug]`, `/[novelSlug]/[chapterSlug]`, dan `/blog/[slug]` memanfaatkan caching/ISR secara optimal.
 - [ ] Uji View Page Source (`curl http://localhost:3000/`) pada Beranda: daftar novel **dari seluruh seri** (bukan hanya `main`) beserta tag `<a href="/...">` sudah tercetak lengkap di HTML server awal.
-- [ ] Buka DevTools -> Network saat membuka halaman Chapter: tidak ada lagi request ke `/api/admin/ads-config` maupun `/api/novels?serie=...`; `POST /api/views` mengirim identitas spesifik chapter (`chapterId` / `novelSlug + chapterSlug`).
+- [ ] Buka DevTools -> Network saat membuka halaman Chapter: tidak ada lagi request ke `/api/novels?serie=...`; `POST /api/views` mengirim identitas spesifik chapter (`chapterId` / `novelSlug + chapterSlug`).
 - [ ] Buka DevTools -> Network saat membuka halaman Artikel Blog: tidak ada lagi request `GET /api/articles` yang mengunduh seluruh isi artikel.
 - [ ] Klik kanan tombol "Chapter Pertama", "Chapter Sebelumnya", dan "Chapter Selanjutnya": muncul menu *Open Link in New Tab* karena sudah berupa elemen `<a>` (`<Link>`).
 
@@ -239,7 +244,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 1. **Implementasi Signed Cookie Auth (`src/lib/adminAuth.js` & `src/middleware.js`):**
    - Payload token berisi `{ role: 'admin', exp }` yang ditandatangani dengan HMAC-SHA256 (`ADMIN_SESSION_SECRET`).
    - Cookie diset dengan atribut `HttpOnly`, `SameSite=Strict`, `Path=/`, dan `Secure` (saat `NODE_ENV === 'production'`).
-   - Middleware memblokir akses tanpa sesi valid ke `/admin` (redirect ke `/admin/login`), seluruh request `POST`/`PUT`/`DELETE` ke `/api/*` (kecuali `/api/comments`, `/api/views`, `/api/admin/auth/login`, dan **`/api/admin/auth/logout`**), serta `GET /api/comments/all` dan `POST /api/admin/ads-config`.
+   - Middleware memblokir akses tanpa sesi valid ke `/admin` (redirect ke `/admin/login`), seluruh request `POST`/`PUT`/`DELETE` ke `/api/*` (kecuali `/api/comments`, `/api/views`, `/api/admin/auth/login`, dan **`/api/admin/auth/logout`**), serta `GET /api/comments/all`.
    - **Catatan Pengaman Logout & Deployment Vercel:**
      - Endpoint `POST /api/admin/auth/logout` **wajib masuk daftar pengecualian middleware** agar tetap bisa menghapus cookie setiap saat (tidak pernah melempar HTTP `401` meskipun sesi sudah kedaluwarsa).
      - **Wajib Sebelum Deploy Fase 4 ke Production:** Pasang variabel `ADMIN_PASSWORD` dan `ADMIN_SESSION_SECRET` terlebih dahulu di *Vercel Project Settings -> Environment Variables* sebelum me-merge/deploy Fase 4 agar Anda tidak terkunci di luar `/admin`.
@@ -310,4 +315,4 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 - [ ] Verifikasi regresi menyeluruh di browser (Desktop & Mobile):
   - Beranda (`/`), Detail Novel (`/:novelSlug`), Baca Chapter (`/:novelSlug/:chapterSlug`), Blog (`/blog`, `/blog/:slug`), Wiki (`/wiki`, `/wiki/:slug`), Timeline (`/timeline`), dan halaman informasi (`/about`, `/contact`, `/privacy`, `/disclaimer`).
   - Fitur pembaca: Dark/Light Mode, pengatur ukuran font (RightSidebar & FloatingSettings), Reading Progress Bar, dan tombol "Terakhir dibaca / Lanjut Baca" (`localStorage`).
-  - Monetisasi: AdSense & slot iklan aman tampil di halaman publik sesuai toggle, link Afiliasi Shopee & QR Saweria muncul dengan benar, Popunder tidak ada, dan `/admin` bebas 100% dari script iklan/analitik.
+  - Monetisasi: Google AdSense tampil bersih di halaman publik, link Afiliasi Shopee & QR Saweria muncul dengan benar, tidak ada sisa script/elemen Adsterra, dan `/admin` bebas 100% dari script iklan/analitik.

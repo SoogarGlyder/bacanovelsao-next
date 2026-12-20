@@ -2,9 +2,8 @@
 const nextConfig = {
   trailingSlash: false,
 
-  serverExternalPackages: ['jsdom', 'isomorphic-dompurify'],
-
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: 'https',

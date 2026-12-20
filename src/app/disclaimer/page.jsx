@@ -5,6 +5,9 @@ import styles from '../styles/LandPages.module.css';
 export const metadata = {
   title: 'Disclaimer & Catatan Penerjemah | linkstart.id',
   description: 'Informasi hak cipta dan catatan mengenai terjemahan di linkstart.id',
+  alternates: {
+    canonical: '/disclaimer',
+  },
 };
 
 export default function DisclaimerPage() {
@@ -37,13 +40,13 @@ export default function DisclaimerPage() {
           </p>
           <div className={styles.quoteBox}>
             <p>
-              "Jika novel resmi (Official Release) telah tersedia di negara atau bahasa Anda, kami sangat menyarankan Anda untuk membelinya."
+              &ldquo;Jika novel resmi (Official Release) telah tersedia di negara atau bahasa Anda, kami sangat menyarankan Anda untuk membelinya.&rdquo;
             </p>
           </div>
         </section>
 
         <section className={styles.section}>
-          <h3 className={styles.sectionTitle}>Catatan Penerjemah (Translator's Note)</h3>
+          <h3 className={styles.sectionTitle}>Catatan Penerjemah (Translator&apos;s Note)</h3>
           <p>
             Terjemahan yang Anda baca di sini dikerjakan dengan penuh dedikasi, namun kami menyadari bahwa kami bukanlah penerjemah profesional tersumpah.
           </p>
@@ -52,7 +55,7 @@ export default function DisclaimerPage() {
               <strong>Lokalisasi:</strong> Kami mungkin mengubah sedikit struktur kalimat agar lebih mengalir dan enak dibaca dalam Bahasa Indonesia (tidak kaku/robotik), tanpa mengubah makna aslinya.
             </li>
             <li>
-              <strong>Istilah Teknis:</strong> Istilah game (seperti <em>Switch</em>, <em>Parry</em>, <em>Sword Skill</em>) mungkin tetap dibiarkan dalam Bahasa Inggris atau Katakana untuk menjaga nuansa "MMORPG".
+              <strong>Istilah Teknis:</strong> Istilah game (seperti <em>Switch</em>, <em>Parry</em>, <em>Sword Skill</em>) mungkin tetap dibiarkan dalam Bahasa Inggris atau Katakana untuk menjaga nuansa &ldquo;MMORPG&rdquo;.
             </li>
             <li>
               <strong>Koreksi:</strong> Manusia tempatnya salah. Jika Anda menemukan kesalahan terjemahan fatal atau <em>typo</em> yang mengganggu, jangan ragu untuk memberitahu kami.

@@ -11,9 +11,9 @@
   "categories": ["books", "entertainment"],
   "icons": [
     {
-      "src": "/favicon.ico",
-      "sizes": "64x64 32x32 24x24 16x16",
-      "type": "image/x-icon"
+      "src": "/favicon.png",
+      "sizes": "256x256",
+      "type": "image/png"
     },
     {
       "src": "/icon-256.png",
@@ -24,21 +24,6 @@
       "src": "/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
-    },
-    {
-      "src": "/icon-512-maskable.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "maskable"
-    }
-  ],
-  "shortcuts": [
-    {
-      "name": "Cari Novel",
-      "short_name": "Cari",
-      "description": "Cari novel favoritmu",
-      "url": "/?search=",
-      "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }]
     }
   ]
 }

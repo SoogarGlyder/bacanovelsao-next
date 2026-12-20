@@ -22,7 +22,7 @@ export async function generateMetadata({ params }) {
 
   const rawDesc = novel.synopsis || `Baca novel ${novel.title} Bahasa Indonesia di LinkStart ID.`;
   const cleanDescription = stripHtml(rawDesc).substring(0, 160);
-  const ogImage = novel.cover_image || '/social-cover.jpg';
+  const ogImage = novel.cover_image || '/social-cover.png';
 
   return {
     title: `${novel.title} | linkstart.id`,

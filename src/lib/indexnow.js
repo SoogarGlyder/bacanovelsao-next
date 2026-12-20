@@ -14,6 +14,7 @@ export async function pingIndexNow(urls) {
     const response = await fetch('https://www.bing.com/indexnow', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      signal: AbortSignal.timeout(3500),
       body: JSON.stringify({
         host: HOST,
         key: KEY,

@@ -2,6 +2,7 @@ import { NextResponse } from 'next/server';
 import dbConnect from '@/lib/dbConnect';
 import Novel from '@/models/Novel';
 import Chapter from '@/models/Chapter';
+import { pingIndexNow } from '@/lib/indexnow';
 
 export const dynamic = 'force-dynamic';
 
@@ -22,6 +23,10 @@ export async function PUT(request, { params }) {
         { success: false, error: 'Novel tidak ditemukan' },
         { status: 404 }
       );
+    }
+
+    if (updatedNovel.novel_slug) {
+      await pingIndexNow(`/${updatedNovel.novel_slug}`);
     }
 
     return NextResponse.json({ success: true, data: updatedNovel }, { status: 200 });
@@ -49,6 +54,10 @@ export async function DELETE(request, { params }) {
     }
 
     await Chapter.deleteMany({ novel: id });
+
+    if (deletedNovel.novel_slug) {
+      await pingIndexNow(`/${deletedNovel.novel_slug}`);
+    }
 
     return NextResponse.json(
       { success: true, message: 'Novel dan semua chapternya berhasil dihapus' }, 

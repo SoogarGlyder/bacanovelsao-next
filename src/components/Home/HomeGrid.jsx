@@ -30,7 +30,7 @@ export default function HomeGrid({ activeSerie }) {
 
   return (
     <div className={styles.gallery}>
-      {novels.map((novel) => {
+      {novels.map((novel, index) => {
         const href = `/${novel.novel_slug}`; 
         return (
           <Link 
@@ -40,12 +40,12 @@ export default function HomeGrid({ activeSerie }) {
           >
             <div style={{ position: 'relative', width: '100%', height: '100%' }}>
               <Image 
-                src={novel.cover_image || 'https://via.placeholder.com/250x350'}
+                src={novel.cover_image || '/images/placeholder-cover.svg'}
                 alt={novel.title}
                 fill
                 sizes="(max-width: 768px) 50vw, (max-width: 1200px) 33vw, 20vw"
                 className={styles.cardImage}
-                priority={false}
+                loading={index < 4 ? 'eager' : 'lazy'}
               />
             </div>
             <figcaption className={styles.caption}>

@@ -22,7 +22,7 @@ export const metadata = {
     type: 'website',
     images: [
       {
-        url: '/social-cover.jpg',
+        url: '/social-cover.png',
         width: 1200,
         height: 630,
         alt: 'Blog Link Start ID',
@@ -33,7 +33,7 @@ export const metadata = {
     card: 'summary_large_image',
     title: 'Blog & Artikel | linkstart.id',
     description: 'Update berita terbaru, panduan, pembahasan mendalam, dan teori menarik seputar dunia novel Sword Art Online dan Underworld hanya di linkstart.id.',
-    images: ['/social-cover.jpg'],
+    images: ['/social-cover.png'],
   },
 };
 
@@ -93,7 +93,7 @@ export default async function ArticleListPage() {
       ) : (
         <div className={styles.grid}>
           {articles.map((article) => {
-            const displayImage = article.image || '/social-cover.jpg'; 
+            const displayImage = article.image || '/social-cover.png'; 
             
             return (
               <Link href={`/blog/${article.slug}`} key={article._id} className={styles.card}>

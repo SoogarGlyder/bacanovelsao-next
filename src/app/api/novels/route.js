@@ -67,8 +67,7 @@ export async function POST(request) {
     const newNovel = await Novel.create(newNovelData);
 
     // 🚀 PING INDEXNOW: Memberitahu mesin pencari bahwa ada novel baru
-    // Kita jalankan tanpa 'await' agar tidak menghambat response ke Admin
-    pingIndexNow(`/${novel_slug}`);
+    await pingIndexNow(`/${newNovel.novel_slug || novel_slug}`);
 
     return NextResponse.json({ success: true, data: newNovel }, { status: 201 });
 

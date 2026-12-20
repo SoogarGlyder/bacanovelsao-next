@@ -6,6 +6,9 @@ import WikiList from './WikiList';
 export const metadata = {
   title: 'Database & Ensiklopedia SAO | linkstart.id',
   description: 'Kumpulan biodata karakter, guild, dan lokasi penting di dunia Sword Art Online.',
+  alternates: {
+    canonical: '/wiki',
+  },
 };
 
 export default function WikiIndexPage() {

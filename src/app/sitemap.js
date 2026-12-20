@@ -2,6 +2,7 @@ import dbConnect from '@/lib/dbConnect';
 import Novel from '@/models/Novel';
 import Chapter from '@/models/Chapter';
 import Article from '@/models/Article';
+import { WIKI_DATA } from '@/data/wikiData';
 
 // ⚠️ UBAH INI: Tambahkan www
 const BASE_URL = 'https://www.linkstart.id';
@@ -25,8 +26,8 @@ export default async function sitemap() {
       .lean(),
 
     Article.find({})
-      .select('slug updatedAt date')
-      .sort({ date: -1 })
+      .select('slug updatedAt createdAt')
+      .sort({ createdAt: -1 })
       .lean()
   ]);
 
@@ -42,6 +43,18 @@ export default async function sitemap() {
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/timeline`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/wiki`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.8,
     },
     {
       url: `${BASE_URL}/about`,
@@ -91,10 +104,17 @@ export default async function sitemap() {
 
   const articleRoutes = articles.map((article) => ({
     url: `${BASE_URL}/blog/${article.slug}`,
-    lastModified: article.updatedAt || article.date || new Date(),
+    lastModified: article.updatedAt || article.createdAt || new Date(),
     changeFrequency: 'weekly',
     priority: 0.7,
   }));
 
-  return [...routes, ...novelRoutes, ...chapterRoutes, ...articleRoutes];
+  const wikiRoutes = Object.keys(WIKI_DATA).map((slug) => ({
+    url: `${BASE_URL}/wiki/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
+
+  return [...routes, ...wikiRoutes, ...novelRoutes, ...chapterRoutes, ...articleRoutes];
 }

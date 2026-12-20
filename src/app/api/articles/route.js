@@ -16,7 +16,7 @@ export async function POST(request) {
 
     // 🚀 PING INDEXNOW: Memberitahu Bing bahwa ada Artikel Blog baru
     if (newArticle.slug) {
-      pingIndexNow(`/blog/${newArticle.slug}`);
+      await pingIndexNow(`/blog/${newArticle.slug}`);
     }
 
     return NextResponse.json({ success: true, article: newArticle }, { status: 201 });

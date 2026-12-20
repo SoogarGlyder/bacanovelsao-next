@@ -28,7 +28,7 @@ export async function POST(request) {
 
     // 3. 🚀 PING INDEXNOW: Mengirim URL chapter yang baru rilis ke Bing
     if (parentNovel && newChapter.chapter_slug) {
-      pingIndexNow(`/${parentNovel.novel_slug}/${newChapter.chapter_slug}`);
+      await pingIndexNow(`/${parentNovel.novel_slug}/${newChapter.chapter_slug}`);
     }
 
     return NextResponse.json({ success: true, data: newChapter }, { status: 201 });

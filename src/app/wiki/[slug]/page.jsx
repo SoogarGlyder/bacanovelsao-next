@@ -1,9 +1,18 @@
 import React from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
+import sanitizeHtml from 'sanitize-html';
 import { WIKI_DATA } from '@/data/wikiData'; 
 import styles from './WikiDetail.module.css';
 import WikiImageViewer from './WikiImageViewer';
+
+const WIKI_SANITIZE_OPTIONS = {
+  allowedTags: ['em', 'strong', 'i', 'b', 'a', 'br', 'span'],
+  allowedAttributes: {
+    a: ['href', 'target', 'rel'],
+    span: ['class', 'style'],
+  },
+};
 
 const formatDescription = (text) => {
   if (!text) return null;
@@ -11,7 +20,7 @@ const formatDescription = (text) => {
     <p 
       key={index} 
       className={styles.descParagraph}
-      dangerouslySetInnerHTML={{ __html: paragraph }}
+      dangerouslySetInnerHTML={{ __html: sanitizeHtml(paragraph, WIKI_SANITIZE_OPTIONS) }}
     />
   ));
 };
@@ -21,7 +30,7 @@ const formatInfoValue = (text) => {
   return text.split('\n').map((line, idx) => (
     <div 
       key={idx}
-      dangerouslySetInnerHTML={{ __html: line }}
+      dangerouslySetInnerHTML={{ __html: sanitizeHtml(line, WIKI_SANITIZE_OPTIONS) }}
     />
   ));
 };
@@ -40,7 +49,10 @@ export async function generateMetadata({ params }) {
 
   return {
     title: `${data.name} | Wiki | linkstart.id`,
-    description: cleanDescription.substring(0, 160) + '...', 
+    description: cleanDescription.substring(0, 160) + '...',
+    alternates: {
+      canonical: `/wiki/${slug}`,
+    },
   };
 }
 
@@ -54,18 +66,21 @@ export default async function WikiDetailPage({ params }) {
   }
 
   const mainImage = entry.images && entry.images.length > 0 ? entry.images[0].url : null;
+  const plainDescription = entry.description
+    ? entry.description.replace(/<[^>]*>?/gm, '')
+    : '';
 
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': entry.type === 'character' ? 'Person' : 
              entry.type === 'guild' ? 'Organization' : 'Place',
     name: entry.name,
-    description: entry.description,
-    image: mainImage ? `https://linkstart.id${mainImage}` : undefined,
-    url: `https://linkstart.id/wiki/${slug}`,
+    description: plainDescription,
+    image: mainImage ? `https://www.linkstart.id${mainImage}` : undefined,
+    url: `https://www.linkstart.id/wiki/${slug}`,
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': `https://linkstart.id/wiki/${slug}`
+      '@id': `https://www.linkstart.id/wiki/${slug}`
     }
   };
   
@@ -159,13 +174,34 @@ export default async function WikiDetailPage({ params }) {
               <div className={styles.timelineSection}>
                 <h3 className={styles.sectionTitle}>Kejadian</h3>
                 <ul className={styles.timelineList}>
-                  {entry.appearances.map((item, idx) => (
-                    <li key={idx}>
-                      <Link href={item.url} className={styles.timelineLink}>
-                        📖 {item.title}
-                      </Link>
-                    </li>
-                  ))}
+                  {entry.appearances.map((item, idx) => {
+                    const hasValidUrl = Boolean(item.url && item.url !== '#');
+                    return (
+                      <li key={idx}>
+                        {hasValidUrl ? (
+                          <Link href={item.url} className={styles.timelineLink}>
+                            📖 {item.title}
+                          </Link>
+                        ) : (
+                          <div
+                            style={{
+                              display: 'flex',
+                              alignItems: 'center',
+                              gap: '10px',
+                              padding: '12px',
+                              borderRadius: '8px',
+                              color: 'var(--foreground)',
+                              opacity: 0.85,
+                              background: 'rgba(255,255,255,0.02)',
+                              marginBottom: '8px',
+                            }}
+                          >
+                            📖 {item.title}
+                          </div>
+                        )}
+                      </li>
+                    );
+                  })}
                 </ul>
               </div>
             )}

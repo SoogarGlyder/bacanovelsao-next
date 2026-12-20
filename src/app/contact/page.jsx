@@ -4,6 +4,9 @@ import styles from '../styles/LandPages.module.css';
 export const metadata = {
   title: 'Hubungi Kami | linkstart.id',
   description: 'Hubungi tim linkstart.id untuk memberikan saran, melaporkan error pada chapter novel, request terjemahan, atau mendiskusikan peluang kerjasama bisnis.',
+  alternates: {
+    canonical: '/contact',
+  },
 };
 
 export default function ContactPage() {

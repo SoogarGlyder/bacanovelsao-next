@@ -74,7 +74,7 @@ export default function NovelClient({ initialNovel, initialChapters }) {
               height={0}
               sizes="(max-width: 768px) 100vw, 800px"
               style={{ width: '100%', height: 'auto' }}
-              loading="lazy"
+              loading="eager"
               quality={85}
             />
           </div>

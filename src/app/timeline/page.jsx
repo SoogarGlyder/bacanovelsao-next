@@ -91,7 +91,7 @@ const TIMELINE_DATA = [
     items: [
       {
         serie: "Sword Art Online Progressive 001 | Bagian 1",
-        title: "Di hari ketujuh, Kirito mulai merasakan tekanan batin yang membuatnya tidak bisa tidur.",
+        title: "Hampir sebulan sejak SAO dimulai, Kirito menjelajahi labirin Lantai 1 dan pertama kali bertemu Asuna yang bertarung seorang diri.",
         url: "/progressive-i/aria-malam-tanpa-bintang-1",
       }
     ]
@@ -101,6 +101,9 @@ const TIMELINE_DATA = [
 export const metadata = {
   title: 'Timeline Kronologis | linkstart.id',
   description: 'Panduan lengkap timeline kronologis urutan membaca novel Sword Art Online (Main Series dan Progressive) berdasarkan waktu kejadian di dunia Aincrad.',
+  alternates: {
+    canonical: '/timeline',
+  },
 };
 
 export default function TimelinePage() {
@@ -122,19 +125,32 @@ export default function TimelinePage() {
             <span className={styles.eventDescription}>{block.event}</span>
           </div>
           <div className={styles.chapterList}>
-            {block.items.map((item, index) => (
-              <Link 
-                key={index} 
-                href={item.url} 
-                className={styles.chapterItem}
-              >
-                <div className={styles.itemContent}>
-                  <span className={styles.serieLabel}>{item.serie}</span>
-                  <span className={styles.chapterTitle}>{item.title}</span>
-                </div>
-                <div className={styles.arrow}>›</div>
-              </Link>
-            ))}
+            {block.items.map((item, index) => {
+              const hasValidUrl = Boolean(item.url && item.url !== '#');
+              if (!hasValidUrl) {
+                return (
+                  <div key={index} className={styles.chapterItem}>
+                    <div className={styles.itemContent}>
+                      <span className={styles.serieLabel}>{item.serie}</span>
+                      <span className={styles.chapterTitle}>{item.title}</span>
+                    </div>
+                  </div>
+                );
+              }
+              return (
+                <Link 
+                  key={index} 
+                  href={item.url} 
+                  className={styles.chapterItem}
+                >
+                  <div className={styles.itemContent}>
+                    <span className={styles.serieLabel}>{item.serie}</span>
+                    <span className={styles.chapterTitle}>{item.title}</span>
+                  </div>
+                  <div className={styles.arrow}>›</div>
+                </Link>
+              );
+            })}
           </div>
 
         </section>

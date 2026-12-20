@@ -8,7 +8,6 @@ export default function robots() {
       disallow: [
         '/admin/',
         '/api/',
-        '/_next/',
       ],
     },
     sitemap: `${baseUrl}/sitemap.xml`,

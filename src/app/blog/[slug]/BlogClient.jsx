@@ -193,7 +193,7 @@ export default function BlogClient({ article }) {
                             <Link href={`/blog/${rel.slug}`} key={rel._id} className={styles.relatedCard}>
                                 <div className={styles.relatedImageWrapper}>
                                     <Image 
-                                        src={rel.image || '/images/no-image.jpg'} 
+                                        src={rel.image || '/images/placeholder-cover.svg'} 
                                         alt={rel.title}
                                         fill
                                         sizes="(max-width: 768px) 100vw, 33vw"

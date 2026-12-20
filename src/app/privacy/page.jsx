@@ -5,6 +5,9 @@ import styles from '../styles/LandPages.module.css';
 export const metadata = {
   title: 'Kebijakan Privasi | linkstart.id',
   description: 'Kebijakan privasi penggunaan website linkstart.id.',
+  alternates: {
+    canonical: '/privacy',
+  },
 };
 
 export default function PrivacyPage() {
@@ -44,7 +47,7 @@ export default function PrivacyPage() {
           <section className={styles.section}>
             <h3 className={styles.sectionTitle}>2. Cookies dan Web Beacons</h3>
             <p>
-              linkstart.id menggunakan "cookies" untuk menyimpan informasi tentang preferensi pengunjung, merekam informasi spesifik pengguna pada halaman mana yang diakses atau dikunjungi pengguna, serta menyesuaikan konten halaman web kami berdasarkan jenis browser pengunjung atau informasi lain yang dikirimkan pengunjung melalui browser mereka.
+              linkstart.id menggunakan &ldquo;cookies&rdquo; untuk menyimpan informasi tentang preferensi pengunjung, merekam informasi spesifik pengguna pada halaman mana yang diakses atau dikunjungi pengguna, serta menyesuaikan konten halaman web kami berdasarkan jenis browser pengunjung atau informasi lain yang dikirimkan pengunjung melalui browser mereka.
             </p>
           </section>
 

@@ -36,7 +36,7 @@ File ini berisi aturan arsitektur, batasan bisnis, dan standar verifikasi yang *
   - Atribut: `data-math`, `src`, `alt`, `width`, `height`, `title`, `href`, `target`, `class`, `style`, `id`
   - Tag: `<em>`, `<strong>`, `<i>`, `<b>`, `<img>`, `<h2>`, `<h3>`, `<blockquote>`, `<ul>`, `<ol>`, `<li>`, `<p>`, `<br>`, `<hr>`, `<div>`, `<span>`, `<a>`
   - Konversi baris baru (`\n`) yang sudah dipakai di konten lama.
-- **Keamanan `next/image`:** Jangan biarkan URL gambar dari host di luar `remotePatterns` (`next.config.mjs`) menyebabkan runtime crash; fallback otomatis ke tag `<img>` standar bila domain tidak terdaftar.
+- **Keamanan `next/image`:** `images.unoptimized: true` aktif di `next.config.mjs` untuk mencegah error `500` proxy `/_next/image` pada gambar eksternal. Tetap pastikan URL gambar dari host di luar `remotePatterns` tidak menyebabkan runtime crash (fallback otomatis ke tag `<img>` standar bila domain tidak terdaftar).
 
 ### C. Integritas Database & Keamanan
 - **Zero Breaking Change pada Data MongoDB:** Jangan mengubah nama field dokumen existing secara destruktif. Semua data lama (`Novel`, `Chapter`, `Article`, `Comment`, `Setting`) harus tetap terbaca.
@@ -47,9 +47,9 @@ File ini berisi aturan arsitektur, batasan bisnis, dan standar verifikasi yang *
 - **Proteksi Admin:** Jangan pernah membuka akses `/admin` atau operasi tulis API (`POST`/`PUT`/`DELETE`, kecuali endpoint publik yang diizinkan seperti komentar, views, login/logout) tanpa autentikasi sesi yang valid.
 
 ### D. Monetisasi & Isolasi `/admin`
-- **DILARANG keras** memasang atau mengembalikan script **Popunder Adsterra** demi keamanan akun Google AdSense dan Core Web Vitals.
-- Prioritas monetisasi: Google AdSense + Afiliasi Shopee + Saweria (serta slot non-intrusif yang dikontrol via `Setting`).
-- **Isolasi `/admin`:** Route `/admin` dan `/admin/*` wajib **100% bebas** dari script iklan (`adsbygoogle`, Adsterra) maupun script analitik pengunjung (Google Analytics, Vercel Analytics/Speed Insights).
+- **DILARANG keras** memasang atau mengembalikan **seluruh format iklan Adsterra** (Popunder, Sociobar, Native Banner, Smartlink) demi keamanan akun Google AdSense dan Core Web Vitals.
+- Fokus monetisasi: **Google AdSense + Afiliasi Shopee + Saweria**.
+- **Isolasi `/admin`:** Route `/admin` dan `/admin/*` wajib **100% bebas** dari script iklan (`adsbygoogle`, dll.) maupun script analitik pengunjung (Google Analytics, Vercel Analytics/Speed Insights).
 
 ### E. Performa, Caching & Next.js 16
 - **DILARANG melakukan operasi tulis DB saat render Server Component** (misalnya `$inc: { views: 1 }` di dalam `page.jsx`). Penghitungan views dilakukan lewat endpoint client ringan.
