@@ -1,46 +1,57 @@
+'use client';
+
 import React, { useState, useEffect, useMemo } from 'react';
 
-function NovelListAdmin({ onEditNovel, styles }) {
+function NovelListAdmin({ onEditNovel, refreshToggle: parentRefresh, styles }) {
   const [novels, setNovels] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
-  const [refreshToggle, setRefreshToggle] = useState(false);
+  const [localRefresh, setLocalRefresh] = useState(0);
   const [searchTerm, setSearchTerm] = useState('');
-  const [sortConfig, setSortConfig] = useState({ key: 'title', direction: 'ascending' });
+  const [sortConfig, setSortConfig] = useState({
+    key: 'title',
+    direction: 'ascending',
+  });
 
   useEffect(() => {
+    let active = true;
     const fetchAllNovels = async () => {
-        setLoading(true);
-        setError(null);
-        try {
-            const response = await fetch('/api/novels'); 
-            if (!response.ok) throw new Error('Gagal mengambil data novel.');
-            
-            const data = await response.json();
-            const list = Array.isArray(data) ? data : (data.data || []);
-            setNovels(list);
-        } catch (err) {
-            setError(err.message);
-        } finally {
-            setLoading(false);
-        }
+      setLoading(true);
+      setError(null);
+      try {
+        const response = await fetch('/api/novels');
+        if (!response.ok) throw new Error('Gagal mengambil data novel.');
+
+        const data = await response.json();
+        const list = Array.isArray(data) ? data : data.data || [];
+        if (active) setNovels(list);
+      } catch (err) {
+        if (active) setError(err.message);
+      } finally {
+        if (active) setLoading(false);
+      }
     };
     fetchAllNovels();
-  }, [refreshToggle]);
+    return () => {
+      active = false;
+    };
+  }, [parentRefresh, localRefresh]);
 
   const handleDelete = async (id, title) => {
-    if (!window.confirm(`Yakin hapus novel "${title}"? SEMUA CHAPTER JUGA HILANG!`)) return;
+    if (!window.confirm(`Yakin hapus novel "${title}"? SEMUA CHAPTER JUGA HILANG!`)) {
+      return;
+    }
 
     setLoading(true);
     try {
       const res = await fetch(`/api/novels/${id}`, { method: 'DELETE' });
-      
-      if(!res.ok) {
-        const errData = await res.json();
-        throw new Error(errData.error || "Gagal hapus");
+
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.error || 'Gagal hapus');
       }
-      
-      setRefreshToggle(prev => !prev); 
+
+      setLocalRefresh((prev) => prev + 1);
       alert(`Novel "${title}" berhasil dihapus.`);
     } catch (err) {
       alert(err.message);
@@ -62,21 +73,22 @@ function NovelListAdmin({ onEditNovel, styles }) {
 
     if (searchTerm) {
       const lowerSearch = searchTerm.toLowerCase();
-      items = items.filter(item => 
-        item.title.toLowerCase().includes(lowerSearch) ||
-        item.serie.toLowerCase().includes(lowerSearch) ||
-        item.novel_slug.toLowerCase().includes(lowerSearch)
+      items = items.filter(
+        (item) =>
+          (item.title || '').toLowerCase().includes(lowerSearch) ||
+          (item.serie || '').toLowerCase().includes(lowerSearch) ||
+          (item.novel_slug || '').toLowerCase().includes(lowerSearch)
       );
     }
 
     if (sortConfig.key) {
       items.sort((a, b) => {
-        let valA = a[sortConfig.key];
-        let valB = b[sortConfig.key];
-        
+        let valA = a[sortConfig.key] || '';
+        let valB = b[sortConfig.key] || '';
+
         if (sortConfig.key === 'last_updated' || sortConfig.key === 'createdAt') {
-            valA = new Date(valA).getTime();
-            valB = new Date(valB).getTime();
+          valA = new Date(valA).getTime();
+          valB = new Date(valB).getTime();
         }
 
         if (valA < valB) return sortConfig.direction === 'ascending' ? -1 : 1;
@@ -92,70 +104,92 @@ function NovelListAdmin({ onEditNovel, styles }) {
     return sortConfig.direction === 'ascending' ? '↑' : '↓';
   };
 
-  if (loading && novels.length === 0) return <p>Memuat data novel...</p>;
-
   return (
-    <div className={styles.tableWrapper}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '15px' }}>
-        <input 
-          type="text" 
-          placeholder="Cari Judul / Seri..." 
-          value={searchTerm}
-          onChange={(e) => setSearchTerm(e.target.value)}
-          style={{ padding: '8px', width: '300px', border: '1px solid #ccc', borderRadius: '4px' }}
-        />
-        <button 
-          onClick={() => setRefreshToggle(prev => !prev)}
+    <div className={styles.listContainer}>
+      {error && <p className={styles.error}>{error}</p>}
+
+      <div className={styles.listToolbar}>
+        <div className={styles.toolbarGroup}>
+          <input
+            type="text"
+            placeholder="Cari judul, seri, atau slug novel..."
+            value={searchTerm}
+            onChange={(e) => setSearchTerm(e.target.value)}
+            className={styles.searchInput}
+          />
+        </div>
+        <button
+          type="button"
+          onClick={() => setLocalRefresh((prev) => prev + 1)}
           disabled={loading}
-          style={{ cursor:'pointer', padding: '8px 15px' }}
+          className={styles.refreshBtn}
         >
-          Refresh Data
+          {loading ? 'Memuat...' : 'Refresh Data'}
         </button>
       </div>
 
-      <table className={styles.novelTable}>
-        <thead>
-          <tr>
-            <th onClick={() => requestSort('title')} style={{cursor:'pointer'}}>
-              Judul {getSortIcon('title')}
-            </th>
-            <th onClick={() => requestSort('serie')} style={{cursor:'pointer'}}>
-              Seri {getSortIcon('serie')}
-            </th>
-            <th onClick={() => requestSort('novel_slug')} style={{cursor:'pointer'}}>
-              Slug {getSortIcon('novel_slug')}
-            </th>
-            <th>Aksi</th>
-          </tr>
-        </thead>
-        <tbody>
-          {processedNovels.length > 0 ? (
-            processedNovels.map((novel) => (
-              <tr key={novel._id}>
-                <td>{novel.title}</td>
-                <td>{novel.serie}</td>
-                <td>{novel.novel_slug}</td>
-                <td>
-                  <button 
-                    onClick={() => onEditNovel(novel)}
-                    style={{ marginRight: '5px', backgroundColor: '#ffd700', color: '#333', border:'none', padding:'5px 10px', borderRadius:'4px', cursor:'pointer' }}
-                  >
-                    Edit
-                  </button>
-                  <button 
-                    onClick={() => handleDelete(novel._id, novel.title)}
-                    style={{ backgroundColor: '#ff6347', color: 'white', border:'none', padding:'5px 10px', borderRadius:'4px', cursor:'pointer' }}
-                  >
-                    Hapus
-                  </button>
+      <div className={styles.tableWrapper}>
+        <table className={styles.novelTable}>
+          <thead>
+            <tr>
+              <th onClick={() => requestSort('title')} style={{ cursor: 'pointer' }}>
+                Judul {getSortIcon('title')}
+              </th>
+              <th onClick={() => requestSort('serie')} style={{ cursor: 'pointer' }}>
+                Seri {getSortIcon('serie')}
+              </th>
+              <th onClick={() => requestSort('novel_slug')} style={{ cursor: 'pointer' }}>
+                Slug {getSortIcon('novel_slug')}
+              </th>
+              <th style={{ width: '135px' }}>Aksi</th>
+            </tr>
+          </thead>
+          <tbody>
+            {loading && novels.length === 0 ? (
+              <tr>
+                <td colSpan="4" style={{ textAlign: 'center', padding: '20px' }}>
+                  Memuat data novel...
                 </td>
               </tr>
-            ))
-          ) : (
-            <tr><td colSpan="4" style={{textAlign:'center'}}>Tidak ada data ditemukan.</td></tr>
-          )}
-        </tbody>
-      </table>
+            ) : processedNovels.length > 0 ? (
+              processedNovels.map((novel) => (
+                <tr key={novel._id}>
+                  <td>{novel.title}</td>
+                  <td>{novel.serie}</td>
+                  <td>
+                    <code>{novel.novel_slug}</code>
+                  </td>
+                  <td>
+                    <div className={styles.actionCell}>
+                      <button
+                        type="button"
+                        onClick={() => onEditNovel(novel)}
+                        className={styles.btnEdit}
+                      >
+                        Edit
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleDelete(novel._id, novel.title)}
+                        disabled={loading}
+                        className={styles.btnDanger}
+                      >
+                        Hapus
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              ))
+            ) : (
+              <tr>
+                <td colSpan="4" style={{ textAlign: 'center', padding: '20px' }}>
+                  Tidak ada data ditemukan.
+                </td>
+              </tr>
+            )}
+          </tbody>
+        </table>
+      </div>
     </div>
   );
 }

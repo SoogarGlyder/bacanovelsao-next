@@ -4,6 +4,9 @@ import dbConnect from '@/lib/dbConnect';
 import Chapter from '@/models/Chapter';
 import Novel from '@/models/Novel';
 import { pingIndexNow } from '@/lib/indexnow'; // 🔥 Import fungsi IndexNow
+import { getChapters, getChaptersPaginated } from '@/services/chapterService';
+
+export const dynamic = 'force-dynamic';
 
 export async function POST(request) {
   try {
@@ -63,18 +66,45 @@ export async function POST(request) {
 
 export async function GET(request) {
   try {
-    await dbConnect();
     const { searchParams } = new URL(request.url);
-    const novelId = searchParams.get('novel');
+    const novelId = searchParams.get('novel') || undefined;
+    const search = searchParams.get('search') || searchParams.get('q') || undefined;
+    const pageParam = searchParams.get('page');
+    const limitParam = searchParams.get('limit');
+    const sortBy = searchParams.get('sortBy') || 'chapter_number';
+    const sortDir = searchParams.get('sortDir') || 'asc';
 
-    let query = {};
-    if (novelId) {
-      query = { novel: novelId };
+    if (pageParam || limitParam) {
+      const result = await getChaptersPaginated({
+        novelId,
+        search,
+        page: pageParam || 1,
+        limit: limitParam || 20,
+        sortBy,
+        sortDir,
+        includeContent: false,
+      });
+
+      return NextResponse.json(
+        {
+          success: true,
+          data: result.items,
+          meta: {
+            total: result.total,
+            page: result.page,
+            limit: result.limit,
+            totalPages: result.totalPages,
+          },
+        },
+        { status: 200 }
+      );
     }
 
-    const chapters = await Chapter.find(query)
-      .populate('novel', 'title')
-      .sort({ chapter_number: 1 });
+    const chapters = await getChapters({
+      novelId,
+      search,
+      includeContent: false,
+    });
 
     return NextResponse.json(chapters, { status: 200 });
 

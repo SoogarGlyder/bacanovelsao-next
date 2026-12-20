@@ -48,10 +48,39 @@ export async function getChaptersByNovelId(novelId, { includeContent = false } =
   return chapters.map(serializeChapter);
 }
 
-export async function getChapters({ novelId, includeContent = false } = {}) {
+function escapeRegex(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function buildChapterFilter({ novelId, search } = {}) {
+  const filter = {};
+
+  if (novelId && mongoose.Types.ObjectId.isValid(novelId)) {
+    filter.novel = novelId;
+  }
+
+  const trimmedSearch = typeof search === 'string' ? search.trim() : '';
+  if (trimmedSearch) {
+    const regex = new RegExp(escapeRegex(trimmedSearch), 'i');
+    const orConditions = [{ title: regex }, { chapter_slug: regex }];
+    const numericSearch = Number(trimmedSearch);
+    if (!Number.isNaN(numericSearch) && Number.isFinite(numericSearch)) {
+      orConditions.push({ chapter_number: numericSearch });
+    }
+    filter.$or = orConditions;
+  }
+
+  return filter;
+}
+
+export async function getChapters({
+  novelId,
+  search,
+  includeContent = false,
+} = {}) {
   await dbConnect();
 
-  const filter = novelId ? { novel: novelId } : {};
+  const filter = buildChapterFilter({ novelId, search });
   let query = Chapter.find(filter)
     .populate('novel', 'title novel_slug')
     .sort({ chapter_number: 1 });
@@ -62,6 +91,63 @@ export async function getChapters({ novelId, includeContent = false } = {}) {
 
   const chapters = await query.lean();
   return chapters.map(serializeChapter);
+}
+
+export async function getChaptersPaginated({
+  novelId,
+  search,
+  page = 1,
+  limit = 20,
+  sortBy = 'createdAt',
+  sortDir = 'desc',
+  includeContent = false,
+} = {}) {
+  await dbConnect();
+
+  const safePage = Math.max(1, Number.parseInt(page, 10) || 1);
+  const safeLimit = Math.min(100, Math.max(1, Number.parseInt(limit, 10) || 20));
+  const skip = (safePage - 1) * safeLimit;
+
+  const filter = buildChapterFilter({ novelId, search });
+
+  const allowedSortFields = new Set([
+    'chapter_number',
+    'title',
+    'chapter_slug',
+    'createdAt',
+    'updatedAt',
+  ]);
+  const resolvedSortField = allowedSortFields.has(sortBy) ? sortBy : 'chapter_number';
+  const resolvedSortDir = sortDir === 'desc' ? -1 : 1;
+  const sortOptions =
+    resolvedSortField === 'chapter_number'
+      ? { chapter_number: resolvedSortDir, createdAt: -1 }
+      : { [resolvedSortField]: resolvedSortDir, chapter_number: 1 };
+
+  let listQuery = Chapter.find(filter)
+    .populate('novel', 'title novel_slug')
+    .sort(sortOptions)
+    .skip(skip)
+    .limit(safeLimit);
+
+  if (!includeContent) {
+    listQuery = listQuery.select('-content');
+  }
+
+  const [chapters, total] = await Promise.all([
+    listQuery.lean(),
+    Chapter.countDocuments(filter),
+  ]);
+
+  const totalPages = Math.max(1, Math.ceil(total / safeLimit));
+
+  return {
+    items: chapters.map(serializeChapter),
+    total,
+    page: Math.min(safePage, totalPages),
+    limit: safeLimit,
+    totalPages,
+  };
 }
 
 export async function getChapterById(chapterId) {

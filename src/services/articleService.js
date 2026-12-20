@@ -19,15 +19,35 @@ export function serializeArticle(doc) {
   };
 }
 
-export async function getArticles({ includeContent = false, limit } = {}) {
+function escapeRegex(value) {
+  return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function buildArticleFilter({ search } = {}) {
+  const filter = {};
+  const trimmedSearch = typeof search === 'string' ? search.trim() : '';
+
+  if (trimmedSearch) {
+    const regex = new RegExp(escapeRegex(trimmedSearch), 'i');
+    filter.$or = [
+      { title: regex },
+      { slug: regex },
+      { subtitle: regex },
+      { tags: regex },
+    ];
+  }
+
+  return filter;
+}
+
+export async function getArticles({ includeContent = false, limit, search } = {}) {
   await dbConnect();
 
-  let query = Article.find({}).sort({ createdAt: -1 });
+  const filter = buildArticleFilter({ search });
+  let query = Article.find(filter).sort({ createdAt: -1 });
 
   if (!includeContent) {
-    query = query.select(
-      'title subtitle slug author date image tags excerpt views createdAt updatedAt'
-    );
+    query = query.select('-content');
   }
 
   if (typeof limit === 'number' && limit > 0) {
@@ -36,6 +56,45 @@ export async function getArticles({ includeContent = false, limit } = {}) {
 
   const articles = await query.lean();
   return articles.map(serializeArticle);
+}
+
+export async function getArticlesPaginated({
+  search,
+  page = 1,
+  limit = 15,
+  includeContent = false,
+} = {}) {
+  await dbConnect();
+
+  const safePage = Math.max(1, Number.parseInt(page, 10) || 1);
+  const safeLimit = Math.min(100, Math.max(1, Number.parseInt(limit, 10) || 15));
+  const skip = (safePage - 1) * safeLimit;
+
+  const filter = buildArticleFilter({ search });
+
+  let listQuery = Article.find(filter)
+    .sort({ createdAt: -1 })
+    .skip(skip)
+    .limit(safeLimit);
+
+  if (!includeContent) {
+    listQuery = listQuery.select('-content');
+  }
+
+  const [articles, total] = await Promise.all([
+    listQuery.lean(),
+    Article.countDocuments(filter),
+  ]);
+
+  const totalPages = Math.max(1, Math.ceil(total / safeLimit));
+
+  return {
+    items: articles.map(serializeArticle),
+    total,
+    page: Math.min(safePage, totalPages),
+    limit: safeLimit,
+    totalPages,
+  };
 }
 
 const getCachedPublicArticles = unstable_cache(

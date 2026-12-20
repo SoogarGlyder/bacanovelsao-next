@@ -4,6 +4,8 @@ import dbConnect from '@/lib/dbConnect';
 import Article from '@/models/Article';
 import { pingIndexNow } from '@/lib/indexnow'; // 🔥 Import fungsi IndexNow
 
+export const dynamic = 'force-dynamic';
+
 // GET: Ambil 1 artikel (untuk mengisi form Edit)
 export async function GET(request, { params }) {
   const { id } = await params;

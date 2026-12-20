@@ -1,46 +1,147 @@
-import React, { useState, useEffect, useMemo } from 'react';
+'use client';
+
+import React, { useState, useEffect, useCallback } from 'react';
+
+const PAGE_LIMIT = 20;
 
 function ChapterListAdmin({ onEditChapter, refreshToggle, styles }) {
   const [chapters, setChapters] = useState([]);
+  const [novels, setNovels] = useState([]);
+  const [selectedNovel, setSelectedNovel] = useState('');
+  const [searchInput, setSearchInput] = useState('');
+  const [debouncedSearch, setDebouncedSearch] = useState('');
+  const [sortConfig, setSortConfig] = useState({
+    key: 'createdAt',
+    direction: 'desc',
+  });
+  const [page, setPage] = useState(1);
+  const [meta, setMeta] = useState({
+    total: 0,
+    page: 1,
+    limit: PAGE_LIMIT,
+    totalPages: 1,
+  });
+
   const [loading, setLoading] = useState(true);
+  const [loadingEditId, setLoadingEditId] = useState(null);
   const [error, setError] = useState(null);
-  const [searchTerm, setSearchTerm] = useState('');
-  const [sortConfig, setSortConfig] = useState({ key: 'novel_title', direction: 'ascending' });
+  const [localRefresh, setLocalRefresh] = useState(0);
+
+  // Debounce input pencarian agar tidak spam request saat mengetik
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setDebouncedSearch(searchInput.trim());
+      setPage(1);
+    }, 250);
+    return () => clearTimeout(timer);
+  }, [searchInput]);
+
+  // Ambil daftar novel untuk dropdown filter
+  useEffect(() => {
+    let active = true;
+    const fetchNovels = async () => {
+      try {
+        const res = await fetch('/api/novels');
+        if (!res.ok) return;
+        const data = await res.json();
+        const list = Array.isArray(data) ? data : data.data || [];
+        if (active) setNovels(list);
+      } catch (err) {
+        console.error('Gagal memuat daftar novel untuk filter:', err);
+      }
+    };
+    fetchNovels();
+    return () => {
+      active = false;
+    };
+  }, [refreshToggle]);
+
+  const fetchChapters = useCallback(async () => {
+    setLoading(true);
+    setError(null);
+    try {
+      const params = new URLSearchParams({
+        page: String(page),
+        limit: String(PAGE_LIMIT),
+        sortBy: sortConfig.key,
+        sortDir: sortConfig.direction,
+      });
+
+      if (selectedNovel) params.set('novel', selectedNovel);
+      if (debouncedSearch) params.set('search', debouncedSearch);
+
+      const res = await fetch(`/api/chapters?${params.toString()}`);
+      const data = await res.json().catch(() => ({}));
+
+      if (!res.ok) {
+        throw new Error(data.error || `Gagal mengambil data chapter (HTTP ${res.status})`);
+      }
+
+      if (Array.isArray(data)) {
+        setChapters(data);
+        setMeta({
+          total: data.length,
+          page: 1,
+          limit: PAGE_LIMIT,
+          totalPages: 1,
+        });
+      } else if (Array.isArray(data.data)) {
+        setChapters(data.data);
+        setMeta(
+          data.meta || {
+            total: data.data.length,
+            page,
+            limit: PAGE_LIMIT,
+            totalPages: 1,
+          }
+        );
+      } else {
+        setChapters([]);
+      }
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoading(false);
+    }
+  }, [page, selectedNovel, debouncedSearch, sortConfig]);
 
   useEffect(() => {
-    const fetchAllChapters = async () => {
-        setLoading(true);
-        setError(null);
-        try {
-            const res = await fetch('/api/chapters'); 
-            const data = await res.json();
-            
-            if (Array.isArray(data)) {
-                setChapters(data);
-            } else if (data.data && Array.isArray(data.data)) {
-                setChapters(data.data);
-            } else {
-                setChapters([]);
-            }
+    fetchChapters();
+  }, [fetchChapters, refreshToggle, localRefresh]);
 
-        } catch (err) {
-            setError(err.message);
-        } finally {
-            setLoading(false);
-        }
-    };
-    fetchAllChapters();
-  }, [refreshToggle]); 
+  const handleEditClick = async (chapterId) => {
+    setLoadingEditId(chapterId);
+    setError(null);
+    try {
+      const res = await fetch(`/api/chapters/${chapterId}`);
+      const fullChapter = await res.json().catch(() => ({}));
+
+      if (!res.ok) {
+        throw new Error(fullChapter.error || 'Gagal mengambil detail lengkap chapter.');
+      }
+
+      const chapterPayload = fullChapter.data || fullChapter;
+      onEditChapter(chapterPayload);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoadingEditId(null);
+    }
+  };
 
   const handleDelete = async (chapterId, title) => {
     if (!window.confirm(`Hapus chapter "${title}"?`)) return;
     setLoading(true);
+    setError(null);
     try {
       const res = await fetch(`/api/chapters/${chapterId}`, { method: 'DELETE' });
-      if(!res.ok) throw new Error("Gagal menghapus chapter");
-      
-      setChapters(prev => prev.filter(c => c._id !== chapterId));
-      alert(`Chapter dihapus.`);
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        throw new Error(data.error || 'Gagal menghapus chapter');
+      }
+
+      setLocalRefresh((prev) => prev + 1);
+      alert('Chapter berhasil dihapus.');
     } catch (err) {
       alert(err.message);
     } finally {
@@ -49,115 +150,165 @@ function ChapterListAdmin({ onEditChapter, refreshToggle, styles }) {
   };
 
   const requestSort = (key) => {
-    let direction = 'ascending';
-    if (sortConfig.key === key && sortConfig.direction === 'ascending') {
-      direction = 'descending';
-    }
-    setSortConfig({ key, direction });
+    setSortConfig((prev) => {
+      if (prev.key === key) {
+        return { key, direction: prev.direction === 'asc' ? 'desc' : 'asc' };
+      }
+      return { key, direction: 'asc' };
+    });
+    setPage(1);
   };
-
-  const processedChapters = useMemo(() => {
-    let items = [...chapters];
-
-    if (searchTerm) {
-      const lowerSearch = searchTerm.toLowerCase();
-      items = items.filter(item => 
-        (item.title || '').toLowerCase().includes(lowerSearch) ||
-        (item.novel?.title || '').toLowerCase().includes(lowerSearch) ||
-        String(item.chapter_number).includes(lowerSearch)
-      );
-    }
-
-    if (sortConfig.key) {
-      items.sort((a, b) => {
-        let valA, valB;
-
-        if (sortConfig.key === 'novel_title') {
-            valA = a.novel?.title || '';
-            valB = b.novel?.title || '';
-        } else {
-            valA = a[sortConfig.key];
-            valB = b[sortConfig.key];
-        }
-
-        if (valA < valB) return sortConfig.direction === 'ascending' ? -1 : 1;
-        if (valA > valB) return sortConfig.direction === 'ascending' ? 1 : -1;
-        return 0;
-      });
-    }
-    return items;
-  }, [chapters, searchTerm, sortConfig]);
 
   const getSortIcon = (name) => {
     if (sortConfig.key !== name) return '↕';
-    return sortConfig.direction === 'ascending' ? '↑' : '↓';
+    return sortConfig.direction === 'asc' ? '↑' : '↓';
   };
 
-  if (loading && chapters.length === 0) return <p>Memuat data Chapter...</p>;
-  if (error) return <p className={styles.error}>Error: {error}</p>;
-
   return (
-    <div className={styles.tableWrapper}>
-        <div style={{ alignItems: 'center', marginBottom: '15px' }}>
-             <input 
-                type="text" 
-                placeholder="Cari Judul Chapter / Novel..." 
-                value={searchTerm}
-                onChange={(e) => setSearchTerm(e.target.value)}
-                style={{ 
-                    padding: '8px', 
-                    width: '300px', 
-                    border: '1px solid #ccc', 
-                    borderRadius: '4px' 
-                }}
-            />
+    <div className={styles.listContainer}>
+      {error && <p className={styles.error}>{error}</p>}
+
+      <div className={styles.listToolbar}>
+        <div className={styles.toolbarGroup}>
+          <select
+            aria-label="Filter berdasarkan Novel Induk"
+            value={selectedNovel}
+            onChange={(e) => {
+              setSelectedNovel(e.target.value);
+              setPage(1);
+            }}
+            className={styles.filterSelect}
+          >
+            <option value="">Semua Novel Induk</option>
+            {novels.map((novel) => (
+              <option key={novel._id} value={novel._id}>
+                {novel.title}
+              </option>
+            ))}
+          </select>
+
+          <input
+            type="text"
+            placeholder="Cari judul, slug, atau nomor chapter..."
+            value={searchInput}
+            onChange={(e) => setSearchInput(e.target.value)}
+            className={styles.searchInput}
+          />
         </div>
-        
+
+        <button
+          type="button"
+          onClick={() => setLocalRefresh((prev) => prev + 1)}
+          disabled={loading}
+          className={styles.refreshBtn}
+        >
+          {loading ? 'Memuat...' : 'Refresh'}
+        </button>
+      </div>
+
+      <div className={styles.tableWrapper}>
         <table className={styles.novelTable}>
-        <thead>
+          <thead>
             <tr>
-                <th onClick={() => requestSort('chapter_number')} style={{cursor:'pointer', width:'80px'}}>
-                    No {getSortIcon('chapter_number')}
-                </th>
-                <th onClick={() => requestSort('title')} style={{cursor:'pointer'}}>
-                    Judul Chapter {getSortIcon('title')}
-                </th>
-                <th onClick={() => requestSort('novel_title')} style={{cursor:'pointer'}}>
-                    Novel {getSortIcon('novel_title')}
-                </th>
-                <th>Slug</th>
-                <th>Aksi</th>
+              <th
+                onClick={() => requestSort('chapter_number')}
+                style={{ cursor: 'pointer', width: '75px' }}
+              >
+                No {getSortIcon('chapter_number')}
+              </th>
+              <th
+                onClick={() => requestSort('title')}
+                style={{ cursor: 'pointer' }}
+              >
+                Judul Chapter {getSortIcon('title')}
+              </th>
+              <th>Novel Induk</th>
+              <th
+                onClick={() => requestSort('chapter_slug')}
+                style={{ cursor: 'pointer' }}
+              >
+                Slug {getSortIcon('chapter_slug')}
+              </th>
+              <th style={{ width: '140px' }}>Aksi</th>
             </tr>
-        </thead>
-        <tbody>
-            {processedChapters.length > 0 ? (
-                processedChapters.map((chapter) => (
-                    <tr key={chapter._id}>
-                        <td>{chapter.chapter_number}</td> 
-                        <td>{chapter.title}</td>
-                        <td>{chapter.novel?.title || <span style={{color:'red'}}>N/A</span>}</td> 
-                        <td>{chapter.chapter_slug}</td>
-                        <td>
-                            <button 
-                                onClick={() => onEditChapter(chapter)} 
-                                style={{ marginRight: '5px', backgroundColor: '#ffd700', color: '#333', border:'none', padding:'5px 10px', borderRadius:'4px', cursor:'pointer' }}
-                            >
-                                Edit
-                            </button>
-                            <button 
-                                onClick={() => handleDelete(chapter._id, chapter.title)}
-                                style={{ backgroundColor: '#ff6347', color: 'white', border:'none', padding:'5px 10px', borderRadius:'4px', cursor:'pointer' }}
-                            >
-                                Hapus
-                            </button>
-                        </td>
-                    </tr>
-                ))
+          </thead>
+          <tbody>
+            {loading && chapters.length === 0 ? (
+              <tr>
+                <td colSpan="5" style={{ textAlign: 'center', padding: '20px' }}>
+                  Memuat data chapter...
+                </td>
+              </tr>
+            ) : chapters.length > 0 ? (
+              chapters.map((chapter) => (
+                <tr key={chapter._id}>
+                  <td>{chapter.chapter_number}</td>
+                  <td>{chapter.title}</td>
+                  <td>
+                    {chapter.novel?.title || (
+                      <span style={{ color: '#e5484d' }}>N/A</span>
+                    )}
+                  </td>
+                  <td>
+                    <code>{chapter.chapter_slug}</code>
+                  </td>
+                  <td>
+                    <div className={styles.actionCell}>
+                      <button
+                        type="button"
+                        onClick={() => handleEditClick(chapter._id)}
+                        disabled={loadingEditId === chapter._id}
+                        className={styles.btnEdit}
+                      >
+                        {loadingEditId === chapter._id ? 'Memuat...' : 'Edit'}
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleDelete(chapter._id, chapter.title)}
+                        disabled={loading}
+                        className={styles.btnDanger}
+                      >
+                        Hapus
+                      </button>
+                    </div>
+                  </td>
+                </tr>
+              ))
             ) : (
-                <tr><td colSpan="5" style={{textAlign:'center'}}>Tidak ada data chapter yang cocok.</td></tr>
+              <tr>
+                <td colSpan="5" style={{ textAlign: 'center', padding: '20px' }}>
+                  Tidak ada data chapter yang cocok.
+                </td>
+              </tr>
             )}
-        </tbody>
+          </tbody>
         </table>
+      </div>
+
+      <div className={styles.paginationBar}>
+        <span className={styles.paginationInfo}>
+          Total: <strong>{meta.total}</strong> chapter • Halaman{' '}
+          <strong>{meta.page}</strong> dari <strong>{meta.totalPages}</strong>
+        </span>
+        <div className={styles.paginationControls}>
+          <button
+            type="button"
+            className={styles.pageBtn}
+            onClick={() => setPage((p) => Math.max(1, p - 1))}
+            disabled={loading || meta.page <= 1}
+          >
+            ← Sebelumnya
+          </button>
+          <button
+            type="button"
+            className={styles.pageBtn}
+            onClick={() => setPage((p) => Math.min(meta.totalPages, p + 1))}
+            disabled={loading || meta.page >= meta.totalPages}
+          >
+            Berikutnya →
+          </button>
+        </div>
+      </div>
     </div>
   );
 }

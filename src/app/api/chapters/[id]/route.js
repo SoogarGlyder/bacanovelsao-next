@@ -5,6 +5,8 @@ import Chapter from '@/models/Chapter';
 import Novel from '@/models/Novel';
 import { pingIndexNow } from '@/lib/indexnow';
 
+export const dynamic = 'force-dynamic';
+
 export async function GET(request, { params }) {
   try {
     const { id } = await params;
