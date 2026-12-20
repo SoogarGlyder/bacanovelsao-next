@@ -1,0 +1,87 @@
+# AGENTS.md — Panduan & Aturan Kerja Repositori `bacanovelsao-next` (`linkstart.id`)
+
+File ini berisi aturan arsitektur, batasan bisnis, dan standar verifikasi yang **WAJIB dipatuhi** oleh AI agent pada setiap sesi pengembangan maupun refactoring.
+
+---
+
+## 1. Ringkasan Proyek & Stack
+- **Domain Production:** `https://www.linkstart.id` (hosted di Vercel + MongoDB Atlas).
+- **Tech Stack:** Next.js `16.1.6` (App Router), React `19.2.1`, JavaScript (`.js`/`.jsx` — **bukan TypeScript**), Mongoose `9.x`, CSS Modules + CSS Variables (`src/app/globals.css`).
+- **Path Alias:** `@/*` mengarah ke `./src/*` (`jsconfig.json`).
+- **Dokumen Rujukan:** Baca `docs/REFACTOR_PLAN.md` jika sedang mengeksekusi tahapan refactoring.
+
+---
+
+## 2. Aturan Mutlak (Non-Negotiable Guardrails)
+
+### A. Keamanan URL & SEO (100% Pertahankan)
+- **DILARANG mengubah pola URL publik** yang sudah terindeks Google/Bing:
+  - `/:novelSlug`
+  - `/:novelSlug/:chapterSlug`
+  - `/blog`, `/blog/:slug`
+  - `/wiki`, `/wiki/:slug`, `/timeline`
+  - `/about`, `/contact`, `/privacy`, `/disclaimer`
+- **Canonical & Domain:** Selalu gunakan `https://www.linkstart.id` (wajib pakai `www`) di metadata, canonical, sitemap, dan JSON-LD.
+- **Crawlability:**
+  - `robots.js` **DILARANG** memblokir `/_next/`. Tetap blokir `/admin/` dan `/api/`.
+  - Semua navigasi konten internal (daftar novel, prev/next chapter, artikel terkait) wajib memakai `<Link href="...">`, bukan `<button onClick={() => router.push(...)}>`.
+  - Fallback `og:image` / Twitter Card wajib berupa file **PNG/JPG asli** (bukan SVG).
+  - Jangan tambahkan schema JSON-LD (seperti `SearchAction`) untuk fitur yang belum ada.
+
+### B. Kompatibilitas Konten HTML Existing
+- Konten Novel (sinopsis), Chapter, dan Artikel Blog di MongoDB disimpan sebagai **HTML mentah**.
+- **Mode Editor Admin:** Wajib mempertahankan `<textarea>` input HTML mentah. **DILARANG** menggantinya dengan editor WYSIWYG murni yang mengubah atau menghapus tag HTML secara otomatis.
+- **Markup Wajib Kompatibel 100%:** Sanitizer dan renderer (`RichContentRenderer`) wajib mempertahankan dan merender dengan benar:
+  - Class: `chapter-image-center`, `dinkus`, `math-block`, `math-inline`
+  - Atribut: `data-math`, `src`, `alt`, `width`, `height`, `title`, `href`, `target`, `class`, `style`, `id`
+  - Tag: `<em>`, `<strong>`, `<i>`, `<b>`, `<img>`, `<h2>`, `<h3>`, `<blockquote>`, `<ul>`, `<ol>`, `<li>`, `<p>`, `<br>`, `<hr>`, `<div>`, `<span>`, `<a>`
+  - Konversi baris baru (`\n`) yang sudah dipakai di konten lama.
+- **Keamanan `next/image`:** Jangan biarkan URL gambar dari host di luar `remotePatterns` (`next.config.mjs`) menyebabkan runtime crash; fallback otomatis ke tag `<img>` standar bila domain tidak terdaftar.
+
+### C. Integritas Database & Keamanan
+- **Zero Breaking Change pada Data MongoDB:** Jangan mengubah nama field dokumen existing secara destruktif. Semua data lama (`Novel`, `Chapter`, `Article`, `Comment`, `Setting`) harus tetap terbaca.
+- **Relasi Chapter & Komentar:**
+  - Query chapter wajib mengikat ke novel induk (`{ novel, chapter_slug }` atau `_id`), jangan hanya `{ chapter_slug }` sendirian.
+  - Query komentar harus menjaga kompatibilitas dengan dokumen komentar lama sambil mencegah kebocoran komentar lintas novel.
+- **Kredensial:** **DILARANG** membaca, menyalin, atau menampilkan isi `.env.local` maupun secret produksi di output chat atau kode.
+- **Proteksi Admin:** Jangan pernah membuka akses `/admin` atau operasi tulis API (`POST`/`PUT`/`DELETE`, kecuali endpoint publik yang diizinkan seperti komentar, views, login/logout) tanpa autentikasi sesi yang valid.
+
+### D. Monetisasi & Isolasi `/admin`
+- **DILARANG keras** memasang atau mengembalikan script **Popunder Adsterra** demi keamanan akun Google AdSense dan Core Web Vitals.
+- Prioritas monetisasi: Google AdSense + Afiliasi Shopee + Saweria (serta slot non-intrusif yang dikontrol via `Setting`).
+- **Isolasi `/admin`:** Route `/admin` dan `/admin/*` wajib **100% bebas** dari script iklan (`adsbygoogle`, Adsterra) maupun script analitik pengunjung (Google Analytics, Vercel Analytics/Speed Insights).
+
+### E. Performa, Caching & Next.js 16
+- **DILARANG melakukan operasi tulis DB saat render Server Component** (misalnya `$inc: { views: 1 }` di dalam `page.jsx`). Penghitungan views dilakukan lewat endpoint client ringan.
+- Hindari query DB uncached langsung di `RootLayout` yang mematikan caching seluruh situs.
+- Sebelum menulis kode terkait caching Next.js (`unstable_cache`, `revalidateTag`, `revalidatePath`, `use cache`), **cek dulu signature API aktual** di `node_modules/next` agar sesuai dengan Next.js `16.1.6`.
+
+### F. Batasan File & Dependency
+- **DILARANG menambah npm dependency baru** tanpa persetujuan eksplisit dari pemilik proyek.
+- Jika ada perubahan di `package.json`, wajib jalankan `npm install` agar `package-lock.json` selalu sinkron untuk build Vercel.
+- **File Draft Lokal Penulis (JANGAN DIHAPUS):** Jangan hapus file draft HTML lokal di root (seperti `moon-cradle.html`, `support.html`, `unital-ring.html`, `progressive.html`) kecuali diminta secara eksplisit.
+
+---
+
+## 3. Konvensi Kode
+- Tetap gunakan JavaScript (`.js`/`.jsx`); jangan konversi file ke TypeScript kecuali diminta.
+- Gunakan *Single Source of Truth* untuk daftar seri novel (`src/constants/series.js`), konfigurasi situs (`src/constants/site.js`), dan helper `slugify`.
+- Akses database MongoDB diarahkan melalui `src/services/*` (dengan `React.cache()` untuk deduplikasi `generateMetadata` + `Page`) alih-alih query Mongoose tersebar di komponen.
+- Patuhi *Rules of Hooks* React secara ketat (dilarang menempatkan conditional `return` sebelum pemanggilan `useEffect`/`useState`/hook lainnya).
+- Format response API internal konsisten: `{ success: true, data, meta? }` dan `{ success: false, error }`.
+
+---
+
+## 4. Alur Kerja & Verifikasi Wajib
+
+1. **Disiplin Ruang Lingkup:** Jika diminta mengerjakan satu fase dari `docs/REFACTOR_PLAN.md`, kerjakan **HANYA fase tersebut** dan patuhi bagian *"Apa yang TIDAK Disentuh"*.
+2. **Verifikasi Wajib Sebelum Selesai:** Setiap kali mengubah kode, wajib jalankan dan pastikan lulus tanpa error:
+   ```bash
+   npm run lint
+   npm run build
+   ```
+3. **DILARANG Commit/Push Otomatis:** Jangan jalankan `git commit` atau `git push` kecuali diminta eksplisit oleh pengguna.
+4. **Format Laporan Akhir Setiap Tugas:**
+   - Daftar file yang dibuat, diubah, dan dihapus.
+   - Ringkasan hasil `npm run lint` dan `npm run build`.
+   - Checklist uji manual singkat di browser untuk memverifikasi tidak ada regresi sebelum commit.
