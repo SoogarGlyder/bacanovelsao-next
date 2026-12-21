@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
-import { useRouter } from 'next/navigation';
 import styles from './admin.module.css';
 import NovelListAdmin from '@/components/admin/NovelListAdmin';
 import NovelForm from '@/components/admin/NovelForm';
@@ -20,7 +19,6 @@ const ADMIN_TABS = [
 ];
 
 export default function AdminDashboard() {
-  const router = useRouter();
   const [activeTab, setActiveTab] = useState('chapters');
 
   const [novelToEdit, setNovelToEdit] = useState(null);
@@ -29,7 +27,6 @@ export default function AdminDashboard() {
 
   const [refreshCounter, setRefreshCounter] = useState(0);
   const [showScrollTop, setShowScrollTop] = useState(false);
-  const [loggingOut, setLoggingOut] = useState(false);
 
   useEffect(() => {
     const checkScroll = () => {
@@ -51,18 +48,6 @@ export default function AdminDashboard() {
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
       }
     });
-  };
-
-  const handleLogout = async () => {
-    setLoggingOut(true);
-    try {
-      await fetch('/api/admin/auth/logout', { method: 'POST' });
-    } catch (err) {
-      console.error('Logout error:', err);
-    } finally {
-      router.replace('/admin/login');
-      router.refresh();
-    }
   };
 
   const handleSaveSuccess = () => {
@@ -123,14 +108,6 @@ export default function AdminDashboard() {
           <Link href="/" className={styles.homeBtn}>
             Lihat Situs
           </Link>
-          <button
-            type="button"
-            onClick={handleLogout}
-            disabled={loggingOut}
-            className={styles.logoutBtn}
-          >
-            {loggingOut ? 'Keluar...' : 'Logout'}
-          </button>
         </div>
       </header>
 

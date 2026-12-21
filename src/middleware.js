@@ -1,5 +1,4 @@
 import { NextResponse } from 'next/server';
-import { hasValidAdminSession } from '@/lib/adminAuth';
 
 function normalizePathname(pathname) {
   if (!pathname || pathname === '/') return '/';
@@ -9,11 +8,9 @@ function normalizePathname(pathname) {
 const PUBLIC_POST_API_ROUTES = new Set([
   '/api/comments',
   '/api/views',
-  '/api/admin/auth/login',
-  '/api/admin/auth/logout',
 ]);
 
-export async function middleware(request) {
+export function middleware(request) {
   const url = request.nextUrl.clone();
   const { pathname } = request.nextUrl;
   const normalizedPath = normalizePathname(pathname);
@@ -38,27 +35,15 @@ export async function middleware(request) {
   }
 
   // ============================================================
-  // BAGIAN 2: ADMIN & API PROTECTION (SIGNED HTTP-ONLY COOKIE)
+  // BAGIAN 2: ADMIN & API PROTECTION (LOCAL-ONLY DOUBLE-LOCK)
   // ============================================================
+  const isLocalAdminAllowed =
+    process.env.ADMIN_ENABLED === 'true' && !process.env.VERCEL;
 
   // 1. Proteksi Halaman /admin dan /admin/*
   if (normalizedPath === '/admin' || normalizedPath.startsWith('/admin/')) {
-    const isAuthenticated = await hasValidAdminSession(request);
-
-    // Hindari redirect loop di /admin/login
-    if (normalizedPath === '/admin/login') {
-      if (isAuthenticated) {
-        return NextResponse.redirect(new URL('/admin', request.url));
-      }
-      return NextResponse.next();
-    }
-
-    if (!isAuthenticated) {
-      const loginUrl = new URL('/admin/login', request.url);
-      if (normalizedPath !== '/admin') {
-        loginUrl.searchParams.set('next', pathname);
-      }
-      return NextResponse.redirect(loginUrl);
+    if (!isLocalAdminAllowed) {
+      return new NextResponse('Not Found', { status: 404 });
     }
 
     return NextResponse.next();
@@ -66,7 +51,7 @@ export async function middleware(request) {
 
   // 2. Proteksi Route /api/*
   if (normalizedPath === '/api' || normalizedPath.startsWith('/api/')) {
-    // Endpoint POST publik & auth (login/logout) selalu diizinkan
+    // Endpoint POST publik selalu diizinkan
     if (method === 'POST' && PUBLIC_POST_API_ROUTES.has(normalizedPath)) {
       return NextResponse.next();
     }
@@ -76,17 +61,14 @@ export async function middleware(request) {
       normalizedPath.startsWith('/api/admin/');
     const isMutationMethod = !['GET', 'HEAD', 'OPTIONS'].includes(method);
 
-    if (isProtectedGetRoute || isMutationMethod) {
-      const isAuthenticated = await hasValidAdminSession(request);
-      if (!isAuthenticated) {
-        return NextResponse.json(
-          {
-            success: false,
-            error: 'Unauthorized: Sesi admin tidak valid atau belum login.',
-          },
-          { status: 401 }
-        );
-      }
+    if ((isProtectedGetRoute || isMutationMethod) && !isLocalAdminAllowed) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: 'Admin access is disabled outside local environment',
+        },
+        { status: 403 }
+      );
     }
   }
 

@@ -1,127 +1,4 @@
 /* ============================================================
-   LOGIN PAGE (/admin/login)
-   ============================================================ */
-.loginPage {
-  min-height: calc(100vh - 140px);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 24px 16px;
-}
-
-.loginCard {
-  width: 100%;
-  max-width: 440px;
-  background-color: var(--card-bg);
-  color: var(--foreground);
-  border: 1px solid var(--input-border);
-  border-radius: 12px;
-  padding: 28px 24px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
-}
-
-.loginHeader {
-  margin-bottom: 20px;
-}
-
-.loginBadge {
-  display: inline-block;
-  font-size: 0.75rem;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--primary);
-  background-color: rgba(56, 182, 255, 0.14);
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin-bottom: 10px;
-}
-
-.loginTitle {
-  font-size: 1.6rem;
-  line-height: 1.25;
-  margin: 0 0 8px 0;
-  color: var(--foreground);
-}
-
-.loginSubtitle {
-  font-size: 0.92rem;
-  color: var(--foreground);
-  opacity: 0.8;
-  margin: 0;
-  line-height: 1.5;
-}
-
-.loginForm label {
-  display: block;
-  margin-top: 0;
-  margin-bottom: 6px;
-  font-weight: 600;
-  font-size: 0.92rem;
-  color: var(--foreground);
-}
-
-.passwordField {
-  display: flex;
-  gap: 8px;
-  align-items: stretch;
-  margin-bottom: 16px;
-}
-
-.passwordField input {
-  flex: 1;
-  min-width: 0;
-  padding: 10px 12px;
-  margin: 0;
-  border: 1px solid var(--input-border);
-  border-radius: 6px;
-  background-color: var(--input-bg);
-  color: var(--foreground);
-  font-size: 1rem;
-}
-
-.togglePasswordBtn {
-  flex-shrink: 0;
-  padding: 0 12px;
-  border-radius: 6px;
-  border: 1px solid var(--input-border);
-  background-color: var(--button-bg);
-  color: var(--button-text);
-  font-size: 0.85rem;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.loginSubmitBtn {
-  width: 100%;
-  padding: 11px 16px;
-  border-radius: 6px;
-  border: none;
-  background-color: var(--primary);
-  color: #ffffff;
-  font-size: 1rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.loginSubmitBtn:hover:not(:disabled) {
-  opacity: 0.92;
-}
-
-.loginFooter {
-  margin-top: 18px;
-  padding-top: 14px;
-  border-top: 1px solid var(--input-border);
-  text-align: center;
-}
-
-.backHomeLink {
-  font-size: 0.9rem;
-  color: var(--link);
-  text-decoration: none;
-}
-
-/* ============================================================
    ADMIN DASHBOARD LAYOUT (/admin)
    ============================================================ */
 .adminContainer {
@@ -187,25 +64,6 @@
 .homeBtn:hover {
   border-color: var(--primary);
   color: var(--primary);
-}
-
-.logoutBtn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 8px 14px;
-  border-radius: 6px;
-  border: none;
-  background-color: #dc3545;
-  color: #ffffff;
-  font-size: 0.9rem;
-  font-weight: 700;
-  cursor: pointer;
-}
-
-.logoutBtn:hover:not(:disabled) {
-  background-color: #bb2d3b;
-  color: #ffffff;
 }
 
 /* Module Tabs */
@@ -814,8 +672,7 @@
     justify-content: space-between;
   }
 
-  .homeBtn,
-  .logoutBtn {
+  .homeBtn {
     flex: 1;
     font-size: 0.86rem;
     padding: 9px 10px;

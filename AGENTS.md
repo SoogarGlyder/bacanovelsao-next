@@ -44,7 +44,7 @@ File ini berisi aturan arsitektur, batasan bisnis, dan standar verifikasi yang *
   - Query chapter wajib mengikat ke novel induk (`{ novel, chapter_slug }` atau `_id`), jangan hanya `{ chapter_slug }` sendirian.
   - Query komentar harus menjaga kompatibilitas dengan dokumen komentar lama sambil mencegah kebocoran komentar lintas novel.
 - **Kredensial:** **DILARANG** membaca, menyalin, atau menampilkan isi `.env.local` maupun secret produksi di output chat atau kode.
-- **Proteksi Admin:** Jangan pernah membuka akses `/admin` atau operasi tulis API (`POST`/`PUT`/`DELETE`, kecuali endpoint publik yang diizinkan seperti komentar, views, login/logout) tanpa autentikasi sesi yang valid.
+- **Proteksi Admin (Local-Only Tanpa Login):** Akses `/admin` dan operasi tulis API sengaja dibuat **local-only tanpa sistem login** melalui double-lock di `src/middleware.js` (`process.env.ADMIN_ENABLED === 'true' && !process.env.VERCEL`). Di production/Vercel (atau ketika `ADMIN_ENABLED !== 'true'`), `/admin` dan `/admin/*` wajib mengembalikan `404`, sementara `GET /api/comments/all` dan seluruh mutasi `POST`/`PUT`/`DELETE` pada `/api/*` (kecuali endpoint publik `POST /api/comments` dan `POST /api/views`) wajib mengembalikan `403`. Jangan pernah membuka akses `/admin` atau API tulis di production/Vercel, dan jangan menambahkan kembali sistem login admin kecuali diminta eksplisit.
 
 ### D. Monetisasi & Isolasi `/admin`
 - **DILARANG keras** memasang atau mengembalikan **seluruh format iklan Adsterra** (Popunder, Sociobar, Native Banner, Smartlink) demi keamanan akun Google AdSense dan Core Web Vitals.
