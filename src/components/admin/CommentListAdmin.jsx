@@ -15,22 +15,17 @@ function CommentListAdmin({ styles }) {
       setError(null);
       try {
         const res = await fetch('/api/comments/all');
-        const data = await res.json().catch(() => ({}));
+        const result = await res.json().catch(() => ({}));
 
-        if (!res.ok) {
+        if (!res.ok || !result.success) {
           throw new Error(
-            data.error || `Gagal mengambil data komentar (Status: ${res.status})`
+            result.error ||
+              `Gagal mengambil data komentar (Status: ${res.status})`
           );
         }
 
         if (!active) return;
-        if (Array.isArray(data)) {
-          setComments(data);
-        } else if (Array.isArray(data.data)) {
-          setComments(data.data);
-        } else {
-          setComments([]);
-        }
+        setComments(result.data || []);
       } catch (err) {
         console.error('Error loading comments:', err);
         if (active) setError(err.message);
@@ -51,9 +46,11 @@ function CommentListAdmin({ styles }) {
 
     try {
       const res = await fetch(`/api/comments/${id}`, { method: 'DELETE' });
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) throw new Error(data.error || 'Gagal menghapus komentar');
+      if (!res.ok || !result.success) {
+        throw new Error(result.error || 'Gagal menghapus komentar');
+      }
 
       alert('Komentar berhasil dihapus.');
       setRefreshToggle((prev) => prev + 1);

@@ -110,10 +110,10 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
         body: JSON.stringify(payload),
       });
 
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(data.error || data.message || 'Gagal menyimpan novel');
+      if (!res.ok || !result.success) {
+        throw new Error(result.error || 'Gagal menyimpan novel');
       }
 
       setSuccess(`Novel berhasil di${isEditing ? 'perbarui' : 'buat'}!`);

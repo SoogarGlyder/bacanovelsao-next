@@ -1,11 +1,12 @@
 import mongoose from 'mongoose';
+import { slugify } from '../utils/slugify.js';
 
 const ChapterSchema = new mongoose.Schema({
   novel: {
     type: mongoose.Schema.Types.ObjectId,
     ref: 'Novel',
     required: true,
-    index: true
+    index: true,
   },
   title: {
     type: String,
@@ -17,11 +18,16 @@ const ChapterSchema = new mongoose.Schema({
   },
   chapter_slug: {
     type: String,
-    unique: true,
+    required: true,
+    trim: true,
   },
   content: {
     type: String,
     required: true,
+  },
+  views: {
+    type: Number,
+    default: 0,
   },
   createdAt: {
     type: Date,
@@ -29,27 +35,22 @@ const ChapterSchema = new mongoose.Schema({
   },
 });
 
-function createSlug(text) {
-  return text
-    .toString()
-    .toLowerCase()
-    .trim()
-    .replace(/\s+/g, '-')
-    .replace(/[^\w\-]+/g, '')
-    .replace(/\-\-+/g, '-');
-}
+ChapterSchema.index({ novel: 1, chapter_slug: 1 }, { unique: true });
 
+ChapterSchema.pre('validate', async function () {
+  const rawSlug =
+    typeof this.chapter_slug === 'string' ? this.chapter_slug.trim() : '';
 
-ChapterSchema.pre('save', async function() { 
-  
-  if (!this.chapter_slug) {
-    this.chapter_slug = createSlug(this.title);
-  } 
-  else if (this.isModified('chapter_slug')) {
-    this.chapter_slug = createSlug(this.chapter_slug);
+  if (!rawSlug) {
+    if (this.title) {
+      this.chapter_slug = slugify(this.title);
+    }
+  } else {
+    this.chapter_slug = slugify(rawSlug);
   }
 });
 
-const Chapter = mongoose.models.Chapter || mongoose.model('Chapter', ChapterSchema);
+const Chapter =
+  mongoose.models.Chapter || mongoose.model('Chapter', ChapterSchema);
 
 export default Chapter;

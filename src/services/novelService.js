@@ -1,8 +1,11 @@
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
+import mongoose from 'mongoose';
 import dbConnect from '@/lib/dbConnect';
 import Novel from '@/models/Novel';
 import Chapter from '@/models/Chapter';
+import Comment from '@/models/Comment';
+import { slugify } from '@/utils/slugify';
 
 function serializeDate(value) {
   if (!value) return undefined;
@@ -77,7 +80,7 @@ export const getNovelWithChapters = cache(async (novelSlug) => {
 });
 
 export async function getNovelById(id) {
-  if (!id) return null;
+  if (!id || !mongoose.Types.ObjectId.isValid(id)) return null;
 
   await dbConnect();
   const novel = await Novel.findById(id).lean();
@@ -112,8 +115,20 @@ export async function getNextNovelInSerie(serie, currentNovelSlug) {
 export async function createNovel(data) {
   await dbConnect();
 
+  const { _id: _ignoredId, ...payload } = data || {};
+  void _ignoredId;
+
+  const rawSlug =
+    typeof payload.novel_slug === 'string' ? payload.novel_slug.trim() : '';
+  const normalizedSlug = rawSlug
+    ? slugify(rawSlug)
+    : payload.title
+      ? slugify(payload.title)
+      : '';
+
   const created = await Novel.create({
-    ...data,
+    ...payload,
+    novel_slug: normalizedSlug,
     last_updated: new Date(),
   });
 
@@ -121,24 +136,77 @@ export async function createNovel(data) {
 }
 
 export async function updateNovel(id, data) {
+  if (!id || !mongoose.Types.ObjectId.isValid(id)) return null;
+
   await dbConnect();
 
-  const updated = await Novel.findByIdAndUpdate(id, data, {
+  const existing = await Novel.findById(id).lean();
+  if (!existing) return null;
+
+  const { _id: _ignoredId, ...updatePayload } = data || {};
+  void _ignoredId;
+
+  if (Object.prototype.hasOwnProperty.call(updatePayload, 'novel_slug')) {
+    const rawSlug =
+      typeof updatePayload.novel_slug === 'string'
+        ? updatePayload.novel_slug.trim()
+        : '';
+    if (rawSlug) {
+      updatePayload.novel_slug = slugify(rawSlug);
+    } else {
+      updatePayload.novel_slug = slugify(updatePayload.title || existing.title);
+    }
+  }
+
+  const updated = await Novel.findByIdAndUpdate(id, updatePayload, {
     new: true,
     runValidators: true,
   }).lean();
 
-  return serializeNovel(updated);
+  if (!updated) return null;
+
+  if (
+    existing.novel_slug &&
+    updated.novel_slug &&
+    existing.novel_slug !== updated.novel_slug
+  ) {
+    await Comment.updateMany(
+      { novelSlug: existing.novel_slug },
+      { $set: { novelSlug: updated.novel_slug } }
+    );
+  }
+
+  return {
+    novel: serializeNovel(updated),
+    previousSlug: existing.novel_slug || null,
+  };
 }
 
 export async function deleteNovel(id) {
+  if (!id || !mongoose.Types.ObjectId.isValid(id)) return null;
+
   await dbConnect();
 
   const deleted = await Novel.findByIdAndDelete(id).lean();
   if (!deleted) return null;
 
+  const chapters = await Chapter.find({ novel: id })
+    .select('chapter_slug')
+    .lean();
+  const deletedChapterSlugs = chapters
+    .map((chapter) => chapter.chapter_slug)
+    .filter(Boolean);
+
   await Chapter.deleteMany({ novel: id });
-  return serializeNovel(deleted);
+
+  if (deleted.novel_slug) {
+    await Comment.deleteMany({ novelSlug: deleted.novel_slug });
+  }
+
+  return {
+    novel: serializeNovel(deleted),
+    deletedChapterSlugs,
+  };
 }
 
 export async function incrementNovelViews(novelSlug) {

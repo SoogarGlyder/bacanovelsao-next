@@ -35,11 +35,10 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
     const fetchNovels = async () => {
       try {
         const response = await fetch('/api/novels');
-        if (!response.ok) return;
-        const data = await response.json();
-        const list = Array.isArray(data) ? data : data.data || [];
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || !result.success) return;
         if (!active) return;
-        setNovelOptions(list);
+        setNovelOptions(result.data || []);
       } catch (err) {
         console.error(err);
       }
@@ -97,9 +96,9 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
         const res = await fetch(
           `/api/chapters?novel=${encodeURIComponent(formData.novel)}`
         );
-        if (!res.ok) return;
-        const data = await res.json();
-        const list = Array.isArray(data) ? data : data.data || [];
+        const result = await res.json().catch(() => ({}));
+        if (!res.ok || !result.success) return;
+        const list = result.data || [];
         if (!active) return;
 
         const maxNum = list.reduce((max, item) => {
@@ -230,10 +229,10 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
         body: JSON.stringify(payload),
       });
 
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(data.error || data.message || 'Gagal menyimpan chapter.');
+      if (!res.ok || !result.success) {
+        throw new Error(result.error || 'Gagal menyimpan chapter.');
       }
 
       setSuccess(`Chapter berhasil di${isEditing ? 'perbarui' : 'buat'}!`);

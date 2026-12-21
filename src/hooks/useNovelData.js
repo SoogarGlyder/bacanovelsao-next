@@ -8,23 +8,38 @@ export function useNovelList(serie) {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    const fetchNovels = async () => {
-      if (!serie) return; 
+    if (!serie) return;
 
+    let active = true;
+    const fetchNovels = async () => {
       setLoading(true);
       setError(null);
       try {
-        const response = await fetch(`/api/novels?serie=${serie}`);
-        if (!response.ok) throw new Error('Gagal mengambil data novel');
-        const data = await response.json();
-        setNovels(data);
+        const response = await fetch(
+          `/api/novels?serie=${encodeURIComponent(serie)}`
+        );
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || !result.success) {
+          throw new Error(result.error || 'Gagal mengambil data novel');
+        }
+        if (active) {
+          setNovels(result.data || []);
+        }
       } catch (err) {
-        setError(err.message);
+        if (active) {
+          setError(err.message);
+        }
       } finally {
-        setLoading(false);
+        if (active) {
+          setLoading(false);
+        }
       }
     };
+
     fetchNovels();
+    return () => {
+      active = false;
+    };
   }, [serie]);
 
   return { novels, loading, error };

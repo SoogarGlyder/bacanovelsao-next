@@ -29,4 +29,7 @@ const CommentSchema = new mongoose.Schema({
   },
 });
 
-export default mongoose.models.Comment || mongoose.model('Comment', CommentSchema);
+CommentSchema.index({ novelSlug: 1, chapterSlug: 1, createdAt: -1 });
+
+export default mongoose.models.Comment ||
+  mongoose.model('Comment', CommentSchema);

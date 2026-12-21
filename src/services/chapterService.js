@@ -3,7 +3,9 @@ import mongoose from 'mongoose';
 import dbConnect from '@/lib/dbConnect';
 import Chapter from '@/models/Chapter';
 import Novel from '@/models/Novel';
+import Comment from '@/models/Comment';
 import { getNovelBySlug, getNextNovelInSerie } from '@/services/novelService';
+import { slugify } from '@/utils/slugify';
 
 function serializeDate(value) {
   if (!value) return undefined;
@@ -151,7 +153,7 @@ export async function getChaptersPaginated({
 }
 
 export async function getChapterById(chapterId) {
-  if (!chapterId) return null;
+  if (!chapterId || !mongoose.Types.ObjectId.isValid(chapterId)) return null;
 
   await dbConnect();
   const chapter = await Chapter.findById(chapterId)
@@ -236,12 +238,36 @@ export const getChapterReadData = cache(async (novelSlug, chapterSlug) => {
   };
 });
 
+function serializeParentNovel(doc) {
+  if (!doc) return null;
+  return {
+    _id: doc._id.toString(),
+    title: doc.title,
+    novel_slug: doc.novel_slug,
+  };
+}
+
 export async function createChapter(data) {
   await dbConnect();
 
-  const created = await Chapter.create(data);
+  const { _id: _ignoredId, ...payload } = data || {};
+  void _ignoredId;
+
+  const rawSlug =
+    typeof payload.chapter_slug === 'string' ? payload.chapter_slug.trim() : '';
+  const normalizedSlug = rawSlug
+    ? slugify(rawSlug)
+    : payload.title
+      ? slugify(payload.title)
+      : '';
+
+  const created = await Chapter.create({
+    ...payload,
+    chapter_slug: normalizedSlug,
+  });
+
   const parentNovel = await Novel.findByIdAndUpdate(
-    data.novel,
+    payload.novel,
     { last_updated: new Date() },
     { new: true }
   )
@@ -250,43 +276,96 @@ export async function createChapter(data) {
 
   return {
     chapter: serializeChapter(created.toObject()),
-    parentNovel: parentNovel
-      ? {
-          _id: parentNovel._id.toString(),
-          title: parentNovel.title,
-          novel_slug: parentNovel.novel_slug,
-        }
-      : null,
+    parentNovel: serializeParentNovel(parentNovel),
   };
 }
 
 export async function updateChapter(chapterId, data) {
+  if (!chapterId || !mongoose.Types.ObjectId.isValid(chapterId)) return null;
+
   await dbConnect();
 
-  const updated = await Chapter.findByIdAndUpdate(chapterId, data, {
+  const existing = await Chapter.findById(chapterId).lean();
+  if (!existing) return null;
+
+  const { _id: _ignoredId, ...updatePayload } = data || {};
+  void _ignoredId;
+
+  if (Object.prototype.hasOwnProperty.call(updatePayload, 'chapter_slug')) {
+    const rawSlug =
+      typeof updatePayload.chapter_slug === 'string'
+        ? updatePayload.chapter_slug.trim()
+        : '';
+    if (rawSlug) {
+      updatePayload.chapter_slug = slugify(rawSlug);
+    } else {
+      updatePayload.chapter_slug = slugify(
+        updatePayload.title || existing.title
+      );
+    }
+  }
+
+  const updated = await Chapter.findByIdAndUpdate(chapterId, updatePayload, {
     new: true,
     runValidators: true,
   }).lean();
 
   if (!updated) return null;
 
-  const parentNovel = updated.novel
-    ? await Novel.findById(updated.novel).select('title novel_slug').lean()
+  const oldParentDoc = existing.novel
+    ? await Novel.findById(existing.novel).select('title novel_slug').lean()
     : null;
+
+  const isSameNovel =
+    existing.novel &&
+    updated.novel &&
+    existing.novel.toString() === updated.novel.toString();
+
+  const newParentDoc = isSameNovel
+    ? oldParentDoc
+    : updated.novel
+      ? await Novel.findById(updated.novel).select('title novel_slug').lean()
+      : null;
+
+  const oldNovelSlug = oldParentDoc?.novel_slug;
+  const newNovelSlug = newParentDoc?.novel_slug;
+  const oldChapterSlug = existing.chapter_slug;
+  const newChapterSlug = updated.chapter_slug;
+
+  const slugChanged =
+    Boolean(oldChapterSlug && newChapterSlug) &&
+    oldChapterSlug !== newChapterSlug;
+  const novelChanged =
+    Boolean(oldNovelSlug && newNovelSlug) && oldNovelSlug !== newNovelSlug;
+
+  if ((slugChanged || novelChanged) && oldChapterSlug) {
+    const commentFilter = oldNovelSlug
+      ? {
+          chapterSlug: oldChapterSlug,
+          $or: [{ novelSlug: oldNovelSlug }, { novelSlug: { $exists: false } }],
+        }
+      : { chapterSlug: oldChapterSlug };
+
+    const commentUpdate = {};
+    if (newChapterSlug) commentUpdate.chapterSlug = newChapterSlug;
+    if (newNovelSlug) commentUpdate.novelSlug = newNovelSlug;
+
+    if (Object.keys(commentUpdate).length > 0) {
+      await Comment.updateMany(commentFilter, { $set: commentUpdate });
+    }
+  }
 
   return {
     chapter: serializeChapter(updated),
-    parentNovel: parentNovel
-      ? {
-          _id: parentNovel._id.toString(),
-          title: parentNovel.title,
-          novel_slug: parentNovel.novel_slug,
-        }
-      : null,
+    parentNovel: serializeParentNovel(newParentDoc),
+    previousParentNovel: serializeParentNovel(oldParentDoc),
+    previousSlug: existing.chapter_slug || null,
   };
 }
 
 export async function deleteChapter(chapterId) {
+  if (!chapterId || !mongoose.Types.ObjectId.isValid(chapterId)) return null;
+
   await dbConnect();
 
   const deleted = await Chapter.findByIdAndDelete(chapterId).lean();
@@ -296,15 +375,16 @@ export async function deleteChapter(chapterId) {
     ? await Novel.findById(deleted.novel).select('title novel_slug').lean()
     : null;
 
+  if (deleted.chapter_slug && parentNovel?.novel_slug) {
+    await Comment.deleteMany({
+      novelSlug: parentNovel.novel_slug,
+      chapterSlug: deleted.chapter_slug,
+    });
+  }
+
   return {
     chapter: serializeChapter(deleted),
-    parentNovel: parentNovel
-      ? {
-          _id: parentNovel._id.toString(),
-          title: parentNovel.title,
-          novel_slug: parentNovel.novel_slug,
-        }
-      : null,
+    parentNovel: serializeParentNovel(parentNovel),
   };
 }
 
@@ -319,7 +399,7 @@ export async function incrementChapterViews({ chapterId, novelSlug, chapterSlug 
     const updated = await Chapter.findByIdAndUpdate(
       chapterId,
       { $inc: { views: 1 } },
-      { new: true, strict: false }
+      { new: true }
     )
       .select('_id views')
       .lean();
@@ -342,7 +422,7 @@ export async function incrementChapterViews({ chapterId, novelSlug, chapterSlug 
     const updated = await Chapter.findOneAndUpdate(
       { novel: novel._id, chapter_slug: chapterSlug },
       { $inc: { views: 1 } },
-      { new: true, strict: false }
+      { new: true }
     )
       .select('_id views')
       .lean();

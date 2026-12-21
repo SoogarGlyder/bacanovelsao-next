@@ -24,10 +24,12 @@ export default function AdminLoginPage() {
         body: JSON.stringify({ password }),
       });
 
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(data.error || 'Login gagal. Periksa kembali password Anda.');
+      if (!res.ok || !result.success) {
+        throw new Error(
+          result.error || 'Login gagal. Periksa kembali password Anda.'
+        );
       }
 
       const params = new URLSearchParams(window.location.search);

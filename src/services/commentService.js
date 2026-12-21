@@ -1,3 +1,4 @@
+import mongoose from 'mongoose';
 import dbConnect from '@/lib/dbConnect';
 import Comment from '@/models/Comment';
 
@@ -25,16 +26,23 @@ export async function getCommentsByTarget(
   chapterSlug,
   { limit = 50 } = {}
 ) {
-  if (!chapterSlug) return [];
+  const cleanChapterSlug =
+    typeof chapterSlug === 'string' ? chapterSlug.trim() : '';
+  const cleanNovelSlug = typeof novelSlug === 'string' ? novelSlug.trim() : '';
+
+  if (!cleanChapterSlug) return [];
 
   await dbConnect();
 
-  const query = novelSlug
+  const query = cleanNovelSlug
     ? {
-        chapterSlug,
-        $or: [{ novelSlug }, { novelSlug: { $exists: false } }],
+        chapterSlug: cleanChapterSlug,
+        $or: [
+          { novelSlug: cleanNovelSlug },
+          { novelSlug: { $exists: false } },
+        ],
       }
-    : { chapterSlug };
+    : { chapterSlug: cleanChapterSlug };
 
   const comments = await Comment.find(query)
     .sort({ createdAt: -1 })
@@ -59,8 +67,8 @@ export async function createComment({ novelSlug, chapterSlug, name, content }) {
   await dbConnect();
 
   const created = await Comment.create({
-    novelSlug,
-    chapterSlug,
+    novelSlug: novelSlug.trim(),
+    chapterSlug: chapterSlug.trim(),
     name: name.trim(),
     content: content.trim(),
   });
@@ -69,7 +77,7 @@ export async function createComment({ novelSlug, chapterSlug, name, content }) {
 }
 
 export async function deleteComment(id) {
-  if (!id) return null;
+  if (!id || !mongoose.Types.ObjectId.isValid(id)) return null;
 
   await dbConnect();
   const deleted = await Comment.findByIdAndDelete(id).lean();

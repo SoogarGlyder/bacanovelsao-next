@@ -1,85 +1,74 @@
 import { NextResponse } from 'next/server';
 import { revalidatePath } from 'next/cache';
-import dbConnect from '@/lib/dbConnect';
-import Chapter from '@/models/Chapter';
-import Novel from '@/models/Novel';
 import { pingIndexNow } from '@/lib/indexnow';
+import {
+  deleteChapter,
+  getChapterById,
+  updateChapter,
+} from '@/services/chapterService';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(request, { params }) {
   try {
     const { id } = await params;
-    await dbConnect();
-
-    const chapter = await Chapter.findById(id).populate('novel', 'title');
+    const chapter = await getChapterById(id);
 
     if (!chapter) {
       return NextResponse.json(
-        { success: false, error: 'Chapter tidak ditemukan' },
+        { success: false, error: 'Chapter tidak ditemukan.' },
         { status: 404 }
       );
     }
 
-    return NextResponse.json(chapter, { status: 200 }); // Return object langsung
-
+    return NextResponse.json({ success: true, data: chapter }, { status: 200 });
   } catch (error) {
-    return NextResponse.json({ success: false, error: error.message }, { status: 500 });
+    return NextResponse.json(
+      { success: false, error: error.message || 'Gagal mengambil data chapter.' },
+      { status: 500 }
+    );
   }
 }
 
 export async function PUT(request, { params }) {
   try {
     const { id } = await params;
-    await dbConnect();
     const body = await request.json();
-    const existingChapter = await Chapter.findById(id)
-      .select('novel chapter_slug')
-      .lean();
 
-    const updatedChapter = await Chapter.findByIdAndUpdate(id, body, {
-      new: true,
-      runValidators: true,
-    });
+    const result = await updateChapter(id, body);
 
-    if (!updatedChapter) {
+    if (!result) {
       return NextResponse.json(
-        { success: false, error: 'Chapter tidak ditemukan' },
+        { success: false, error: 'Chapter tidak ditemukan.' },
         { status: 404 }
       );
     }
 
-    const parentNovel = updatedChapter.novel
-      ? await Novel.findById(updatedChapter.novel).select('novel_slug').lean()
-      : null;
+    const {
+      chapter: updatedChapter,
+      parentNovel,
+      previousParentNovel,
+      previousSlug,
+    } = result;
 
     if (
-      existingChapter?.novel &&
-      existingChapter.novel.toString() !== updatedChapter.novel?.toString()
+      previousParentNovel?.novel_slug &&
+      previousParentNovel.novel_slug !== parentNovel?.novel_slug
     ) {
-      const oldParentNovel = await Novel.findById(existingChapter.novel)
-        .select('novel_slug')
-        .lean();
-      if (oldParentNovel?.novel_slug) {
-        revalidatePath(`/${oldParentNovel.novel_slug}`);
-        if (existingChapter.chapter_slug) {
-          revalidatePath(
-            `/${oldParentNovel.novel_slug}/${existingChapter.chapter_slug}`
-          );
-        }
+      revalidatePath(`/${previousParentNovel.novel_slug}`);
+      if (previousSlug) {
+        revalidatePath(`/${previousParentNovel.novel_slug}/${previousSlug}`);
       }
     }
 
     if (parentNovel?.novel_slug) {
       revalidatePath(`/${parentNovel.novel_slug}`);
-      if (existingChapter?.chapter_slug) {
-        revalidatePath(
-          `/${parentNovel.novel_slug}/${existingChapter.chapter_slug}`
-        );
+      if (previousSlug) {
+        revalidatePath(`/${parentNovel.novel_slug}/${previousSlug}`);
       }
       if (
         updatedChapter.chapter_slug &&
-        updatedChapter.chapter_slug !== existingChapter?.chapter_slug
+        updatedChapter.chapter_slug !== previousSlug
       ) {
         revalidatePath(
           `/${parentNovel.novel_slug}/${updatedChapter.chapter_slug}`
@@ -90,33 +79,47 @@ export async function PUT(request, { params }) {
     revalidatePath('/sitemap.xml');
 
     if (parentNovel?.novel_slug && updatedChapter.chapter_slug) {
-      await pingIndexNow(`/${parentNovel.novel_slug}/${updatedChapter.chapter_slug}`);
+      await pingIndexNow(
+        `/${parentNovel.novel_slug}/${updatedChapter.chapter_slug}`
+      );
     }
 
-    return NextResponse.json({ success: true, data: updatedChapter }, { status: 200 });
-
+    return NextResponse.json(
+      { success: true, data: updatedChapter },
+      { status: 200 }
+    );
   } catch (error) {
-    return NextResponse.json({ success: false, error: error.message }, { status: 500 });
+    if (error?.code === 11000) {
+      return NextResponse.json(
+        {
+          success: false,
+          error:
+            'Slug URL chapter ini sudah digunakan pada novel yang sama. Mohon ganti.',
+        },
+        { status: 400 }
+      );
+    }
+
+    return NextResponse.json(
+      { success: false, error: error.message || 'Gagal memperbarui chapter.' },
+      { status: 500 }
+    );
   }
 }
 
 export async function DELETE(request, { params }) {
   try {
     const { id } = await params;
-    await dbConnect();
+    const result = await deleteChapter(id);
 
-    const deletedChapter = await Chapter.findByIdAndDelete(id);
-
-    if (!deletedChapter) {
+    if (!result) {
       return NextResponse.json(
-        { success: false, error: 'Chapter tidak ditemukan' },
+        { success: false, error: 'Chapter tidak ditemukan.' },
         { status: 404 }
       );
     }
 
-    const parentNovel = deletedChapter.novel
-      ? await Novel.findById(deletedChapter.novel).select('novel_slug').lean()
-      : null;
+    const { chapter: deletedChapter, parentNovel } = result;
 
     if (parentNovel?.novel_slug) {
       revalidatePath(`/${parentNovel.novel_slug}`);
@@ -130,12 +133,25 @@ export async function DELETE(request, { params }) {
     revalidatePath('/sitemap.xml');
 
     if (parentNovel?.novel_slug && deletedChapter.chapter_slug) {
-      await pingIndexNow(`/${parentNovel.novel_slug}/${deletedChapter.chapter_slug}`);
+      await pingIndexNow(
+        `/${parentNovel.novel_slug}/${deletedChapter.chapter_slug}`
+      );
     }
 
-    return NextResponse.json({ success: true, message: 'Chapter dihapus' }, { status: 200 });
-
+    return NextResponse.json(
+      {
+        success: true,
+        data: {
+          deletedId: deletedChapter._id,
+          chapter_slug: deletedChapter.chapter_slug,
+        },
+      },
+      { status: 200 }
+    );
   } catch (error) {
-    return NextResponse.json({ success: false, error: error.message }, { status: 500 });
+    return NextResponse.json(
+      { success: false, error: error.message || 'Gagal menghapus chapter.' },
+      { status: 500 }
+    );
   }
 }

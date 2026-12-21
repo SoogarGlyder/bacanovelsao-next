@@ -20,11 +20,12 @@ function NovelListAdmin({ onEditNovel, refreshToggle: parentRefresh, styles }) {
       setError(null);
       try {
         const response = await fetch('/api/novels');
-        if (!response.ok) throw new Error('Gagal mengambil data novel.');
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || !result.success) {
+          throw new Error(result.error || 'Gagal mengambil data novel.');
+        }
 
-        const data = await response.json();
-        const list = Array.isArray(data) ? data : data.data || [];
-        if (active) setNovels(list);
+        if (active) setNovels(result.data || []);
       } catch (err) {
         if (active) setError(err.message);
       } finally {
@@ -45,10 +46,10 @@ function NovelListAdmin({ onEditNovel, refreshToggle: parentRefresh, styles }) {
     setLoading(true);
     try {
       const res = await fetch(`/api/novels/${id}`, { method: 'DELETE' });
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        const errData = await res.json().catch(() => ({}));
-        throw new Error(errData.error || 'Gagal hapus');
+      if (!res.ok || !result.success) {
+        throw new Error(result.error || 'Gagal hapus novel.');
       }
 
       setLocalRefresh((prev) => prev + 1);

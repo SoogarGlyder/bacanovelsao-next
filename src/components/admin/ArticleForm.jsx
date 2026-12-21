@@ -131,9 +131,9 @@ export default function ArticleForm({
         body: JSON.stringify(payload),
       });
 
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (res.ok) {
+      if (res.ok && result.success) {
         setMessage({
           type: 'success',
           text: isEditing
@@ -151,7 +151,7 @@ export default function ArticleForm({
       } else {
         setMessage({
           type: 'error',
-          text: data.error || data.message || 'Gagal menyimpan artikel.',
+          text: result.error || 'Gagal menyimpan artikel.',
         });
       }
     } catch {

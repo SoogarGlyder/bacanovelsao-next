@@ -42,10 +42,9 @@ function ChapterListAdmin({ onEditChapter, refreshToggle, styles }) {
     const fetchNovels = async () => {
       try {
         const res = await fetch('/api/novels');
-        if (!res.ok) return;
-        const data = await res.json();
-        const list = Array.isArray(data) ? data : data.data || [];
-        if (active) setNovels(list);
+        const result = await res.json().catch(() => ({}));
+        if (!res.ok || !result.success) return;
+        if (active) setNovels(result.data || []);
       } catch (err) {
         console.error('Gagal memuat daftar novel untuk filter:', err);
       }
@@ -71,33 +70,24 @@ function ChapterListAdmin({ onEditChapter, refreshToggle, styles }) {
       if (debouncedSearch) params.set('search', debouncedSearch);
 
       const res = await fetch(`/api/chapters?${params.toString()}`);
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(data.error || `Gagal mengambil data chapter (HTTP ${res.status})`);
+      if (!res.ok || !result.success) {
+        throw new Error(
+          result.error || `Gagal mengambil data chapter (HTTP ${res.status})`
+        );
       }
 
-      if (Array.isArray(data)) {
-        setChapters(data);
-        setMeta({
-          total: data.length,
-          page: 1,
+      const list = result.data || [];
+      setChapters(list);
+      setMeta(
+        result.meta || {
+          total: list.length,
+          page,
           limit: PAGE_LIMIT,
           totalPages: 1,
-        });
-      } else if (Array.isArray(data.data)) {
-        setChapters(data.data);
-        setMeta(
-          data.meta || {
-            total: data.data.length,
-            page,
-            limit: PAGE_LIMIT,
-            totalPages: 1,
-          }
-        );
-      } else {
-        setChapters([]);
-      }
+        }
+      );
     } catch (err) {
       setError(err.message);
     } finally {
@@ -114,14 +104,15 @@ function ChapterListAdmin({ onEditChapter, refreshToggle, styles }) {
     setError(null);
     try {
       const res = await fetch(`/api/chapters/${chapterId}`);
-      const fullChapter = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(fullChapter.error || 'Gagal mengambil detail lengkap chapter.');
+      if (!res.ok || !result.success) {
+        throw new Error(
+          result.error || 'Gagal mengambil detail lengkap chapter.'
+        );
       }
 
-      const chapterPayload = fullChapter.data || fullChapter;
-      onEditChapter(chapterPayload);
+      onEditChapter(result.data);
     } catch (err) {
       setError(err.message);
     } finally {
@@ -135,9 +126,9 @@ function ChapterListAdmin({ onEditChapter, refreshToggle, styles }) {
     setError(null);
     try {
       const res = await fetch(`/api/chapters/${chapterId}`, { method: 'DELETE' });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        throw new Error(data.error || 'Gagal menghapus chapter');
+      const result = await res.json().catch(() => ({}));
+      if (!res.ok || !result.success) {
+        throw new Error(result.error || 'Gagal menghapus chapter');
       }
 
       setLocalRefresh((prev) => prev + 1);

@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import styles from './CommentSection.module.css';
 
 export default function CommentSection({ novelSlug, chapterSlug }) {
@@ -10,31 +10,40 @@ export default function CommentSection({ novelSlug, chapterSlug }) {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState('');
 
-  useEffect(() => {
-    if (chapterSlug) {
-      fetchComments();
-    }
-  }, [chapterSlug]);
+  const fetchComments = useCallback(async () => {
+    if (!chapterSlug) return;
 
-  const fetchComments = async () => {
     try {
-      const res = await fetch(`/api/comments?chapterSlug=${chapterSlug}`);
-      const data = await res.json();
-      if (data.success) {
-        setComments(data.data);
+      const params = new URLSearchParams();
+      if (novelSlug) {
+        params.set('novelSlug', novelSlug);
       }
-    } catch (error) {
-      console.error('Gagal mengambil komentar:', error);
+      params.set('chapterSlug', chapterSlug);
+
+      const res = await fetch(`/api/comments?${params.toString()}`);
+      const result = await res.json().catch(() => ({}));
+      if (res.ok && result.success) {
+        setComments(result.data || []);
+      }
+    } catch (err) {
+      console.error('Gagal mengambil komentar:', err);
     } finally {
       setLoading(false);
     }
-  };
+  }, [novelSlug, chapterSlug]);
+
+  useEffect(() => {
+    if (chapterSlug) {
+      setLoading(true);
+      fetchComments();
+    }
+  }, [chapterSlug, fetchComments]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name.trim() || !formData.content.trim()) {
-        setError("Nama dan komentar tidak boleh kosong.");
-        return;
+      setError('Nama dan komentar tidak boleh kosong.');
+      return;
     }
 
     setSubmitting(true);
@@ -48,23 +57,19 @@ export default function CommentSection({ novelSlug, chapterSlug }) {
           novelSlug,
           chapterSlug,
           name: formData.name,
-          content: formData.content
+          content: formData.content,
         }),
       });
 
-      const result = await res.json();
-      
-      console.log("Respon Server:", result); 
+      const result = await res.json().catch(() => ({}));
 
       if (!res.ok || !result.success) {
-        const pesanError = result.error || result.message || "Terjadi kesalahan misterius.";
-        throw new Error(pesanError);
+        throw new Error(result.error || 'Gagal mengirim komentar.');
       }
 
       setFormData({ name: '', content: '' });
-      fetchComments(); 
-      alert("Komentar berhasil dikirim!");
-
+      await fetchComments();
+      alert('Komentar berhasil dikirim!');
     } catch (err) {
       console.error(err);
       setError(err.message);

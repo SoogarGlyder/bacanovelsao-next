@@ -40,35 +40,24 @@ export default function ArticleListAdmin({ onEditArticle, styles, refreshToggle 
       if (debouncedSearch) params.set('search', debouncedSearch);
 
       const res = await fetch(`/api/articles?${params.toString()}`);
-      const data = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(data.error || `Gagal mengambil artikel (HTTP ${res.status})`);
+      if (!res.ok || !result.success) {
+        throw new Error(
+          result.error || `Gagal mengambil artikel (HTTP ${res.status})`
+        );
       }
 
-      if (Array.isArray(data)) {
-        setArticles(data);
-        setMeta({
-          total: data.length,
-          page: 1,
+      const list = result.data || [];
+      setArticles(list);
+      setMeta(
+        result.meta || {
+          total: list.length,
+          page,
           limit: PAGE_LIMIT,
           totalPages: 1,
-        });
-      } else if (Array.isArray(data.data)) {
-        setArticles(data.data);
-        setMeta(
-          data.meta || {
-            total: data.data.length,
-            page,
-            limit: PAGE_LIMIT,
-            totalPages: 1,
-          }
-        );
-      } else if (Array.isArray(data.articles)) {
-        setArticles(data.articles);
-      } else {
-        setArticles([]);
-      }
+        }
+      );
     } catch (err) {
       setError(err.message);
     } finally {
@@ -85,14 +74,15 @@ export default function ArticleListAdmin({ onEditArticle, styles, refreshToggle 
     setError(null);
     try {
       const res = await fetch(`/api/articles/${articleId}`);
-      const fullArticle = await res.json().catch(() => ({}));
+      const result = await res.json().catch(() => ({}));
 
-      if (!res.ok) {
-        throw new Error(fullArticle.error || 'Gagal mengambil detail lengkap artikel.');
+      if (!res.ok || !result.success) {
+        throw new Error(
+          result.error || 'Gagal mengambil detail lengkap artikel.'
+        );
       }
 
-      const articlePayload = fullArticle.data || fullArticle.article || fullArticle;
-      onEditArticle(articlePayload);
+      onEditArticle(result.data);
     } catch (err) {
       setError(err.message);
     } finally {
@@ -105,12 +95,12 @@ export default function ArticleListAdmin({ onEditArticle, styles, refreshToggle 
 
     try {
       const res = await fetch(`/api/articles/${id}`, { method: 'DELETE' });
-      const data = await res.json().catch(() => ({}));
-      if (res.ok) {
+      const result = await res.json().catch(() => ({}));
+      if (res.ok && result.success) {
         alert('Artikel berhasil dihapus.');
         setLocalRefresh((prev) => prev + 1);
       } else {
-        alert(data.error || 'Gagal menghapus artikel.');
+        alert(result.error || 'Gagal menghapus artikel.');
       }
     } catch (err) {
       alert('Error: ' + err.message);
