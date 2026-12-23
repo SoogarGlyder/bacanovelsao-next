@@ -36,12 +36,6 @@ export default function ChapterClient({
   });
 
   useEffect(() => {
-    if (!window.location.hash) {
-      window.scrollTo(0, 0);
-    } 
-  }, [chapter]);
-
-  useEffect(() => {
     if (typeof window !== 'undefined') {
       if (window.innerWidth > 767) {
         setIsListVisible(true);

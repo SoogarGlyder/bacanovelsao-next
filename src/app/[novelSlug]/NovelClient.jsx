@@ -43,8 +43,7 @@ export default function NovelClient({ initialNovel, initialChapters }) {
         setPageSerie(novel.serie);
         setDropdownSerie(novel.serie);
     }
-    setIsListOpen(false); 
-    window.scrollTo(0, 0);
+    setIsListOpen(false);
   }, [novel, setPageSerie, setDropdownSerie, setIsListOpen]);
 
   useEffect(() => {

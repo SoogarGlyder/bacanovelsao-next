@@ -12,13 +12,10 @@ export function Providers({ children }) {
   const [isListOpen, setIsListOpen] = useState(false);
 
   useEffect(() => {
-    if (isListOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'auto';
-    }
+    if (!isListOpen) return undefined;
+    document.body.style.overflow = 'hidden';
     return () => {
-      document.body.style.overflow = 'auto';
+      document.body.style.overflow = '';
     };
   }, [isListOpen]);
 
