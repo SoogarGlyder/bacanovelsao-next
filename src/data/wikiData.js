@@ -1,9 +1,259 @@
-import { characters } from './wiki/characters';
-import { guilds } from './wiki/guilds';
-import { locations } from './wiki/locations';
-
 export const WIKI_DATA = {
-  ...characters,
-  ...guilds,
-  ...locations,
+  'kirito': {
+    type: 'character',
+    series: ['sao', 'alo', 'ggo', 'alicization', 'progressive'],
+    name: 'Kirigaya Kazuto',
+    subtitle: 'The Black Swordsman (Beater)',
+    aliases: [
+      'Kirito',
+      'Kazuto Kirigaya',
+      'Kirigaya Kazuto',
+      'Narusaka Kazuto',
+      'The Black Swordsman',
+      'Black Swordsman',
+      'Star King',
+    ],
+    images: [
+      { label: 'SAO', url: '/images/wiki/kirito-sao.svg' },
+      { label: 'ALO #1', url: '/images/wiki/kirito-alo-old.svg' },
+      { label: 'ALO #2', url: '/images/wiki/kirito-alo-new.svg' },
+      { label: 'GGO', url: '/images/wiki/kirito-ggo.svg' },
+      { label: 'PA #1', url: '/images/wiki/kirito-pa.svg' },
+      { label: 'PA #2', url: '/images/wiki/kirito-pa-valet.svg' },
+      { label: 'PA #3', url: '/images/wiki/kirito-pa-elite.svg' },
+      { label: 'PA #4', url: '/images/wiki/kirito-pa-offline.svg' },
+    ],
+    info: [
+      { label: 'Nama (Jepang)', value: '桐ヶ谷 和人\n鳴坂 和人 (Nama Lahir)' },
+      { label: 'Nama (Romanji)', value: 'Kirigaya Kazuto\nNarusaka Kazuto (Nama Lahir)' },
+      { label: 'IGN', value: 'Kirito' },
+      { label: 'Julukan', value: 'The Black Swordsman\nBlackie\nBeater\nStar King' },
+      { label: 'Usia', value: '14 (Awal Aincrad)\n16 (Akhir Aincrad, Fairy Dance)\n17 (GGO/Alicization)\n18 (Unital Ring)' },
+      { label: 'Tanggal Lahir', value: '7 Oktober 2008' },
+      { label: 'Jenis Kelamin', value: 'Laki-laki' },
+      { label: 'Tinggi', value: '172 cm' },
+      { label: 'Berat', value: '59 kg' },
+      { label: 'Gim', value: 'Sword Art Online\nALfheim Online\nGun Gale Online\nOrdinal Scale\nProject Alicization\nUnital Ring' },
+    ],
+    description: 'Kirigaya Kazuto (桐ヶ谷 和人), terlahir dengan nama Narusaka Kazuto (鳴坂 和人), dan dikenal sebagai Kirito (キリト) di gim Sword Art Online (SAO), ALfheim Online (ALO), Gun Gale Online (GGO), Project Alicization, and Unital Ring, adalah seorang protagonis utama dalam seri Sword Art Online.\nKirito terpilih sebagai salah satu dari seribu <em>beta tester</em> untuk <em>closed beta</em> "Sword Art Online" (SAO)&mdash;VRMMORPG pertama yang menggunakan perangkat NerveGear&mdash;sebelum akhirnya bergabung dalam versi resminya. Ia kemudian menjadi satu dari 10.000 pemain yang terjebak di dalam <em>game</em> maut tersebut. \nDi dalam SAO, Kirito menghabiskan sebagian besar waktunya sebagai pemain solo (bermain sendirian). Ia rela menyandang gelar "Beater" demi mengurangi kebencian pemain lain terhadap para mantan <em>beta tester</em>, sekaligus aktif berjuang di garis depan sebagai salah satu Clearer (kelompok penakluk <em>dungeon</em>). Ia sempat bergabung dengan <em>guild</em> "Moonlit Black Cats" setelah menyelamatkan mereka, namun kembali bermain solo setelah sebuah insiden tragis menewaskan seluruh anggota <em>guild</em> tersebut. \nDikenal dengan julukan "Black Swordsman" karena kebiasaannya berpakaian serba hitam, Kirito akhirnya bergabung dengan <em>guild</em> <a href="/wiki/knights-of-the-blood" target="_blank" rel="noopener noreferrer">"Knights of the Blood"</a> setelah kalah taruhan melawan pemimpinnya, Heathcliff. Kirito jugalah yang pada akhirnya menamatkan permainan ini dengan mengalahkan bos terakhir, sehingga membebaskan para pemain yang tersisa. \nPasca insiden SAO, Asuna dan sekelompok kecil penyintas lainnya ternyata belum sadarkan diri (tidak <em>log out</em>). Setelah melihat tangkapan layar di dalam <em>game</em> yang mirip dengan Asuna, Kazuto (Kirito) mulai bermain "ALfheim Online" (ALO) menggunakan ras Spriggan untuk menyelidikinya. Setelah berhasil membebaskan 300 tawanan yang tersisa, Kazuto terus bermain ALO di bawah manajemen baru bersama teman-teman lamanya dari SAO serta teman-teman baru dari ALO. \nAtas permintaan Kikuoka Seijirou, Kazuto untuk sementara waktu mengonversi avatarnya dari ALO ke "Gun Gale Online" (GGO) melalui sistem The Seed. Misinya adalah menyelidiki serangkaian kematian aneh yang dirumorkan berkaitan dengan pemain misterius bernama "Death Gun". Untuk memancing perhatian pemain misterius tersebut, Kirito berpartisipasi dalam turnamen terbesar di <em>game</em> itu, Bullet of Bullets. Setelah insiden itu selesai, Kazuto kembali ke ALO bersama avatarnya dan lanjut bermain dengan teman-temannya. Beberapa bulan kemudian, ia ditawari pekerjaan paruh waktu untuk menguji mesin <em>FullDive</em> baru bernama "Soul Translator". Tanpa ia sadari, pekerjaan tersebut sebenarnya merupakan bagian dari proyek militer rahasia yang dikenal sebagai "Project Alicization".',
+    stats: [
+      { label: 'Level (End)', value: '96' },
+      { label: 'Guild', value: 'Solo / KoB' },
+      { label: 'Weapon', value: 'Elucidator & Dark Repulser' },
+      { label: 'Skill Unik', value: 'Dual Blades' },
+    ],
+    appearances: [
+      { title: 'Mendapatkan Elucidator (Drop Boss)', url: null },
+      { title: 'Duel Melawan Heathcliff', url: null },
+      { title: 'Tragedi Sachi (Moonlit Black Cats)', url: null },
+    ],
+  },
+
+  'asuna': {
+    type: 'character',
+    series: ['sao', 'alo', 'alicization', 'progressive'],
+    name: 'Yuuki Asuna',
+    subtitle: 'The Flash (Senkou)',
+    aliases: [
+      'Asuna',
+      'Asuna Yuuki',
+      'Yuuki Asuna',
+      'The Flash',
+      'Senkou',
+      'Titania',
+      'Stacia',
+    ],
+    images: [
+      { label: 'SAO', url: '/images/wiki/asuna-sao.svg' },
+      { label: 'ALO #1', url: '/images/wiki/asuna-alo-old.svg' },
+      { label: 'ALO #2', url: '/images/wiki/asuna-alo-new.svg' },
+      { label: 'PA', url: '/images/wiki/asuna-pa.svg' },
+    ],
+    info: [
+      { label: 'Name (Jap)', value: '結城 明日奈 (Yuuki Asuna)' },
+      { label: 'System Name', value: 'Asuna' },
+      { label: 'Epithet', value: 'The Flash, Titania, Stacia' },
+      { label: 'Age', value: '15 (Awal Aincrad)\n17 (Akhir Aincrad)\n18 (Alicization)' },
+      { label: 'Birthdate', value: '30 September 2007' },
+      { label: 'Gender', value: 'Female' },
+      { label: 'Height', value: '168 cm' },
+      { label: 'Weight', value: '55 kg' },
+    ],
+    description: 'Sub-leader dari guild terkuat "Knights of the Blood". Dikenal dengan julukan "The Flash" karena kecepatan rapier-nya yang tak kasat mata. Awalnya hanya ingin menamatkan game secepat mungkin, hingga pertemuannya dengan Kirito mengubah pandangannya.',
+    stats: [
+      { label: 'Level (End)', value: '94' },
+      { label: 'Guild', value: 'Knights of the Blood' },
+      { label: 'Weapon', value: 'Lambent Light' },
+      { label: 'Julukan', value: 'The Flash' },
+    ],
+    appearances: [
+      { title: 'Pertemuan Lantai 1', url: null },
+      { title: 'Masakan Ragout Rabbit', url: null },
+    ],
+  },
+
+  'knights-of-the-blood': {
+    type: 'guild',
+    series: ['sao'],
+    name: 'Knights of the Blood',
+    subtitle: 'Guild Terkuat di Aincrad',
+    aliases: [
+      'Knights of the Blood',
+      'Knights of the Blood Oath',
+      'KoB',
+    ],
+    images: [
+      { label: 'Lambang Guild', url: '/images/wiki/kob.svg' },
+    ],
+    description: 'Guild pemelopor yang memimpin garis depan penaklukan Aincrad. Memiliki seragam khas berwarna Merah-Putih. Dipimpin oleh Heathcliff yang misterius.',
+    stats: [
+      { label: 'Leader', value: 'Heathcliff' },
+      { label: 'Markas', value: 'Lantai 55 (Grandzam)' },
+      { label: 'Anggota', value: '30+' },
+      { label: 'Warna', value: 'Merah / Putih' },
+    ],
+    appearances: [
+      { title: 'Duel Kirito vs Kuradeel', url: null },
+    ],
+  },
+
+  'aincrad': {
+    type: 'location',
+    series: ['sao', 'progressive'],
+    name: 'Aincrad',
+    subtitle: 'An Incarnating Radius',
+    aliases: [
+      'Aincrad',
+      'Kastel Layang Aincrad',
+      'An Incarnating Radius',
+    ],
+    images: [
+      { label: 'Floating Castle', url: '/images/wiki/aincrad.svg' },
+    ],
+    description: 'Kastil terapung raksasa yang terbuat dari besi dan batu, melayang di langit tanpa batas. Terdiri dari 100 lantai yang masing-masing memiliki kota, hutan, dan dungeon.',
+    stats: [
+      { label: 'Total Lantai', value: '100' },
+      { label: 'Diameter Dasar', value: '10 KM' },
+      { label: 'Populasi Awal', value: '10,000 Player' },
+    ],
+    appearances: [],
+  },
+
+  'argo': {
+    type: 'character',
+    series: ['sao', 'progressive'],
+    name: 'Argo',
+    subtitle: 'Argo si Tikus — Pialang Informasi Aincrad',
+    updatedAt: '2026-12-23',
+    aliases: [
+      'Argo',
+      'Argo si Tikus',
+      'Argo the Rat',
+      'Information Broker',
+      'Pialang Informasi',
+    ],
+    images: [],
+    info: [
+      { label: 'IGN', value: 'Argo' },
+      { label: 'Julukan', value: 'Argo si Tikus (Argo the Rat)' },
+      { label: 'Profesi', value: 'Pialang Informasi (Information Broker)' },
+      { label: 'Afiliasi', value: 'Pemain Solo / Mantan Beta Tester' },
+      { label: 'Senjata Utama', value: 'Claw (Cakar Logam)' },
+      { label: 'Sapaan Khas', value: 'Kirito: "Bocah" / "Ki-boy"\nAsuna: "A-chan"\nLiten: "Li-chan"\nKio: "Kiocchi"\nKizmel: "Kizucchi"' },
+      { label: 'Seri', value: 'Sword Art Online\nSword Art Online Progressive' },
+    ],
+    description: 'Di tengah ketegangan dunia permainan maut <a href="/wiki/aincrad">Aincrad</a>, informasi sering kali bernilai lebih mahal daripada pedang ber-<em>upgrade</em> tinggi. Di ruang kosong antara para petarung garis terdepan dan pemain awam itulah Argo menempatkan dirinya sebagai <strong>Pialang Informasi</strong> (<em>Information Broker</em>) paling tepercaya sekaligus paling sulit ditebak. Tubuhnya mungil, mengenakan jubah bertudung yang nyaris selalu ditarik ke depan, dan di kedua pipinya terlukis tiga garis kumis tipis yang langsung menjelaskan asal julukannya: "Argo si Tikus".\nBerbeda dari kebanyakan mantan <em>beta tester</em> yang memilih menyembunyikan latar belakangnya demi menghindari kemarahan pemain baru, Argo justru memanfaatkan pengalamannya sejak masa uji coba tertutup untuk membangun jaringan pengumpulan data lintas lantai. Ia menyusun dan membagikan buku panduan gratis bagi para pendatang baru, lalu menjual informasi strategis yang lebih mendalam—mulai dari kelemahan bos, peta rahasia, hingga rumor pergerakan guild—dengan harga Cor yang masuk akal. Prinsip dagangnya tegas: ia tidak pernah membocorkan identitas klien tanpa izin, namun juga tidak ragu menagih bayaran setimpal saat informasi berharga dibutuhkan.\nMeski tampil ceplas-ceplos, licik, dan gemar menggoda siapa pun dengan julukan akrab, Argo sebenarnya menyimpan rasa kepedulian yang kuat. Hubungannya dengan <a href="/wiki/kirito">Kirito</a> dan <a href="/wiki/asuna">Asuna</a> jauh melampaui relasi penjual dan pembeli. Ia kerap menjadi penengah tak terlihat yang memastikan keduanya tidak terisolasi oleh beban mental sebagai pemain garis depan, sembari tetap menertawakan kecanggungan mereka dengan senyum jahil khasnya.',
+    spoilerDetails: 'Pada hari kedua insiden Sword Art Online, Argo sudah menjalin kerja sama erat dengan Kirito saat menyusuri quest awal di lantai pertama, jauh sebelum reputasinya sebagai makelar informasi menyebar luas. Di lantai kedua, terungkap pula asal-usul tiga garis kumis di pipinya: bekas tersebut merupakan konsekuensi lucu sekaligus memalukan dari kegagalannya menuntaskan ujian <em>Extra Skill</em> <strong>Martial Arts</strong> pada masa <em>beta test</em>, yang akhirnya ia jadikan merek dagang ikonik di versi ritel.\nSebagai petarung solo yang mengandalkan kelincahan tinggi serta senjata tipe <strong>Claw</strong> (seperti jurus <em>Acute Vault</em>), Argo berulang kali hadir pada momen genting sepanjang penaklukan lantai awal hingga lantai delapan. Ia menyelidiki skema penipuan <em>upgrade</em> senjata di Urbus, membantu melacak pergerakan kelompok <em>PK</em> pimpinan Pria Berponco Hitam, hingga memberikan nasihat penting kepada Asuna saat berendam bersama di desa Shiyaya lantai lima mengenai alasan Kirito akhirnya membuka diri untuk bertualang berdua.\nDi lantai tujuh, jaringan informasinya berperan besar saat mengarahkan Kirito dan Asuna ke penginapan Ambermoon Inn di Volupta serta membongkar kejanggalan di balik perjudian Battle Arena. Bahkan hingga lantai delapan, Argo tetap bergerak gesit menembus lorong-lorong Frieven dan mempertemukan kembali Kirito secara tak terduga dengan Klein.',
+    glossaryNotes: 'Padanan resmi di <em>linkstart.id</em> mempertahankan nama <strong>Argo</strong> dan menerjemahkan julukan <em>Argo the Rat</em> menjadi <strong>Argo si Tikus</strong>, serta <em>Information Broker</em> menjadi <strong>Pialang Informasi</strong>. Sapaan khasnya terhadap karakter lain (seperti "Ki-boy", "A-chan", "Li-chan", "Kiocchi", dan "Kizucchi") dipertahankan agar warna kepribadiannya yang akrab tetap terasa.',
+    stats: [
+      { label: 'Peran', value: 'Pialang Informasi' },
+      { label: 'Senjata', value: 'Claw (Cakar)' },
+      { label: 'Status', value: 'Mantan Beta Tester' },
+      { label: 'Ciri Khas', value: 'Kumis Tikus & Tudung' },
+    ],
+    appearances: [
+      { title: 'Hari Kedua: Pertemuan & Quest Pertama bersama Kirito (The Next Day)', url: '/progressive-the-next-day/bagian-1' },
+      { title: 'Tawaran Rahasia Anneal Blade di Tolbana (Progressive Vol. 1)', url: '/progressive-i/aria-malam-tanpa-bintang-3' },
+      { title: 'Asal-Usul Kumis & Quest Extra Skill Martial Arts (Progressive Vol. 1)', url: '/progressive-i/interlude' },
+      { title: 'Obrolan Rahasia bersama Asuna di Shiyaya (Progressive Vol. 4)', url: '/progressive-iv/skerzo-malam-kelam-6' },
+    ],
+  },
+
+  'kizmel': {
+    type: 'character',
+    series: ['progressive'],
+    name: 'Kizmel',
+    subtitle: 'Ksatria Kerajaan Dark Elf — Brigade Ksatria Pagoda',
+    updatedAt: '2026-12-23',
+    aliases: [
+      'Kizmel',
+      'Kizucchi',
+      'Dark Elf Knight',
+      'Brigade Ksatria Pagoda',
+    ],
+    images: [],
+    info: [
+      { label: 'Nama', value: 'Kizmel' },
+      { label: 'Ras', value: 'Dark Elf (Lyusulian)' },
+      { label: 'Afiliasi', value: 'Brigade Ksatria Pagoda (Pagoda Knights Brigade)' },
+      { label: 'Status', value: 'NPC Kunci Campaign Quest Perang Elf' },
+      { label: 'Senjata & Zirah', value: 'Saber Gelap / Elven Stout Sword\nKite Shield\nMistmoon Cloak & Greenleaf Cape' },
+      { label: 'Kerabat', value: 'Tilnel (Mendiang Adik Perempuan)' },
+      { label: 'Seri', value: 'Sword Art Online Progressive' },
+    ],
+    description: 'Di antara seluruh karakter non-pemain (NPC) yang menghuni <a href="/wiki/aincrad">Aincrad</a>, Kizmel menempati posisi yang nyaris tidak tertandingi dalam memudarkan batas antara kecerdasan buatan dan jiwa manusia. Ia adalah ksatria wanita dari bangsa <em>dark elf</em> Lyusula yang mengabdi di bawah <strong>Brigade Ksatria Pagoda</strong>. Penampilannya mudah dikenali lewat rambut pendek ungu kelabu, kulit cokelat gelap, perawakan tegap berzirah ksatria, serta tutur kata formal yang tenang, lugas, dan menjunjung tinggi kehormatan.\nPertemuan Kizmel dengan <a href="/wiki/kirito">Kirito</a> dan <a href="/wiki/asuna">Asuna</a> bermula dari sebuah anomali besar pada <em>campaign quest</em> lintas lantai bertajuk <strong>Perang Elf</strong> (<em>Elf War</em>) di lantai tiga. Pada masa <em>beta test</em>, karakter NPC ksatria yang muncul di pembukaan quest tersebut diprogram untuk gugur sebelum pemain sempat membantu. Namun campur tangan cepat Kirito dan Asuna membalikkan skenario itu sepenuhnya: Kizmel bertahan hidup, mengingat nama keduanya, dan perlahan berkembang dari sekadar pemberi misi menjadi rekan seperjuangan sejati.\nSeiring perjalanan menapaki lantai demi lantai, kecerdasan adaptif Kizmel terus mengejutkan para pemain. Ia mampu memahami humor ringan, beradaptasi dengan kebiasaan pemain seperti jendela inventori (yang ia sebut <strong>Tulis Mistik</strong>), dan menunjukkan kepedulian mendalam layaknya sahabat dekat bagi Asuna. Di balik ketegasannya di medan perang, Kizmel memikul duka mendalam atas gugurnya sang adik, Tilnel, yang tewas disergap prajurit <em>forest elf</em>.',
+    spoilerDetails: 'Setelah menyelamatkan Kizmel di Hutan Kabut Bergoyang lantai tiga dan memihak faksi <em>dark elf</em>, Kirito dan Asuna turut mendampinginya menyelesaikan seluruh rangkaian misi perebutan <strong>Kunci Giok</strong> hingga menaklukkan lantai tersebut. Ikatan mereka berlanjut di lantai empat saat keduanya membangun gondola pribadi bernama <strong>Tilnel</strong>—diambil dari nama mendiang adik Kizmel—lalu kembali bertempur bahu-membahu mempertahankan Kastel Yofel bersama Viscount Yofilis dan merebut <strong>Kunci Lapis</strong>.\nKonflik Perang Elf semakin rumit ketika kaum <strong>Fallen Elf</strong> muncul sebagai pihak ketiga yang berbahaya di bawah pimpinan Jenderal N\'ltzahh dan ajudannya, Kysarah. Dalam bentrokan sengit melawan Kysarah, <em>saber</em> gelap andalan Kizmel retak sehingga ia mengandalkan <em>Elven Stout Sword</em> pemberian Kirito saat bertempur di alam liar. Dengan perlindungan pusaka kerajaan seperti <strong>Mistmoon Cloak</strong> dan <strong>Greenleaf Cape</strong>, Kizmel tetap memimpin penyelidikan hingga Kastel Galey di lantai enam serta markas besar <strong>Istana Pohon Harin</strong> di lantai tujuh.\nAkibat intrik politik di dalam kaum <em>dark elf</em> dan pelariannya dari Istana Pohon Harin, Kizmel sempat berstatus buronan. Meski demikian, tekadnya tidak goyah: setelah membantu menumbangkan naga api <strong>Aghyellr the Igneous Wyrm</strong> dan menyelamatkan Nirrnir di lantai tujuh, ia melanjutkan langkah bersama Kirito dan Asuna menyelidiki altar teleportasi kuno di puncak Menara Labirin menuju basis kaum Fallen Elf di lantai delapan.',
+    glossaryNotes: 'Nama <strong>Kizmel</strong>, ras <em>dark elf</em> (serta sebutan bangsa <strong>Lyusulian</strong>), dan kesatuannya <strong>Brigade Ksatria Pagoda</strong> (<em>Pagoda Knights Brigade</em>) digunakan secara konsisten mengikuti glosarium terjemahan resmi. Istilah khas kaum elf untuk sistem pemain juga dipertahankan: <strong>Tulis Mistik</strong> (<em>Mystic Scribing</em>) untuk menu/inventori dan <strong>Tulis Jauh</strong> (<em>Farscribing</em>) untuk pesan instan.',
+    stats: [
+      { label: 'Level', value: '21 (per Lantai 7)' },
+      { label: 'Faksi', value: 'Dark Elf (Lyusula)' },
+      { label: 'Gaya Tempur', value: 'Saber & Kite Shield' },
+      { label: 'Skill Andalan', value: 'Treble Scythe' },
+    ],
+    appearances: [
+      { title: 'Pertemuan Pertama & Pembukaan Perang Elf di Lantai 3 (Progressive Vol. 2)', url: '/progressive-ii/konserto-hitam-putih-1' },
+      { title: 'Bermalam di Perkemahan Rahasia Dark Elf (Progressive Vol. 2)', url: '/progressive-ii/konserto-hitam-putih-2' },
+      { title: 'Reuni Hangat & Gondola Tilnel di Lantai 4 (Progressive Vol. 3)', url: '/progressive-iii/barkarol-buih-air-6' },
+      { title: 'Perpisahan Sementara di Kastel Yofel (Progressive Vol. 3)', url: '/progressive-iii/barkarol-buih-air-7' },
+    ],
+  },
+
+  'kayaba-akihiko': {
+    type: 'character',
+    series: ['sao', 'progressive'],
+    name: 'Kayaba Akihiko',
+    subtitle: 'Pencipta NerveGear & Perancang Dunia Aincrad',
+    updatedAt: '2026-12-23',
+    aliases: [
+      'Kayaba Akihiko',
+      'Akihiko Kayaba',
+      'Gamemaster SAO',
+    ],
+    images: [],
+    info: [
+      { label: 'Nama (Urutan Jepang)', value: 'Kayaba Akihiko' },
+      { label: 'Nama (Barat)', value: 'Akihiko Kayaba' },
+      { label: 'Peran', value: 'Pencipta NerveGear & Sutradara SAO' },
+      { label: 'Afiliasi', value: 'Argus (Pengembang Sword Art Online)' },
+      { label: 'Ciptaan Utama', value: 'NerveGear\nSword Art Online (Aincrad)\nSistem Cardinal' },
+      { label: 'Seri', value: 'Sword Art Online\nSword Art Online Progressive' },
+    ],
+    description: 'Kayaba Akihiko adalah ilmuwan fisika kuantum sekaligus insinyur teknologi informasi brilian yang mengguncang dunia lewat dua mahakaryanya: perangkat realitas virtual <em>full dive</em> <strong>NerveGear</strong> dan VRMMORPG pertama di dunia, <strong>Sword Art Online</strong>, yang dikembangkan bersama perusahaan Argus. Sebelum peluncuran resmi gim tersebut, namanya dipuja oleh para penggemar teknologi—termasuk <a href="/wiki/kirito">Kirito</a>—sebagai visioner yang berhasil mewujudkan impian memasuki dunia maya dengan seluruh pancaindra.\nSegalanya berubah drastis pada 6 November 2022. Beberapa jam setelah sepuluh ribu pemain masuk ke server resmi, Kayaba menampakkan diri dalam wujud raksasa berjubah merah tanpa wajah di langit alun-alun Kota Awal. Dengan nada suara formal, tenang, dingin, dan datar, ia mengumumkan bahwa hilangnya tombol <em>log out</em> bukanlah kesalahan sistem, melainkan fitur sejati dari Sword Art Online. Sejak detik itu, setiap kematian avatar di dalam <a href="/wiki/aincrad">Aincrad</a> maupun upaya melepas NerveGear secara paksa di dunia nyata akan memicu pancaran gelombang mikro berdaya tinggi yang merenggut nyawa penggunanya.\nSebagai hadiah "selamat datang", ia membagikan item <strong>Cermin Tangan</strong> yang seketika menyelaraskan wajah serta postur seluruh avatar dengan tubuh asli pemain. Satu-satunya jalan kebebasan yang ia berikan amat sederhana sekaligus kejam: menaklukkan seluruh seratus lantai kastel layang Aincrad hingga puncak teratas.',
+    spoilerDetails: 'Di balik dinginnya tragedi yang menewaskan ribuan pemain, tujuan Kayaba tidak pernah didorong oleh dendam pribadi maupun keuntungan finansial. Sejak masa kecil, ia terobsesi membangun sebuah dunia nyata alternatif—sebuah kastel baja yang melayang di langit—yang memiliki hukum fisika, ekosistem, dan drama kehidupan sendiri tanpa bergantung pada realitas fisik. Baginya, ancaman kematian sejati diperlukan agar para penghuninya benar-benar memperlakukan Aincrad sebagai dunia yang hidup, bukan sekadar permainan sementara.\nKayaba tidak hanya menonton dari balik layar sebagai Gamemaster. Ia ikut turun langsung ke garis depan penaklukan Aincrad dengan menyamar sebagai <strong>Heathcliff</strong>, ketua legendaris dari guild terkuat <a href="/wiki/knights-of-the-blood">Knights of the Blood</a>, sembari menyetel dirinya sendiri sebagai rintangan terakhir di puncak permainan. Identitas rahasianya baru terbongkar pada Lantai 75 setelah Kirito mencurigai anomali kecepatannya dan mengujinya secara langsung di hadapan pasukan penyerbu.\nMenghormati tekad Kirito, Kayaba menawarkan duel satu lawan satu lebih awal demi menentukan nasib seluruh penyintas. Meski akhirnya kalah dan tubuh fisiknya musnah saat proses pemindaian otak berdaya tinggi di akhir insiden SAO, gema pikirannya meninggalkan warisan abadi berupa paket program <em>The Seed</em> yang melahirkan era baru dunia virtual.',
+    glossaryNotes: 'Sesuai konvensi terjemahan di <em>linkstart.id</em>, nama tokoh Jepang ditulis dalam urutan nama keluarga terlebih dahulu: <strong>Kayaba Akihiko</strong> (dari bahasa Inggris <em>Akihiko Kayaba</em>). Gaya bicaranya diterjemahkan secara formal, dingin, dan monoton menggunakan sapaan "Aku / Kalian" serta seruan khas "para pemain sekalian".',
+    stats: [
+      { label: 'Status', value: 'Gamemaster SAO' },
+      { label: 'Ciptaan', value: 'NerveGear & Aincrad' },
+      { label: 'Tanggal Insiden', value: '6 November 2022' },
+      { label: 'Pemain Terjebak', value: '10.000 Orang' },
+    ],
+    appearances: [
+      { title: 'Deklarasi Permainan Maut di Alun-Alun Kota Awal (Aincrad Vol. 1)', url: '/aincrad-i/bagian-3' },
+      { title: 'Dua Tahun Insiden SAO: Garis Depan Lantai 74 (Aincrad Vol. 1)', url: '/aincrad-i/prolog' },
+    ],
+  },
 };
+
+export function getAllWikiSlugs() {
+  return Object.keys(WIKI_DATA);
+}

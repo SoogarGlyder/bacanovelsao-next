@@ -109,9 +109,9 @@ export default async function sitemap() {
     priority: 0.7,
   }));
 
-  const wikiRoutes = Object.keys(WIKI_DATA).map((slug) => ({
+  const wikiRoutes = Object.entries(WIKI_DATA).map(([slug, entry]) => ({
     url: `${BASE_URL}/wiki/${slug}`,
-    lastModified: new Date(),
+    lastModified: entry?.updatedAt ? new Date(entry.updatedAt) : new Date(),
     changeFrequency: 'monthly',
     priority: 0.7,
   }));

@@ -7,7 +7,7 @@ import styles from './WikiDetail.module.css';
 import WikiImageViewer from './WikiImageViewer';
 
 const WIKI_SANITIZE_OPTIONS = {
-  allowedTags: ['em', 'strong', 'i', 'b', 'a', 'br', 'span'],
+  allowedTags: ['em', 'strong', 'i', 'b', 'a', 'br', 'span', 'ul', 'ol', 'li'],
   allowedAttributes: {
     a: ['href', 'target', 'rel'],
     span: ['class', 'style'],
@@ -16,13 +16,16 @@ const WIKI_SANITIZE_OPTIONS = {
 
 const formatDescription = (text) => {
   if (!text) return null;
-  return text.split('\n').map((paragraph, index) => (
-    <p 
-      key={index} 
-      className={styles.descParagraph}
-      dangerouslySetInnerHTML={{ __html: sanitizeHtml(paragraph, WIKI_SANITIZE_OPTIONS) }}
-    />
-  ));
+  return text
+    .split('\n')
+    .filter((paragraph) => paragraph.trim() !== '')
+    .map((paragraph, index) => (
+      <p 
+        key={index} 
+        className={styles.descParagraph}
+        dangerouslySetInnerHTML={{ __html: sanitizeHtml(paragraph, WIKI_SANITIZE_OPTIONS) }}
+      />
+    ));
 };
 
 const formatInfoValue = (text) => {
@@ -73,7 +76,8 @@ export default async function WikiDetailPage({ params }) {
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': entry.type === 'character' ? 'Person' : 
-             entry.type === 'guild' ? 'Organization' : 'Place',
+             entry.type === 'guild' ? 'Organization' :
+             entry.type === 'location' ? 'Place' : 'Thing',
     name: entry.name,
     description: plainDescription,
     image: mainImage ? `https://www.linkstart.id${mainImage}` : undefined,
@@ -94,12 +98,14 @@ export default async function WikiDetailPage({ params }) {
   const getThemeClass = (type) => {
     if (type === 'guild') return styles.themeGuild;       
     if (type === 'location') return styles.themeLocation; 
+    if (type === 'system') return styles.themeSystem;
     return styles.themeCharacter;                         
   };
 
   const getAccentColor = () => {
     if (entry.type === 'guild') return '#ef4444'; // Merah
     if (entry.type === 'location') return '#10b981'; // Hijau
+    if (entry.type === 'system') return '#f59e0b'; // Amber
     return '#3b82f6'; // Biru (Default Character)
   };
 
@@ -157,6 +163,27 @@ export default async function WikiDetailPage({ params }) {
                   {formatDescription(entry.description)}
                </div>
             </div>
+            {entry.spoilerDetails && (
+              <div className={styles.descSection}>
+                <h3 className={styles.sectionTitle}>Detail Cerita</h3>
+                <details className={styles.spoilerBox}>
+                  <summary className={styles.spoilerSummary}>
+                    Tampilkan detail cerita (mengandung spoiler)
+                  </summary>
+                  <div className={styles.spoilerBody}>
+                    {formatDescription(entry.spoilerDetails)}
+                  </div>
+                </details>
+              </div>
+            )}
+            {entry.glossaryNotes && (
+              <div className={styles.descSection}>
+                <h3 className={styles.sectionTitle}>Catatan Padanan Istilah</h3>
+                <div className={styles.notesBox}>
+                  {formatDescription(entry.glossaryNotes)}
+                </div>
+              </div>
+            )}
             {entry.stats && (
               <div className={styles.statsContainer}>
                 <h3 className={styles.sectionTitle}>Game Stats</h3>

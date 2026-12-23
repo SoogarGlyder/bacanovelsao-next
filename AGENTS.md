@@ -85,3 +85,14 @@ File ini berisi aturan arsitektur, batasan bisnis, dan standar verifikasi yang *
    - Daftar file yang dibuat, diubah, dan dihapus.
    - Ringkasan hasil `npm run lint` dan `npm run build`.
    - Checklist uji manual singkat di browser untuk memverifikasi tidak ada regresi sebelum commit.
+
+---
+
+## Shortcut Perintah Rutin
+- **Update / Cek Timeline (`"update timeline"`, `"update timeline <novel_slug>"`, `"cek timeline"`):**
+  - Agent WAJIB langsung menjalankan SOP di `docs/PROMPT_UPDATE_TIMELINE.md` menggunakan script read-only `scripts/check-missing-timeline.mjs` (tambahkan `--novel=<slug>` bila pengguna menyebut novel tertentu) tanpa perlu bertanya ulang chapter mana yang harus diinput.
+  - Jika tidak ada chapter baru yang ditemukan (`missing_count === 0`), cukup laporkan bahwa timeline sudah sinkron 100% dengan database.
+- **Update / Cek Halaman Wiki (`"update halaman wiki"`, `"update wiki"`, `"update halaman wiki <nama-file.md>"`, `"cek wiki"`):**
+  - Agent WAJIB langsung menjalankan seluruh 4 langkah SOP terpadu di `docs/PROMPT_UPDATE_WIKI.md` menggunakan `scripts/check-missing-wiki.mjs` (tambahkan `--file=<nama-file.md>` bila pengguna menyebut file tertentu, mis. `progressive-01.md` atau `glossary.md`) dari awal hingga `npm run lint` dan `npm run build` lulus tanpa bertanya ulang istilah mana yang harus dipilih.
+  - Jika pengguna hanya meminta `"cek wiki"` / `"cek halaman wiki"`, jalankan Langkah 1 secara read-only lalu laporkan daftar selisihnya tanpa mengubah file.
+  - Jika tidak ada istilah baru maupun pembaruan (`missing_count === 0` dan `needs_update_count === 0`), cukup laporkan bahwa Wiki & Glosarium sudah 100% sinkron.

@@ -1,102 +1,7 @@
 import React from 'react';
 import Link from 'next/link';
+import { TIMELINE_DATA } from '@/data/timelineData';
 import styles from './Timeline.module.css';
-
-const TIMELINE_DATA = [
-  {
-    id: 1,
-    date: "6 November 2022",
-    event: "Hari Pertama di Aincrad",
-    items: [
-      {
-        serie: "Sword Art Online 001: Aincrad I | Bagian 2",
-        title: "Kirito menunjukkan kepada Klein dasar-dasar gim SAO.",
-        url: "/aincrad-i/bagian-2", 
-      },
-      {
-        serie: "Sword Art Online 001: Aincrad I | Bagian 3",
-        title: "Pengenalan 'fitur' tidak bisa log out oleh Kayaba Akihiko. Lalu, Kirito berpisah dengan Klein.",
-        url: "/aincrad-i/bagian-3",
-      },
-      {
-        serie: "Sword Art Online 008: Early and Late | Hari Pertama",
-        title: "Kirito menjalankan quest pertamanya dan bertemu dengan Coper, seorang beta tester.",
-        url: "/early-late/hari-pertama",
-      },
-    ]
-  },
-  {
-    id: 2,
-    date: "7 November 2022",
-    event: "Hari Kedua di Aincrad",
-    items: [
-      {
-        serie: "Sword Art Online Progressive: The Next Day | Bagian 1",
-        title: "Kirito bertemu Argo, seorang beta tester eksentrik yang menyebut dirinya sebagai makelar informasi.",
-        url: "/progressive-the-next-day/bagian-1",
-      },
-      {
-        serie: "Sword Art Online Progressive: The Next Day | Bagian 2",
-        title: "Kirito membentuk party dengan Argo untuk menyelesaikan quest bersama.",
-        url: "/progressive-the-next-day/bagian-2",
-      },
-            {
-        serie: "Sword Art Online Progressive: The Next Day | Bagian 3",
-        title: "Saat Kirito dan Argo menjalankan quest, ada sedikit plot twist yang terjadi.",
-        url: "/progressive-the-next-day/bagian-3",
-      },
-            {
-        serie: "Sword Art Online Progressive: The Next Day | Bagian 4",
-        title: "Kirito dan Argo berhasil menyelesaikan quest dan akhirnya berpisah.",
-        url: "/progressive-the-next-day/bagian-4",
-      }
-    ]
-  },
-  {
-    id: 3,
-    date: "13 November 2022",
-    event: "Hari Ketujuh di Aincrad",
-    items: [
-      {
-        serie: "Sword Art Online Progressive: The Seventh Day | Bagian 1",
-        title: "Di hari ketujuh, Kirito mulai merasakan tekanan batin yang membuatnya tidak bisa tidur.",
-        url: "/progressive-the-seventh-day/bagian-1",
-      },
-      {
-        serie: "Sword Art Online Progressive: The Seventh Day | Bagian 2",
-        title: "Mendengar rumor boss baru di gua, Kirito mencari info tentang kelemahannya.",
-        url: "/progressive-the-seventh-day/bagian-2",
-      },
-      {
-        serie: "Sword Art Online Progressive: The Seventh Day | Bagian 3",
-        title: "Setelah mendapatkan informasi kunci dari NPC, Kirito bergegas ke gua.",
-        url: "/progressive-the-seventh-day/bagian-3",
-      },
-      {
-        serie: "Sword Art Online Progressive: The Seventh Day | Bagian 4",
-        title: "Memanfaatkan informasi yang diberikan NPC, Kirito mencoba melawan boss gua.",
-        url: "/progressive-the-seventh-day/bagian-4",
-      },
-      {
-        serie: "Sword Art Online Progressive: The Seventh Day | Bagian 5",
-        title: "Kirito berhasil mengalahkan boss gua dan siap untuk ke kota selanjutnya.",
-        url: "/progressive-the-seventh-day/bagian-5",
-      }
-    ]
-  },
-  {
-    id: 4,
-    date: "2 Desember 2022",
-    event: "Aria of a Starless Night",
-    items: [
-      {
-        serie: "Sword Art Online Progressive 001 | Bagian 1",
-        title: "Hampir sebulan sejak SAO dimulai, Kirito menjelajahi labirin Lantai 1 dan pertama kali bertemu Asuna yang bertarung seorang diri.",
-        url: "/progressive-i/aria-malam-tanpa-bintang-1",
-      }
-    ]
-  },
-];
 
 export const metadata = {
   title: 'Timeline Kronologis | linkstart.id',
@@ -141,6 +46,8 @@ export default function TimelinePage() {
                 <Link 
                   key={index} 
                   href={item.url} 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className={styles.chapterItem}
                 >
                   <div className={styles.itemContent}>

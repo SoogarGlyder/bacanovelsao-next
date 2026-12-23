@@ -1,0 +1,772 @@
+# Glosarium Proyek Terjemahan (Standar `vol-01`)
+
+> **Catatan Tipografi:** Di file terjemahan (`translated-id/`), konversi seluruh format Markdown di tabel ini ke tag HTML (`<strong>...</strong>` / `<em>...</em>`). Untuk istilah bertanda **tebal**, gunakan `<strong>` **secara hemat hanya pada kemunculan pertama / perkenalan** di bab terkait, lalu tulis biasa tanpa `<strong>` pada kemunculan berikutnya.
+
+## Tokoh & Gaya Bicara
+| Nama (EN) | Nama (ID) | Sapaan | Catatan Karakter |
+| :--- | :--- | :--- | :--- |
+| Kirito | Kirito | Aku / Kau | Narator (level 23 per akhir lantai tujuh, berubah menjadi **Civis Nocte** / Warga Malam setelah membiarkan Nirrnir meminum darahnya—penglihatan malam & *proficiency* beberapa *skill* meningkat tajam serta dapat menghunus Doleful Nocturne tanpa penalti EXP dan menembakkan bilah cahaya merah jarak >10 m bila diayunkan dua tangan, namun lemah terhadap sinar matahari & perak termasuk koin 100 Cor; berhasil mengerahkan *kelpie* bos **Mor / Morvarc'h** lewat tatapan kuasa Pengerahan & bertemu kembali dengan Klein di Frieven lantai delapan; 5 *skill slot* penuh: One-Handed Sword, Martial Arts + **Empty Wheel** & **Relax Equipment Conditions**, Search, Hiding, serta **Meditation** *proficiency* 500 + *mod* pasif **Awakening**); santai tapi analitis, canggung bersosialisasi; perlengkapan per akhir vol. 9: Doleful Nocturne (Sword of Volupta), Sword of Eventide +3 (+7 AGI, +2 *Accuracy*, +1 *Durability*), Coat of Midnight +6, Fortified Breastplate +4, Skintight Shirt +2, Trousers of Shadowthread +5, Spiked Short Boots +3, Ring of Brawn, & Sigil of Lyusula; menyimpan Flag of Valor, 30 botol ramuan darah naga (sisa olahan Fire Dragon Blood), botol **Droplets of Villi**, & `"NAMNEPENTH'S POISON JAR (0)"` |
+| Kazuto Kirigaya | Kirigaya Kazuto | — | Nama asli Kirito (urutan Jepang) |
+| Suguha | Suguha | — | Adik sepupu/angkat Kirito di dunia nyata (lahir 19 April 2009) |
+| Klein | Klein | Aku / Kau | Pendekar pedang lengkung berbandana dan berjanggut pendek rapi; ramah, ekspresif, santai, sering bercanda & panikan; kembali bertemu Kirito secara tak terduga di kedai biji ek Frieven (lantai delapan) bersama Argo pada akhir `prog-vol-09` |
+| Akihiko Kayaba | Kayaba Akihiko | Aku / Kalian | Formal, tenang, dingin, monoton ("para pemain sekalian"); `<strong>` hanya saat perkenalan dramatis |
+| Argo / Argo the Rat | Argo / Argo si Tikus | Aku / Kau | Pialang Informasi (*Information Broker*), dijuluki "si Tikus", lincah, ceplas-ceplos, licik namun peduli, bermuka kumis tikus (memanggil Kirito "Bocah" / "Ki-boy", Asuna "A-chan", Liten "Li-chan", Kio "Kiocchi", Kizmel "Kizucchi", dan dirinya "Kakak") |
+| Asuna / Asuna Yuuki | Asuna / Yuuki Asuna | Aku / Kau | Pendekar *rapier* level 22 (5 *skill slot*: Rapier, Light Metal Armor, Tailoring, Sprint, & **Two-Handed Lance**, ditambah **Meditation** via Crystal Bottle of Kales'Oh); perlengkapan per akhir lantai tujuh: Chivalric Rapier +7, Woven Hooded Cape +2, Thinly Made Breastplate +6, Fencer's Tunic +4, Pleated Leather Skirt +4, Prancing Boots +3, Earrings of Ripples, Ring of Candlelight, & Sigil of Lyusula; telah menggunakan **kristal penyembuh** dari Dataran Verdia pada Kirito saat melawan Aghyellr & kini menyimpan hampir 10 guci Fire Dragon Blood; awal SAO dingin & lelah, mulai lantai dua makin terbuka, tajam/logis, lugas, dan sesekali menyindir Kirito; urutan Jepang Yuuki Asuna |
+| Kouichirou | Kouichirou | — | Kakak laki-laki Asuna, pembeli asli NerveGear dan SAO |
+| Coper | Coper | Aku / Kau | Mantan *beta tester*, mencoba melakukan *MPK* terhadap Kirito di Hutan Horunka dan tewas |
+| Bron | Bron | Aku / Kau | Pemain pengguna Flail berambut acak-acakan, pemimpin *party* 4 orang di Horunka, diduga mantan *beta tester* |
+| Korpis | Korpis | — | Rekan *party* Bron, *main tank* bertubuh besar berbalut zirah sisik penuh |
+| Amos | Amos | Aku / Kau | Kakek NPC pemilik kebun apel di utara Horunka, pernah memandu pasukan penaklukan ke gua utara |
+| Sugo | Sugo | — | Penduduk NPC di Horunka |
+| Diavel | Diavel | Aku / Kalian / Kawan | Pendekar pedang berambut biru, mengaku "ksatria", pemimpin rapat bos lantai satu; karismatik, sopan, berwibawa |
+| Kibaou | Kibaou | Aku / Kau | Pendekar pedang berambut cokelat jabrik seperti kaktus, ketua guild resmi **ALS** (Pasukan Pembebasan Aincrad); kasar, temperamental berlogat Kansai, sangat membenci *beta tester* |
+| Agil | Agil | Aku / Kau / Kalian | Pejuang kapak dua tangan bertubuh besar (tinggi >180 cm), berkepala plontos, bersuara bariton; tenang, logis, tegas |
+| Kotaro & Isuke | Kotaro & Isuke | Kami / Kau | Anggota guild Pasukan Ninja Fuma, berbicara gaya kuno/kolosal ala ninja ("camkan itu!"), berkecepatan tinggi (*agility*) |
+| Rufiol | Rufiol | Aku / Kau | Pemain garis terdepan berzirah logam penuh dan helm bertanduk tiga; pemilik Anneal Blade yang gagal ditempa empat kali beruntun hingga kembali ke +0 |
+| Nezha / Nezuo | Nezha / Nezuo | Aku / Kau / Kalian | Mantan pandai besi pemain bertubuh pendek-gempal berusia remaja (eks pemilik "Toko Pandai Besi Nezha", dipanggil "Nezuo" oleh rekan-rekannya; nama asli diambil dari *Nataku*/*Fengshen Yanyi*); mengalami FNC (gangguan penglihatan binokular), kini beralih menjadi petarung pelempar *chakram* (*Throwing Weapons* / *Throwing Knife* + *Martial Arts*); sopan, rendah hati, kini makin percaya diri dan tenang |
+| Hokkaiikura / "Ikura" | Hokkaiikura / Ikura | — | Anggota inti ALS pengguna trisula sejak *raid party* lantai satu (dibaca "Hokkai Ikura", dipanggil akrab `"Ikura"` oleh Liten) |
+| Lind / "Lin" | Lind / "Lin" | Aku / Kalian | Pemain pengguna *scimitar* (Pale Edge) dari *party* mendiang Diavel saat *raid* bos lantai satu; ketua guild resmi **DKB** (Dragon Knights Brigade, 21 anggota per lantai empat, berseragam biru tua), mengecat rambut biru & zirah perak menyerupai Diavel; dipanggil akrab "Lin" oleh Hafner; berusaha berwibawa namun kaku dan keras kepala |
+| Orlando | Orlando | Aku / Kau | Pemimpin Legend Braves; bertubuh kekar berzirah pita logam gelap & helm *bascinet* mirip tunas bawang; sempat terjebak skema penipuan *upgrade* dari Pria Berponco Hitam, namun akhirnya mengakui kesalahan dan melelang perlengkapan bersama seluruh Braves demi mengganti rugi korban serta membela Nezha |
+| Beowulf | Beowulf | — | Anggota Legend Braves bertubuh pendek pengguna pedang dua tangan |
+| Cuchulainn | Cuchulainn | — | Anggota Legend Braves bertubuh kurus pengguna tombak |
+| Shivata / "Shiba" | Shivata / "Shiba" | Aku / Kau | Pengurus DKB (Dragon Knights Brigade) bertubuh tinggi kurus berparas atletik; pemilik *broadsword* langka Stout Brand (mantan korban penipuan *upgrade* Nezha di Taran); panitia pesta hitung mundur bersama Liten (dipanggil akrab "Shiba" oleh Liten; dieja dengan huruf V, bukan Shibata) |
+| Man in the Black Poncho | Pria Berponco Hitam | Aku / Kau / Kawan | Bos komplotan *PK* Morte & pengajar trik *Quick Change* kepada Legend Braves; tinggi ramping, berponco hitam mengilap, rambut ikal hitam di pangkal leher, memiliki *Hiding* & *Acrobatics* tinggi, menggunakan pisau hitam berat & tirai asap; bersuara dalam, dingin, teatrikal namun hampa emosi (slogan *"It's showtime"*, memanggil Kirito "Si Hitam" / "Kawan") |
+| Gilgamesh | Gilgamesh | — | Anggota Legend Braves pengguna palu dan perisai |
+| Enkidu | Enkidu | — | Anggota Legend Braves berzirah kulit pengguna belati |
+| Kizmel | Kizmel | Aku / Kalian / Kau | Ksatria wanita *dark elf* level 21 (Brigade Ksatria Pagoda) berambut pendek ungu kelabu, berkulit cokelat gelap, bersenjata *saber* gelap (retak saat melawan Kysarah, memakai Elven Stout Sword pemberian Kirito di alam liar), *kite shield*, Mistmoon Cloak, & Greenleaf Cape; NPC kunci *campaign quest* Perang Elf lantai 3–9; berstatus buronan pascapelarian dari Istana Pohon Harin; setelah membantu menumbangkan Aghyellr dan menyelamatkan Nirrnir di lantai tujuh, kini ikut menyelidiki altar teleportasi kuno di puncak Menara Labirin lantai tujuh menuju markas kaum Fallen di lantai delapan; gaya bicara formal-ksatria nan tenang tanpa partikel santai |
+| Agatha | Agatha | — | Gadis NPC penyakitan dari *quest* "Obat Rahasia Hutan" di lantai satu |
+| Tilnel | Tilnel | — | Mendiang adik perempuan Kizmel; ahli ramuan (*herbalist*) yang gugur disergap Forest Elven Falconer di lantai tiga |
+| Hafner / Haf | Hafner / Haf | Aku / Kau | Wakil ketua DKB (Dragon Knights Brigade) pengguna pedang besar; mantan korban penipuan *upgrade* Nezha |
+| Naga | Naga | Aku / Kau | Anggota DKB (Dragon Knights Brigade) pengguna *flail* tumpul berantai |
+| Morte / "Mamoru" | Morte / "Mamoru" | Aku / Kau | Mantan *beta tester* spesialis duel/*PKer* yang menyusup rangkap ke DKB (pakai Anneal Blade) & ALS (pakai Harsh Hatchet +6 *Heaviness* & perisai bundar / jarum lempar beracun via *Quick Change*), tak pernah melepas tudung rantai logamnya; dipanggil "Mamoru" oleh rekannya saat panik terkena tusukan jantung dari Kirito di lantai enam; ceria-teatrikal, sopan licin, suka melontarkan permainan kata & tawa `ha-ha-haaa` |
+| Joe | Joe | Aku / Kau | Anggota ALS bertubuh pendek-kurus bertopeng kulit hijau lumut pengguna belati (Numb Dagger); bersuara melengking, provokatif, sangat memusuhi *beater* (memanggil Kibaou "Kiba"); orang yang menuduh Kirito di lantai satu–tiga, membawa info bendera guild ke ALS, & suaranya mulai dicurigai Kirito mirip rekan Morte di katakombe lantai lima |
+| Romolo | Romolo | Aku / Kalian | Pembuat kapal tua NPC di distrik barat laut Rovia; ketus dan blak-blakan, gemar minuman keras & pipa, tapi bangga pada karyanya; pembuat gondola Tilnel |
+| Eddhu | Eddhu | Saya / Yang Mulia | Fallen Elven Foreman bertubuh kekar pembawa palu besar; kepala perajin/mandor pembuatan kapal rahasia kaum Fallen Elf di dungeon tenggelam lantai empat |
+| N'ltzahh / General N'ltzahh | N'ltzahh / Jenderal N'ltzahh | Aku / Kalian | Fallen Elven General berjubah merah tua & topeng bertanduk dua berkursor nyaris hitam pekat (dibaca "Noltza"); formal, dingin, angkuh |
+| Kysarah (Kysala) / Kysarah the Ransacker | Kysarah (Kysala) / Kysarah sang Penjarah | Aku / Kalian / Kau | Ajudan wanita Jenderal N'ltzahh dari kaum Fallen Elf (kursor merah kehitaman `"KYSARAH: FALLEN ELVEN ADJUTANT"`); berambut abu-abu kelabu dengan poni menutup penutup mata kanan, bermata ungu kebiruan, pengguna katana hitam, **Tsumuji-guruma**, & sepatu bot kulit pencipta angin puyuh (mampu melompat memantul di udara kosong); pernah berutang budi kepada Falhari sehingga membiarkan Kirito lolos di Menara Labirin lantai empat (sambil meminta 6 butir Ichthyoid Potato); bersuara manis namun dingin-tajam (sempat dieja `Kysala` di `prog-vol-03/ch-05`) |
+| Viscount Yofilis / Leyshren Zed Yofilis | Viscount Yofilis / Leyshren Zed Yofilis | Aku / Kalian | Bangsawan *dark elf* penguasa Kastel Yofel & ayah dari Cetrann; pernah diselamatkan dan jatuh cinta pada pemuda *villi* Almarc 272 tahun lalu (yang kemudian dibunuh ayahnya hingga memicu kutukan *villi* dan tragedi kematian kedua orang tuanya); kisah penyakit tak tahan cahaya ternyata dalih menyembunyikan bekas luka vertikal lama di wajahnya (berkaitan dengan Lavik, yang kini menantangnya duel kehormatan di Menara Labirin lantai empat); ahli *rapier* pengguna **Flashing Penetrator**, sepatu bertenun rambut *villi*, & aura *buff* 4 status; formal-ningrat, tenang, misterius (gelar *viscount* dipertahankan demi konteks dialog pelafalan) |
+| Liten / "Licchan" | Liten / "Licchan" | Aku / Kau | Pemain perempuan berambut bob jingga & bermata topaz, *tank* rekrutan baru ALS (bergabung 22 Desember) berzirah pelat baja penuh (*full steel plate* buatan teman pandai besi perempuannya dari *infinite bug* bijih besi di Marome), helm *armet*, & gada panjang; panitia bersama pesta hitung mundur bersama Shivata ("Shiba"), dipanggil akrab "Licchan"; lugas, ramah, tulus |
+| Okotan / "Oko" | Okotan / "Oko" | Aku / Kau | Pria berusia sekitar 30-an berjanggut tipis & rapi, pengguna *halberd* dua tangan (level 15); ketua tim perekrutan ALS yang merekrut Liten (dipanggil "Oko" oleh Hafner); tenang, dewasa, kebapakan |
+| Wolfgang | Wolfgang | Aku / Kau | Anggota Bro Squad (tim Agil) level 15 pengguna pedang dua tangan berzirah kulit ketat mirip tentara bayaran veteran |
+| Lowbacca | Lowbacca | — | Anggota Bro Squad (tim Agil) level 15 pengguna kapak dua tangan & zirah logam ringan |
+| Naijan | Naijan | — | Anggota Bro Squad (tim Agil) level 14 pengguna palu dua tangan & zirah logam berat |
+| Melonmask | Melonmask | — | Anggota inti ALS pengguna *scimitar* yang berdiri di sebelah kiri Kibaou |
+| Schinkenspeck / "Schinken" | Schinkenspeck / Schinken | — | Anggota inti ALS pengguna tombak pendek (namanya berasal dari ham asap berbumbu khas Austria; dipanggil akrab `"Schinken"` oleh Liten) |
+| Cylon | Cylon | Aku / Kalian / Kau | Tuan tanah NPC berjanggut di bangunan terbesar ujung utara Kota Stachion (lantai enam); murid senior yang diam-diam membunuh Pithagrus demi merebut kekuasaan; tewas ditebas Morte di luar Suribus saat *event* penculikan; gaya bicara formal-sopan namun licik |
+| Pithagrus | Pithagrus | — | Mendiang mantan tuan tanah Stachion ("raja teka-teki", terinspirasi matematikawan Yunani Pythagoras); berumur abadi sebelum dibunuh Cylon sepuluh tahun lalu; pembangun Stachion memakai kubus emas (**Break** & **Bind**) yang dicabutnya dari penjaga menara lantai enam |
+| Theano | Theano | Aku / Ibu / Kalian | Ibu kandung Myia, mantan pelayan/murid rahasia Pithagrus & mantan kekasih Cylon; pendekar *rapier* veteran berlevel 32 (rambut pirang keemasan dikuncir kuda, mata hijau kelabu, zirah kulit halus, rok hijau tua) yang membawa kubus emas pengurai batu & tumbuhan menuju ruang bos lantai enam; tenang, tegas, penyayang |
+| Count Melan Gus Galeyon | Count Melan Gus Galeyon | — | Bangsawan *dark elf* bertubuh besar dan berjanggut gagah penguasa Kastel Galey (lantai enam); pemberi 1 *quest* utama & 3 *sub-quest* |
+| Selm | Selm | — | Pahlawan manusia legendaris yang mengalahkan naga racun Shmargor dengan bantuan seorang bijak bangsa *elf* |
+| Gindo / "Gin" | Gindo / "Gin" | Aku / Kau / Kalian | Pemimpin guild Qusack; pria kekar berjanggut pendek pengguna *tower shield* & tombak pendek; ramah, santai, penengah kelompok (dipanggil akrab `"Gin"` oleh Lazuli & Highston) |
+| Lazuli | Lazuli | Aku / Kau | Anggota wanita Qusack berambut hijau gelap dikuncir kuda pengguna *scimitar* besar & *buckler* kecil; cerdas, ramah, lincah, bersuara agak serak namun nyaring |
+| Temuo | Temuo | Aku / Kau | Anggota Qusack bertubuh kecil berkepala cepak (mantan pemain liga bisbol remaja) pengguna pedang dua tangan; santai, blak-blakan, pencetus unsur "sack" pada nama Qusack |
+| Highston | Highston | Aku / Kau / Kalian | Anggota Qusack bertubuh tinggi kurus berambut panjang keunguan pengguna *glaive*; tajam, sopan, penggila *quest* terbesar di kelompoknya |
+| Bouhroum | Bouhroum | Aku / Kau / Bocah | Tetua sekaligus juru kisah (*anecdotist*) *dark elf* pengajar *Meditation* & *Awakening* (versi ritel NPC *Meditation* era *beta*); berjubah & bertopi runcing beludru hitam, gemar *fricatelle* (steik hamburg), tinggal di ruangan rahasia di balik perpustakaan Kastel Galey; eksentrik, bangga diri, ketus-hangat, tertawa `"Ka-hya!"`, menegur `"Kaaaaah!"`, memanggil Count Galeyon `"si kecil Melan"` (dibaca `"Buu-rum"`) |
+| Myia | Myia | Aku / Kau / Anda | Putri NPC berusia ~10 tahun dari Cylon dan Theano (dilafalkan `"Mi-a"`, kursor `"MYIA"`); berambut pirang bob & bermata hijau keabu-abuan, berlevel 23, pendekar *rapier* pendek terlatih pengguna **Triangular**; tenang, sopan, jauh lebih dewasa dari usianya; membawa pasangan kunci besi beresonansi & mengenakan masker gas kulit peninggalan ayahnya |
+| Terro | Terro | — | Tukang kebun NPC bertubuh besar di kediaman Cylon (putra Barro); kesulitan berbicara namun patuh, pengemudi kereta kuda saat insiden penculikan Suribus yang mengabarkan kematian Cylon kepada Theano & Myia |
+| Barro | Barro | — | Mantan tukang kebun kediaman Pithagrus sepuluh tahun lalu (ayah Terro) yang mundur bersama Theano setelah pembunuhan Pithagrus |
+| Buxum | Buxum | — | Pemain *PK* anak buah Pria Berponco Hitam yang menyusup ke Tim F DKB (helm *sallet*, *longsword*, berkursor jingga); mencabut kubus emas dari Irrational Cube memakai kunci besi gabungan lalu mengikat seluruh *raid* dengan **Bind**, namun kedua lengannya ditebas Kirito dalam mode Awakening hingga melarikan diri |
+| Min | Min | — | Pemilik kedai NPC bertubuh gempal di Min's Eatery (Lectio, lantai tujuh); bersuara lantang & ramah |
+| Falhari | Falhari | — | Pahlawan pendiri Volupta, penakluk Naga Air Zariegha, sekaligus kakek Nirrnir; sejatinya seorang Dominus Nocte yang memburu naga dari lantai satu hingga tujuh lalu menetap menikahi gadis persembahan desa; dibunuh kedua putra kembar manusianya memakai sinar matahari & bilah perak (kisah lima pertarungan pewaris hanyalah karangan mereka) |
+| Nirrnir / Lady Nirrnir / Miss Nirr | Nirrnir / Nona Nirrnir / Nona Nirr | Aku / Kalian / Kau | Kepala keluarga Nachtoy (tampak ~12 tahun, kursor `"NIRRNIR"`, dilafalkan `"Nir-ner"`, cucu Falhari & sejatinya **Dominus Nocte** / Penguasa Malam abadi berusia >300 tahun); berambut pirang halus, berkulit pucat, bermata merah pekat, bergaun tule hitam; tak pernah meminum darah manusia melainkan sebotol darah naga encer tiap 7 hari; lemah terhadap sinar matahari & perak; sempat sekarat oleh bisa perak Argent Serpent namun sembuh penuh berkat Fire Dragon Blood setelah mengisap darah Kirito (menjadikan Kirito *Civis Nocte*-nya); penguasa kuasa "pengerahan" monster & pemberi *quest* di Kamar 17; gaya bicara tenang, lugas, ningrat-dewasa tanpa partikel santai |
+| Kio | Kio | Saya / Anda / Kalian | Pelayan petarung setia Nona Nirrnir berusia 19 tahun (dilafalkan `"Ki-o"`, kakak perempuan Huazo); ayah mereka pendekar pedang tim penangkap monster keluarga Korloy yang gugur saat memburu Amphicyon 13 tahun lalu, lalu keduanya ditampung Nirrnir di keluarga Nachtoy setelah diusir dari asrama Korloy; bergaun hitam-celemek putih berbalut pelindung dada & pelat rok logam, bersenjata *estoc*; gaya bicara formal-tegas dan amat protektif |
+| Bardun Korloy | Bardun Korloy / Bardun | Saya / Nona Nirr / Kalian | Kepala keluarga Korloy (kursor `"BARDUN"`); pria tua tinggi kurus (~180 cm) berambut & janggut putih terpangkas rapi dalam setelan tiga potong cokelat tua, bersuara bariton renyah, bermata kelabu setajam harpun; formal-tenang namun licik, dalang kecurangan pewarnaan *lykaon* & jebakan Argent Serpent |
+| Schwarzwälder Kirschtorte / "Wälder" | Schwarzwälder Kirschtorte / Wälder | — | Anggota lama ALS yang berperan sebagai *tank* dan baru naik ke tim utama (namanya berasal dari kue ceri *Black Forest* Jerman; dipanggil akrab `"Wälder"` oleh Liten) |
+| Lavik / Lavik Fen Cortassios | **Lavik Fen Cortassios** / Lavik | Aku / Kau / Kalian | Mantan komandan Brigade Ksatria Cendana (kursor `"DARK ELVEN PRISONER"` → `"LAVIK, DARK ELVEN FUGITIVE"`); kakak laki-laki pandai besi Landeren, dipenjara 30 tahun di Istana Pohon Harin; memiliki bekas luka pedang melintang di bawah mata (diduga terkait bekas luka vertikal Viscount Yofilis); pengguna *saber* (Saber of Santalum Knights) & **Slashing Ray**; juga lulus ujian *fricatelle* Bouhroum, memiliki lentera jamur Bonfire Shroom hidup, serta meminta Kirito membawa Viscount Yofilis seorang diri menemuinya di tepi danau Kastel Yofel; gaya bicara ketus, singkat, blak-blakan, sering mendengus lewat hidung |
+| Landeren | Landeren | Aku / Kau | Nama resmi pandai besi *dark elf* ketus di perkemahan lantai tiga (penempa Chivalric Rapier milik Asuna); adik laki-laki Lavik |
+| Menon | Menon | Aku / Sobat | Koki sekaligus pemilik kedai NPC bertubuh amat besar (lebih tinggi & lebar daripada Agil) di gang barat daya Volupta; bersuara berat, ramah namun melayani sendiri, meminta pelanggan mengambil hidangan dari konter |
+| Huazo | Huazo | Aku / Nona Kio | Adik laki-laki Kio sekaligus prajurit keluarga Nachtoy (tinggi satu kepala di atas Kirito, berambut cokelat gelap cepak, seragam abu-abu gelap berlambang lili hitam, bersenjata pedang ramping antara *rapier* & *longsword*); sopan-patuh, agak curiga pada orang luar |
+| Lunnze | Lunnze | Aku / Kau | Pawang wanita keluarga Nachtoy (kursor `"LUNNZE"`) berseragam abu-abu gelap bersenjata cambuk gulung; singkat, tegas, memandu barisan tembok pelindung matahari bagi Nirrnir |
+| Menden | Menden | Saya / Anda / Tuan | Kepala pelayan keluarga Korloy (kursor `"Menden"`) bertubuh pendek-gempal berkumis kecil rapi dalam jas berekor hitam dengan *rapier* mewah; melengking, angkuh, mudah terpancing emosi |
+| Cetrann Zi Yofilis / Cetrann | Cetrann Zi Yofilis / Cetrann | Aku / Kau / Kalian | Putra sekaligus pewaris Viscount Leyshren Zed Yofilis, penguasa Kastel Yofel (kursor `"CETRANN: HEIR OF YOFEL"`); tampak sebaya Kirito, berambut ikal, berkemeja katun & bersenjata *rapier* latihan, telapak tangan berkapalan tebal karena latihan keras sebelum fajar; sopan-ningrat namun ramah dan akrab (meminta Kirito memanggilnya cukup `"Cetrann"`) |
+| Zerra & Gotorra | Zerra & Gotorra | Kami / Kalian | Dua prajurit pengawal pribadi Viscount Yofilis berzirah lengkap dan helm berpenutup wajah di depan ruang kerja lantai lima Kastel Yofel (juga berperan sebagai *tank* saat pertarungan bos lantai empat) |
+| Almarc / Marc | Almarc / Marc | — | Pemuda roh air (*villi*) Danau Yofel berkulit amat pucat, berambut biru panjang cemerlang, berkaki bersisik perak; menyelamatkan Viscount Yofilis berusia 11 tahun dari sergapan *kelpie*, menjadi sahabat & cinta pertama Viscount (saling memanggil `"Marc"` & `"Zed"`), hingga dibunuh ayah Viscount 272 tahun lalu (memicu kutukan *villi* yang menewaskan sang ayah) |
+| Heathcliff | Heathcliff | — | Figur dari guild KoB berjuluk "Heathcliff sang Ksatria Suci" yang pernyataannya mengenai mengejar peluang 1% demi menyelamatkan rekan dikutip Kirito |
+| Keita | Keita | Aku / Kau (awal: Kami / Anda) | Ketua guild Moonlit Black Cats (pengguna tongkat dua tangan, teman satu klub komputer SMP di dunia nyata); ramah, idealis; bunuh diri melompat dari tepi Aincrad setelah seluruh anggotanya tewas di ruang perangkap |
+| Tetsuo | Tetsuo | Aku / Kita | Anggota Moonlit Black Cats pengguna gada dan perisai (satu-satunya penyerang depan sebelum Kirito bergabung); tewas di ruang perangkap antikristal |
+| Sachi | Sachi | Aku / Kau (awal: Aku / Anda) | Satu-satunya anggota perempuan Moonlit Black Cats berambut hitam sebahu (pengguna tombak panjang dua tangan); pendiam, penakut, amat takut mati; gugur di ruang perangkap antikristal |
+
+## Dunia, Tempat, & Organisasi
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Aincrad | **'Aincrad'** / Aincrad | Kastel layang / kastel raksasa (`<strong>` saat perkenalan) |
+| Sword Art Online / SAO | **'Sword Art Online'** / SAO | Judul / nama gim (`<strong>` saat perkenalan, selanjutnya tegak biasa) |
+| Town of Beginnings | **Kota Awal** / Kota Awal | Diterjemahkan (`<strong>` saat perkenalan) |
+| Blackiron Palace | **"Istana Besi Hitam"** / "Istana Besi Hitam" | Bangunan di utara alun-alun Kota Awal |
+| Monument of Life | **Monumen Kehidupan** / Monumen Kehidupan | Monumen ukiran nama seluruh pemain di bawah "Istana Besi Hitam" |
+| Argus | 'Argus' | Perusahaan pembuat SAO |
+| RCT | **RCT** / RCT | Perusahaan elektronik raksasa tempat ayah Asuna menjabat direktur utama |
+| teleport gate | **'gerbang teleportasi'** / 'gerbang teleportasi' | Istilah sistem gim |
+| front line / frontier | garis terdepan | Konteks penaklukan lantai |
+| Town/Village of Horunka | **Kota Horunka** / **Desa Horunka** / Horunka | Permukiman arah barat laut dari Kota Awal (lantai satu) |
+| Horunka Forest | Hutan Horunka | Hutan menuju Horunka |
+| Horunka Cave | Gua Horunka | Dungeon gua alami di sebelah utara Horunka menuju Tolbana |
+| Forest of Wavering Mists | Hutan Kabut Bergoyang | Hutan di lantai tiga |
+| Town/Village of Medai | **Kota Medai** / **Desa Medai** / Medai | Permukiman arah timur dari Kota Awal (lantai satu) |
+| Town of Tolbana | **Kota Tolbana** / Tolbana | Kota bagian utara lantai satu dekat Menara Labirin |
+| Southern Grassland | Padang Rumput Selatan | Padang rumput di sekitar Kota Awal (lantai satu) |
+| Rata Plain / Central Plain | Dataran Rata / Dataran Tengah | Dataran terbesar di lantai satu (sebutan resmi / era *beta*) |
+| Dalhari Plateau | **Dataran Tinggi Dalhari** / Dataran Tinggi Dalhari | Tebing curam pemisah bagian utara dan selatan lantai satu |
+| Castle of the Thousand Snakes / Castle of a Thousand Serpents | Kastel Seribu Ular | Menara Labirin lantai sepuluh |
+| Labyrinth Tower | Menara Labirin | Menara labirin tiap lantai |
+| Anti-Criminal Code Effect Area | Area Efek Kode Anti-Kriminal | Wilayah perlindungan sistem di dalam kota |
+| Cor / Col | Cor | Mata uang Aincrad (`<strong>` hanya saat pertama diperkenalkan) |
+| Urbus | **Urbus** / Urbus | Kota utama di lantai dua Aincrad (di puncak gunung meja) |
+| Fuma Ninja Force | **Pasukan Ninja Fuma** / Pasukan Ninja Fuma | Guild ninja berkecepatan tinggi sejak masa *beta test* |
+| Village of Marome / Marome | **Desa Marome** / Marome | Desa kecil sekitar 3 kilometer di tenggara Urbus (lantai dua) |
+| Legend Braves | **Legend Braves** / Legend Braves | Tim/calon guild beranggotakan Orlando, Beowulf, Cuchulainn, Nezha, dkk. |
+| Taran | **Taran** / Taran | Desa terakhir di sisi selatan lantai dua dekat Menara Labirin; markas persiapan *raid* bos lantai dua |
+| ALS / Aincrad Liberation Squad | **ALS** (**Pasukan Pembebasan Aincrad**) / ALS / Pasukan Pembebasan Aincrad | Guild resmi pimpinan Kibaou berseragam hijau lumut (`ALS` tegak biasa setelah perkenalan) |
+| DKB / Dragon Knights / Dragon Knights Brigade | **DKB** (**Dragon Knights Brigade**) / DKB / Dragon Knights Brigade / Dragon Knights | Guild resmi pimpinan Lind berseragam biru tua penerus mendiang Diavel (`DKB` tegak biasa setelah perkenalan) |
+| Lyusula | **Lyusula** / Lyusula | Negeri/asal-usul kaum *dark elf* sebelum terputus dari bumi (`<strong>` saat perkenalan) |
+| Sanctuary | Tempat Suci | Tempat keramat di lantai atas yang diperebutkan kaum *dark elf* dan *forest elf* |
+| Great Separation / "Separation" | **Pemisahan Besar** / "Pemisahan" | Peristiwa pemisahan sejarah Lyusula dalam cerita *elf*, sekaligus istilah pemain untuk insiden pemutusan koneksi pemindahan rumah sakit |
+| Pagoda Knights Brigade / Pagoda Royal Knights / Pagoda Knights | **Brigade Ksatria Pagoda** / Ksatria Kerajaan Pagoda / Ksatria Pagoda | Brigade ksatria kerajaan *dark elf* tempat Kizmel bernaung (dinamai dari pohon pagoda) |
+| Sandalwood Knights | **Ksatria Cendana** / Ksatria Cendana | Brigade ksatria kerajaan *dark elf* saingan Ksatria Pagoda |
+| Trifoliate Knights Brigade | **Brigade Ksatria Trifoliata** / Brigade Ksatria Trifoliata | Brigade pasukan berat *dark elf* |
+| Holy Tree | **Pohon Suci** / Pohon Suci | Pohon keramat yang dipuja kaum *dark elf* |
+| Kales'Oh / Holy Tree of Kales'Oh | **Kales'Oh** / **Pohon Suci Kales'Oh** | Negeri/Pohon Suci yang dipuja kaum *forest elf* (`<strong>` saat perkenalan) |
+| Zumfut | **Zumfut** / Zumfut | Kota utama lantai tiga Aincrad yang dibangun di dalam tiga pohon raksasa mirip baobab (`<strong>` saat perkenalan) |
+| Yew Tree | **Pohon Yew** / Pohon Yew | Pohon raksasa di bagian belakang Zumfut tempat kediaman wali kota & titik awal *quest* guild |
+| Alliance of the Nine | **Aliansi Sembilan Kerajaan** / Aliansi Sembilan Kerajaan | Persekutuan sembilan kerajaan manusia purba sebelum Pemisahan Besar |
+| Pillar of the Heavens | **Pilar Langit** / Pilar Langit | Sebutan kaum *elf* untuk Menara Labirin di setiap lantai Aincrad (`<strong>` saat perkenalan) |
+| Dessel | **Dessel** / Dessel | Kota terdekat dari Menara Labirin di lantai tiga Aincrad (`<strong>` saat perkenalan) |
+| "Cow Floor" | "Lantai Sapi" | Julukan populer pemain untuk lantai dua Aincrad |
+| "Forest and Elf Floor" | "Lantai Hutan dan *Elf*" | Julukan populer pemain untuk lantai tiga Aincrad |
+| Rovia | **Rovia** / Rovia | Kota utama lantai empat Aincrad yang dipenuhi kanal dan gondola (`<strong>` saat perkenalan) |
+| Water Carriers Guild | **Guild Pengangkut Air** / Guild Pengangkut Air | Guild NPC di Rovia yang memonopoli bahan pembuatan kapal |
+| Usco | **Usco** / Usco | Desa terapung di tengah danau berbentuk bulan sabit di lantai empat Aincrad |
+| Yofel Castle | **Kastel Yofel** / Kastel Yofel | Benteng pasukan *dark elf* di tengah danau berkabut (*instance*) di lantai empat Aincrad |
+| Bear Forest | Hutan Beruang | Julukan populer pemain untuk hutan di tenggara Rovia |
+| Karluin | **Karluin** / Karluin | Kota utama lantai lima Aincrad yang dibangun di tengah hamparan reruntuhan luas sisi selatan |
+| Tavern Inn Blink & Brink | **TAVERN INN BLINK & BRINK** / Blink & Brink | Kedai penginapan/restoran di tepi luar selatan Karluin dengan teras menghadap langsung ke langit dan tepi jurang Aincrad |
+| "Bro Squad" | "Bro Squad" | Julukan Kirito untuk tim independen 4 prajurit senjata dua tangan pimpinan Agil |
+| Shiyaya | **Shiyaya** / Shiyaya | Desa kecil kaum *dark elf* di sisi utara lantai lima Aincrad berupa peta *instance* (*Non-Code*) khusus anggota *party* dengan pemandian granit besar |
+| Mananarena | **Mananarena** / Mananarena | Desa tambang kuno berdebu di tengah lantai lima Aincrad, dibangun mengelilingi cekungan berbentuk lesung di atas mulut dungeon tambang (markas sementara DKB & ALS) |
+| Stachion | **Stachion** / Stachion | Kota utama lantai enam Aincrad bertema teka-teki yang dibangun Pithagrus memakai kubus emas; seluruh bangunannya tersusun rapi dari balok-balok batu/kayu (20 cm, luas 600 × 300 m); kutukan teka-tekinya telah patah setelah The Irrational Cube & kubus emas dihancurkan |
+| Pegasus Hoof | **Pegasus Hoof** / Pegasus Hoof | Penginapan mewah berbangunan putih di utara alun-alun Stachion; pintu kamarnya berkunci teka-teki logam cor (tapal kuda / kait 3 bagian) |
+| Fifteen Numbers | **Fifteen Numbers** / Fifteen Numbers | Penginapan berukuran sedang di timur alun-alun Stachion tempat Kirito & Asuna menginap (pintu kamar berkunci teka-teki lima belas) |
+| Suribus | **Suribus** / Suribus | Kota kedua lantai enam Aincrad bernuansa Eropa selatan dengan sungai besar, jembatan bergaya Ponte Vecchio, dan kuliner "bungkus panggang" (bebas kutukan teka-teki) |
+| Jade and Kingfisher | **Jade and Kingfisher** / Jade and Kingfisher | Penginapan 4 lantai di tepi kiri sungai dekat gerbang utara Suribus yang seluruh kamarnya memiliki balkon menghadap sungai |
+| Castle Galey | **Kastel Galey** / Kastel Galey | Benteng *dark elf* terbesar di barat laut lantai enam (peta *public*, *Non-Code*); dipahat di cekungan batu bundar (>180 m) mengelilingi pohon roh berumur berabad-abad dengan pemandian air panas kubah bawah tanah |
+| Lake Talpha | **Danau Talpha** / Danau Talpha | Danau berbentuk bintang di pusat lantai enam Aincrad (lebar >500 m), titik pertemuan kelima area; dihuni Ophiometus |
+| Key Shrine | **Kuil Kunci** / Kuil Kunci | Dungeon kuil di area gua selatan lantai enam tempat penyimpanan Kunci Akik |
+| Ararro | **Ararro** / Ararro | Satu-satunya kota kecil di area kedua (padang tandus barat laut) lantai enam Aincrad |
+| Cave City of Goskai / Goskai | **Kota Gua Goskai** / Goskai | Kota terbesar di area keempat (gua selatan) lantai enam Aincrad |
+| Qusack | **Qusack** / Qusack | Guild beranggotakan 4 orang (Gindo, Lazuli, Temuo, Highston) berlogo huruf Q emas berlatar hitam; berfokus pada penuntasan *quest* (*questing for sacks*) |
+| Dungeon of Trials | **Dungeon Ujian** / Dungeon Ujian | Dungeon bawah tanah di bawah kediaman tuan tanah Stachion tempat Theano menyembunyikan kubus emas Pithagrus |
+| Kawagoe Castle | Kastel Kawagoe | Kastel bersejarah di Saitama (kota asal Kirito di dunia nyata) |
+| Sayama | Sayama | Kota tetangga di dekat Kota Kawagoe (Saitama, dunia nyata) |
+| Murutsuki | **Murutsuki** / Murutsuki | Desa oasis terakhir di pusat area kelima (gurun tenggara) lantai enam sebelum Menara Labirin; memiliki mata air dikelilingi pohon kurma, unta berpunuk tiga, serta kedai kebab & kari |
+| Lectio | **Lectio** / Lectio | Kota utama lantai tujuh Aincrad bergaya ortodoks rangka kayu terbuka (bukan basis utama lantai tujuh) |
+| Min's Eatery / MIN'S EATERY | **MIN'S EATERY** / Min's Eatery | Kedai makan kecil tersembunyi di barat daya alun-alun Lectio (6 kursi konter, 2 meja); menjual nasi ayam (*khao man gai*) & nasi *kaphrao* |
+| Volupta | **Volupta** / Volupta | Kota kasino besar di selatan lantai tujuh Aincrad (2–3× lebih besar dari Lectio) dengan pantai pasir putih berair asin di sisi selatannya |
+| Gates of Choice | **Gerbang Pilihan** / Gerbang Pilihan | Dua gerbang kembar di pintu keluar barat Lectio (patung pria bertongkat di kanan, patung pria bergelas anggur di kiri) |
+| Headwind Road / Tailwind Road | **Jalan Angin Melawan** / **Jalan Angin Searah** | Dua rute dari Gerbang Pilihan: jalur utara penuh monster & medan berat (kanan) vs. jalur selatan mulus berbatu bata menuju Volupta (kiri) |
+| Verdia | **Verdia** / Verdia | Nama dataran padang rumput di sepanjang Jalan Angin Searah (lantai tujuh) |
+| Volupta Grand Casino | **Volupta Grand Casino** / Volupta Grand Casino | Kasino raksasa segi delapan beratap biru kobalt bermenara kerucut di ujung Volupta; buka 24 jam dan memiliki penginapan mewah berbayar *chip* di lantai atas |
+| Pots 'n' Pots | **Pots 'n' Pots** / Pots 'n' Pots | Kedai makan mungil 4 kursi konter tersembunyi di gang belakang pos wisata barat daya alun-alun air mancur Volupta; menyajikan semur panci di dalam mangkuk roti |
+| Ambermoon Inn | **Ambermoon Inn** / Ambermoon Inn | Penginapan empat lantai rekomendasi Argo di sisi selatan Volupta dengan jendela panorama menghadap pantai |
+| Battle Arena | **Battle Arena** / Battle Arena | Koloseum pertarungan monster yang menjadi acara utama perjudian di Volupta Grand Casino (kini digelar dua kali sehari: siang & malam) |
+| Nachtoy / Korloy | keluarga **Nachtoy** / keluarga **Korloy** | Dua keluarga keturunan putra kembar pahlawan Falhari yang mengelola Volupta Grand Casino bersama-sama |
+| Field of Bones | **Padang Tulang** / Padang Tulang | Wilayah di sisi barat lantai tujuh tempat kemunculan Rusty Lykaon |
+| Pramio | **Pramio** / Pramio | Kota di sebelah barat Volupta (lantai tujuh) |
+| Looserock Forest | **Hutan Looserock** / Hutan Looserock | Hutan di pusat lantai tujuh tempat tumbuhnya buah narsos sekaligus lokasi benteng kaum *dark elf* |
+| Harin Tree Palace | **Istana Pohon Harin** / Istana Pohon Harin | Markas kaum *dark elf* di pusat Hutan Looserock (lantai tujuh); pohon raksasa berongga berdiameter ≥45 meter dengan gerbang kayu berpola tulang ikan setinggi ~9 meter |
+| Lyusulian / Kalessian | **Lyusulian** / **Kalessian** | Sebutan penduduk/bangsa asal Lyusula (*dark elf*) dan Kales'Oh (*forest elf*) |
+| Menon's | **Menon's** / Menon's | Kedai makan mungil menyerupai gua milik Menon di gang kumuh barat daya Volupta berlogo daun anggur besi (5 kursi konter, 1 meja 4 orang); menyajikan *dolma*, *moussaka*, *ouzo*, dan kopi |
+| Dragon Bone | **Tulang Naga** / Tulang Naga | Pohon mati raksasa di tengah Padang Tulang (barat laut Volupta); titik pertemuan yang ditunjuk kaum Fallen Elf pada peta Scyia |
+| Ant Tunnel Valley | **Lembah Terowongan Semut** / Lembah Terowongan Semut | Kawasan ngarai sempit dan terowongan rumit tiga dimensi penuh jalan buntu di balik Padang Tulang yang dihuni kawanan semut monster; lokasi dugaan markas kaum Fallen Elf |
+| Lake Yofel / Battle of Lake Yofel | **Danau Yofel** / **Pertempuran Danau Yofel** | Nama resmi danau tempat Kastel Yofel berdiri di lantai empat Aincrad serta sebutan kaum *dark elf* untuk pertempuran melawan kaum *forest elf* di atas danau tersebut |
+| Yole | **Yole** / Yole | Hari raya musim dingin kaum *dark elf* setara Natal (*Yule* di Skandinavia); dirayakan dengan jamuan istimewa bersama antara bangsawan dan pelayan serta diiringi legenda orang suci sesat di hutan pada malam Yole |
+| Magnolia Knights Brigade / silver knights | **Brigade Ksatria Magnolia** / ksatria perak | Brigade ksatria berzirah platina pelayan kaum pendeta yang belum pernah bertempur sungguhan namun bertingkah angkuh seolah membimbing Ksatria Pagoda, Cendana, dan Trifoliata |
+| Eternal Prison | **Penjara Abadi** / Penjara Abadi | Julukan penjara bawah tanah Istana Pohon Harin |
+| Forbidden Wall / Daybreak Palace | **Tembok Terlarang** / **Istana Fajar** | Tembok terlarang & istana tempat pendeta wanita penjaga Pohon Suci hitam bersemayam sebelum Pemisahan Besar |
+| Urru River | **Sungai Urru** / Sungai Urru | Sungai besar di lantai empat Aincrad yang bermuara ke Danau Yofel dan terhubung ke danau kaldera di tengah lantai |
+| Frieven | **Frieven** / Frieven | Kota utama lantai delapan Aincrad yang dipahat di dalam gunung batu (tinggi ~50 m, lebar ~30 m) di ujung selatan taman luar; gerbang teleportasi berada di puncaknya dan bagian dalamnya berisi >100 toko/kedai (mayoritas bar) yang terhubung labirin lorong & tangga tak beraturan |
+| Surueva | **Surueva** / Surueva | Ibu kota kerajaan kaum *forest elf* Kales'Oh di lantai delapan Aincrad yang menempati seluruh kawasan taman dalam (sepanjang hampir 6,5 km di dalam danau buatan melingkar) |
+| Fuurinkazan | **Fuurinkazan** / Fuurinkazan | Guild pimpinan Klein yang beranggotakan teman-temannya dari dunia nyata (`<strong>` saat perkenalan) |
+| Knights of the Blood / KoB | **Knights of the Blood** / **KoB** / KoB | Guild besar garis terdepan di Aincrad (`KoB` tegak biasa setelah perkenalan) |
+| Moonlit Black Cats | **Moonlit Black Cats** / Moonlit Black Cats | Mantan guild Kirito yang seluruh anggotanya selain dirinya gugur akibat alarm perangkap peti harta karun setengah tahun sebelumnya |
+| Divine Dragons Alliance | **Divine Dragons Alliance** / Divine Dragons Alliance | Salah satu guild besar garis terdepan di Aincrad |
+| Forest of Wandering | **Hutan Kelana** / Hutan Kelana | Hutan labirin di lantai 35 Aincrad berpetak persegi yang dapat meneleportasikan pemain secara acak; lokasi pohon cemara raksasa tempat kemunculan Nicholas the Renegade |
+
+## Perangkat Keras & Teknologi VR
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| NerveGear | **NerveGear** / NerveGear | Perangkat keras VR (`<strong>` saat perkenalan) |
+| full dive | *full dive* | Cetak miring |
+| link start | *"link start"* | Perintah aktivasi NerveGear |
+| VR / VRMMO / VRMMORPG / MMORPG / MMO / RPG / FPS | VR / VRMMO / VRMMORPG / MMORPG / MMO / RPG / FPS | Singkatan kapital populer: tegak biasa sesuai `vol-01` |
+| interface / man-machine interface | *interface* / *man-machine interface* | Cetak miring |
+| head gear / gear | *head gear* / 'gear' | Cetak miring / tanda kutip tunggal |
+| controller | *controller* | Cetak miring |
+| virtual reality | *virtual reality* | Cetak miring |
+| AI (Artificial Intelligence) | **AI (Artificial Intelligence)** / AI | Penjabaran pertama tebal sesuai `vol-01`, selanjutnya `AI` tegak biasa |
+| medulla oblongata | *medulla oblongata* | Istilah anatomi, cetak miring |
+| microwave | *microwave* | Cetak miring |
+| FNC (Full-Dive Nonconformity) | **FNC** / *Full-Dive Nonconformity* | Ketidaksesuaian *full dive* pada tes koneksi awal NerveGear (`<strong>` saat perkenalan) |
+| AGI (Artificial General Intelligence) | **AGI** (*artificial general intelligence*) | Kecerdasan buatan umum setara manusia (dibedakan dari *stats* `AGI` = *agility*) |
+| narrow AI / general AI / smart speaker | *narrow AI* / *general AI* / *smart speaker* | Istilah teknologi AI (cetak miring) |
+
+## Istilah Gim, UI, & Pertarungan
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| HP / HP bar / HP gauge / hit points | HP / **HP bar** / HP *bar* / HP *gauge* / *hit points* | `HP` tegak biasa; *bar*, *gauge*, & *hit points* cetak miring |
+| sword skill / skill | *sword skill* / *skill* | Cetak miring |
+| motion / first motion / pre-motion / post-motion | *motion* / *first motion* / *pre-motion* / *post-motion* | Cetak miring |
+| experience points | *experience points* | Cetak miring |
+| drop item list / item / key item / rare item | *drop item list* / *item* / *key item* / *rare item* | Cetak miring |
+| stats | *stats* | Cetak miring |
+| party | *party* | Cetak miring |
+| guild / guild leader | guild / ketua guild | Tegak biasa sesuai `vol-01` |
+| server / avatar / level / dungeon / NPC / GM | server / avatar / level / dungeon / NPC / GM | Tegak biasa sesuai `vol-01` (lantai & level huruf kecil) |
+| Gamemaster / GM call | *Gamemaster* / GM *call* | Sesuai `vol-01` |
+| beta test / closed beta / beta tester | *beta test* / *closed beta* / *beta tester* | Cetak miring |
+| event / event battle / event flag | *event* / *event battle* / *event flag* | Cetak miring |
+| log out / LOG OUT | *log out* / "*LOG OUT*" | Cetak miring sesuai `vol-01` |
+| bug | *bug* | Cetak miring |
+| slime | *slime* | Cetak miring |
+| storage / inventory | inventori | Padanan standar `vol-01` |
+| menu window / main menu | jendela menu / jendela menu utama | Padanan standar `vol-01` |
+| WARNING / SYSTEM ANNOUNCEMENT / SAFE HAVEN | `[Warning]` / `[System Announcement]` / `[SAFE HAVEN]` | Format kurung siku |
+| HAND MIRROR | "cermin tangan" | Item hadiah Kayaba |
+| MATERIALIZE / OPEN / USE | "Buat menjadi objek" / "Buka" / "Gunakan" | Tombol aksi UI dalam tanda kutip |
+| "That Player Doesn't Exist" | "Pemain Tersebut Tidak Ada" | Pesan galat sistem saat mengirim pesan ke pemain yang telah mati |
+| Anneal Blade / AB | **Anneal Blade** / Anneal Blade / AB | Pedang lurus satu tangan hadiah *quest* di Horunka (`<strong>` saat perkenalan; sempat mencapai +8 4S4D milik Kirito sebelum patah saat duel di dermaga Kastel Yofel lantai empat dan direncanakan dilebur) |
+| Small Sword | **Small Sword** / Small Sword | Pedang pendek bawaan awal Kirito |
+| Claw | **Claw** / Claw | Senjata tipe cakar logam di buku-buku jari (senjata utama Argo) |
+| Flail | **Flail** / Flail | Jenis senjata langka bertipe bandul rantai (senjata Bron) |
+| Rapier | **Rapier** / *rapier* | **Rapier** untuk kategori *skill* (saat perkenalan); *rapier* untuk bilah pedang |
+| Iron Rapier | **Iron Rapier** / Iron Rapier | *Rapier* dasar belian toko yang sebelumnya dipakai Asuna |
+| Wind Fleuret | **Wind Fleuret** / Wind Fleuret | Mantan *rapier* *rare drop* milik Asuna (sempat mencapai +5 lalu dilebur menjadi Argentium Ingot untuk menempa Chivalric Rapier) |
+| "Secret Medicine of the Forest" | **"Obat Rahasia Hutan"** / "Obat Rahasia Hutan" | Nama *quest* di Horunka |
+| Little Nepenthe's Ovule | "Bakal Biji Little Nepenthe" | *Item* bahan penyelesaian *quest* |
+| "Lost Calf" | **"Anak Sapi yang Hilang"** / "Anak Sapi yang Hilang" | Nama *quest* peternakan di pinggir Horunka (*cooldown* 6 jam) |
+| "Revenge of the Cow" / "Revenge of the Cows" / "Cow's Revenge" | **"Balas Dendam Sang Sapi"** / "Balas Dendam Sang Sapi" | Nama baru *quest* "Anak Sapi yang Hilang" pada versi resmi |
+| Moo-ko | Moo-ko | Nama panggilan dari Kirito untuk induk sapi |
+| Polishing Oil / Polishing Leather | "Minyak Poles" / "Kulit Poles" | *Item* perawatan/pemoles senjata |
+| "Bear Killer" | "Pembunuh Beruang" | Ramuan campuran anggur apel & *mead* buatan Kakek Amos |
+| Safe Zone / safe area | *Safe Zone* / *safe area* | Zona aman kota / ruang aman kecil di dalam dungeon |
+| Color Cursor | *Color Cursor* | Indikator warna pemain/NPC |
+| PK / MPK | *PK* / *MPK* | *Player Kill* / *Monster Player Kill* (cetak miring) |
+| quest / aggro / mob / spawn / spawn point / train | *quest* / *aggro* / *mob* / *spawn* / *spawn point* / *train* | Cetak miring |
+| cooldown timer / instance / trade system / Salt Gauge / System Assist / Fumble | *cooldown timer* / *instance* / *trade system* / *Salt Gauge* / *System Assist* / *Fumble* | Cetak miring |
+| Field Boss / Floor Boss / last attack bonus / boss raid | *Field Boss* / *Floor Boss* / *last attack bonus* / *boss raid* | Cetak miring |
+| Durability / hidden durability / starter equipment / potion / stench potion | *durability* / *hidden durability* / *starter equipment* / *potion* / *stench potion* | Cetak miring |
+| Sharpness / Quickness / Accuracy / Heaviness / Durability | *Sharpness* / *Quickness* / *Accuracy* / *Heaviness* / *Durability* | 5 parameter penguatan senjata (kode S/Q/A/H/D, mis. `3S3D`) |
+| solo player / weapon skill / scout build / main tank / newbie | *solo player* / *weapon skill* / *scout build* / *main tank* / *newbie* | Cetak miring |
+| buff icon / debuff / purification / stun / damage / overkill / combo / counterattack | *buff icon* / *debuff* / *purification* / *stun* / *damage* / *overkill* / *combo* / *counterattack* | Cetak miring |
+| friend request / result window / instant message / Quest Log / holo-keyboard / map data / loot / farming / grinding / field / mini-game / agility | *friend request* / *result window* / *instant message* / *Quest Log* / *holo-keyboard* / *map data* / *loot* / *farming* / *grinding* / *field* / *mini-game* / *agility* | Cetak miring |
+| flavor modeling | *flavor modeling* | Sistem simulasi rasa makanan di SAO (cetak miring) |
+| target selection mode | "mode pemilihan target" | Status UI saat memakai *item* pada objek lain |
+| raid / raid party | *raid* / *raid party* | Kelompok serbuan bos gabungan (maksimal 8 *party* / 48 orang) |
+| skill slot / rare drop / item drop / strength | *skill slot* / *rare drop* / *item drop* / *strength* | Istilah sistem gim (cetak miring) |
+| talwar | *talwar* | Jenis pedang lengkung besar senjata bos lantai satu (cetak miring) |
+| Switch | *Switch* | Teknik bertukar posisi serangan antar anggota *party* saat bertarung |
+| pot | *pot* | Singkatan populer pemain untuk *potion* penyembuh (cetak miring) |
+| tank / attacker / support / respawn | *tank* / *attacker* / *support* / *respawn* | Peran tempur & mekanik kemunculan ulang monster (cetak miring) |
+| anti-crime code | Kode Anti-Kriminal | Sistem perlindungan pemain di dalam area aman kota |
+| character sheet | *character sheet* | Halaman data/status karakter pemain (cetak miring) |
+| REMOVE ALL CLOTHES / REMOVE ALL UNDERWEAR | "LEPAS SEMUA PAKAIAN" / "LEPAS SEMUA PAKAIAN DALAM" | Tombol UI melepas perlengkapan pada jendela menu |
+| saving throw | *saving throw* | Istilah RPG ujian ketahanan/penyelamatan (cetak miring) |
+| teleport crystal | kristal teleportasi | *Item* kristal mahal untuk pelarian instan (selaras dengan 'gerbang teleportasi') |
+| critical hit / heater shield / buckler | *critical hit* / *heater shield* / *buckler* | Istilah pertarungan & jenis perisai (cetak miring) |
+| LA / Last Attack | *LA* / *Last Attack* | Serangan pemungkas pada bos (terkait *last attack bonus*) |
+| unique item | *unique item* | *Item* unik langka jatuhan bos (cetak miring) |
+| healing crystal | kristal penyembuh / kristal pemulih HP | *Item* kristal penyembuh instan di lantai-lantai atas (selaras dengan kristal teleportasi; pada naskah seri utama `vol-01`/`vol-02` juga disebut kristal pemulih HP / kristal pemulih) |
+| damage dealer / tank build / heal-over-time / pot rotation / Tumble / knockback | *damage dealer* / *tank build* / *heal-over-time* / *pot rotation* / *Tumble* / *knockback* | Istilah peran, mekanik, & status pertarungan (cetak miring) |
+| Coat of Midnight | **Coat of Midnight** / Coat of Midnight | Mantel kulit hitam panjang (*unique item* dari *LA bonus* Illfang) milik Kirito |
+| Beater / beater | **Beater** / *beater* | Gabungan *beta tester* + *cheater*; julukan yang diambil Kirito (`<strong>` saat perkenalan) |
+| cheater / noob / friend message / friend list | *cheater* / *noob* / *friend message* / *friend list* | Istilah komunitas & UI gim (cetak miring) |
+| Extra Skill | **Extra Skill** / Extra Skill | Kategori *skill* rahasia yang hanya terbuka dengan syarat khusus (`<strong>` saat perkenalan) |
+| immortal object | *immortal object* | Objek tak dapat dihancurkan oleh sistem (cetak miring) |
+| limoncello / lemon sour / shochu / mead | *limoncello* / *lemon sour* / *shochu* / *mead* | Nama minuman asing (cetak miring) |
+| katana / shuriken / tatami / shogun | katana / shuriken / tatami / shogun | Serapan bahasa Jepang yang lazim / KBBI (tegak biasa tanpa `<em>`) |
+| Vendor's Carpet | **Vendor's Carpet** / Vendor's Carpet | *Item* karpet mahal untuk membuka lapak dagang/jasa di dalam kota |
+| Iron Hammer | **Iron Hammer** / Iron Hammer | Palu tempa besi tingkat lebih tinggi daripada Bronze Hammer milik NPC Urbus |
+| Bronze Hammer | **Bronze Hammer** / Bronze Hammer | Palu tempa perunggu yang digunakan pandai besi NPC di Urbus |
+| Hornet Boots | **Hornet Boots** / Hornet Boots | Sepatu bot berhak tajam milik Asuna |
+| Steel Plank | **Steel Plank** / Steel Plank | Material *upgrade* senjata |
+| Windwasp Needle | **Windwasp Needle** / Windwasp Needle | Material *upgrade* senjata (*drop rate* 8%) |
+| drop rate / upgrade | *drop rate* / *upgrade* | Istilah sistem gim (cetak miring; imbuhan: `meng-<em>upgrade</em>`, `di-<em>upgrade</em>`) |
+| dwarf / gnome | *dwarf* / *gnome* | Ras fantasi (cetak miring) |
+| player skill / build | *player skill* / *build* | Kemampuan teknis pemain & spesialisasi karakter (cetak miring) |
+| shortcake | *shortcake* | Kue krim manis khas restoran NPC di Urbus dari susu sapi raksasa (cetak miring) |
+| Tremble Shortcake | **Tremble Shortcake** / Tremble Shortcake | Kue *shortcake* krim melimpah khas restoran NPC di Urbus dari susu Trembling Cow; memberi *buff* keberuntungan 15 menit |
+| log in | *log in* | Masuk ke server gim (cetak miring, selaras dengan *log out*) |
+| taste engine | *taste engine* | Mesin simulasi rasa dalam gim (cetak miring, selaras dengan *flavor modeling*) |
+| buff | *buff* | Efek peningkatan status sementara (cetak miring, melengkapi *buff icon* & *debuff*) |
+| Guard's Rapier | **Guard's Rapier** / Guard's Rapier | *Rapier* satu tingkat di bawah Wind Fleuret |
+| trade window / pop-up menu | jendela *trade* / menu *pop-up* | Antarmuka UI gim |
+| database / mana points | *database* / *mana points* | Istilah teknis server & RPG (cetak miring) |
+| kendo | kendo | Seni bela diri pedang Jepang; serapan lazim KBBI (tegak biasa tanpa `<em>`) |
+| Manipulate Storage | "Atur Inventori" | Submenu pengaturan inventori pemain (dalam tanda kutip) |
+| Materialize All Items | "Buat Semua Item Menjadi Objek" | Tombol UI memunculkan seluruh isi inventori ke dunia gim sekaligus (selaras dengan `"Buat menjadi objek"`) |
+| patch / playstyle / skin / default | *patch* / *playstyle* / *skin* / *default* | Istilah sistem & tampilan UI gim (cetak miring) |
+| bascinet | *bascinet* | Jenis helm baja berujung runcing (cetak miring) |
+| Abandoned | *Abandoned* | Status *item* yang ditinggalkan di tanah hingga *durability*-nya menyusut perlahan (cetak miring) |
+| disarm / weapon-snatching | *disarm* / *weapon-snatching* | Serangan pelucutan senjata & perampasan senjata oleh monster (cetak miring) |
+| enchantment / gold / gremlin / scimitar | *enchantment* / *gold* / *gremlin* / *scimitar* | Istilah RPG, makhluk penjarah dungeon, & jenis pedang lengkung (cetak miring) |
+| Pale Edge | **Pale Edge** / Pale Edge | *Scimitar* ber-*upgrade* tinggi milik Lind (meraih *last attack* pada Bullbous Bow) |
+| paladin | *paladin* | Istilah ksatria suci/pelindung (cetak miring) |
+| Mighty Straps of Leather | **Mighty Straps of Leather** / Mighty Straps of Leather | Zirah tali kulit penambah *strength* berpertahanan tinggi dari peti labirin lantai dua (bagian dada terbuka) |
+| minotaur / goblin | *minotaur* / *goblin* | Jenis monster fantasi RPG (cetak miring) |
+| Stout Brand | **Stout Brand** / Stout Brand | *Broadsword* satu tangan langka milik Shivata (daya serang tinggi, pelindung buku jari besar) |
+| Taran Steamed Bun | "Bakpao Taran" | Jajanan bakpao hangat khas Taran berisi krim kustard dan buah asam-manis mirip stroberi |
+| black ale / ale / broadsword | *black ale* / *ale* / *broadsword* | Jenis minuman bar & subkategori pedang satu tangan berbilah lebar (cetak miring) |
+| skill mod / mod / sub-skill / Snatch | *skill mod* / *mod* / *sub-skill* / *Snatch* | Modifikasi *skill*, *skill* sekunder, & kemampuan perampasan senjata (cetak miring) |
+| great helm / tower shield | *great helm* / *tower shield* | Jenis helm baja tertutup penuh & perisai raksasa (cetak miring) |
+| paopei | *paopei* | Senjata pusaka mitologi Tionghoa (*Fengshen Yanyi*; cetak miring) |
+| Chakram / chakram | **Chakram** / *chakram* | Subkategori senjata lempar melingkar bergagang kulit (~20 cm) yang kembali otomatis seperti bumerang; butuh *Throwing Knife* + *Martial Arts* |
+| purification crystal | kristal pemurnian | *Item* kristal penawar *debuff* di lantai-lantai atas (selaras dengan kristal teleportasi & kristal penyembuh) |
+| berserk / nerf / brass knuckles | *berserk* / *nerf* / *brass knuckles* | Status amukan bos, istilah penyeimbangan gim, & senjata buku jari kuningan (cetak miring) |
+| MVP | MVP | Singkatan kapital populer (tegak biasa) |
+| PKer / roleplay | *PKer* / *roleplay* | Pelaku *PK* (*player killer*) & bermain peran di MMO (cetak miring) |
+| good karma quest | *quest* karma baik | *Quest* untuk memulihkan *Color Cursor* jingga kembali menjadi hijau |
+| demihuman | *demihuman* | Makhluk setengah manusia seperti Kobold dan Taurus (cetak miring) |
+| dryad | *dryad* | Peri pohon/hutan mitologi (cetak miring) |
+| phytoncide | *phytoncide* | Senyawa aromatik pepohonan hutan (cetak miring) |
+| character build | *character build* | Susunan karakter pemain (cetak miring, selaras dengan *build*) |
+| event log | *event log* | Catatan kejadian/log sistem (cetak miring) |
+| spawn rate | *spawn rate* | Tingkat kemunculan monster (cetak miring, selaras dengan *spawn* & *drop rate*) |
+| longsword / saber / kite shield | *longsword* / *saber* / *kite shield* | Jenis senjata pedang & perisai (cetak miring, selaras dengan *broadsword*, *scimitar*, *buckler*) |
+| forest elf / dark elf / elf | *forest elf* / *dark elf* / *elf* | Ras *elf* hutan & *elf* gelap di lantai tiga ke atas (cetak miring, selaras dengan *dwarf* & *gnome*) |
+| campaign quest | *campaign quest* | *Quest* kampanye besar lintas lantai (cetak miring) |
+| Elf War | Perang Elf | Nama *campaign quest* konflik *dark elf* vs. *forest elf* lintas lantai 3–9 |
+| "Jade Key" / Jade Key | **"Kunci Giok"** / Kunci Giok | Nama *quest* pembuka kampanye *elf* sekaligus kunci batu hijau pertama menuju Tempat Suci |
+| Forest-Sinking charm | **Mantra Penenggelam Hutan** / Mantra Penenggelam Hutan | Mantra penyembunyi perkemahan kaum *dark elf* di Hutan Kabut Bergoyang (`charm` -> mantra) |
+| glaive | *glaive* | Senjata tombak berbilah lebar yang dipakai penjaga *dark elf* (cetak miring) |
+| event mob | *event mob* | *Mob* khusus terkait *event*/*quest* berkursor kuning (cetak miring) |
+| "Vanquishing the Spiders" | **"Membasmi Para Laba-Laba"** / "Membasmi Para Laba-Laba" | Bab kedua *campaign quest* *dark elf* di lantai tiga |
+| Mystic Scribing | **Tulis Mistik** / Tulis Mistik | Sebutan kaum *elf* untuk jendela menu dan inventori milik pemain |
+| harassment code / anti-harassment code | Kode Anti-Pelecehan | Sistem perlindungan terhadap perilaku tidak pantas (selaras dengan Kode Anti-Kriminal) |
+| Argentium Ingot | **Argentium Ingot** / Argentium Ingot | *Ingot* inti perak langka hasil peleburan Wind Fleuret +5 milik Asuna |
+| Plain Rapier | Plain Rapier | *Rapier* pemula tingkat dasar |
+| Chivalric Rapier | **Chivalric Rapier** / Chivalric Rapier | *Rapier* mahakarya milik Asuna buatan pandai besi *dark elf* (15 kali batas *upgrade*, setara lantai 5–6; kini di-*upgrade* ke +7, sisa 8 kesempatan) |
+| critter / ooze / leveling / hide rate / taunt skill / hate / monster drop / dropped loot / ingot / mithril / oatmeal | *critter* / *ooze* / *leveling* / *hide rate* / *taunt skill* / *hate* / *monster drop* / *dropped loot* / *ingot* / *mithril* / *oatmeal* | Istilah gim, makhluk (juga julukan peneliti/fanatik *critical hit* era *beta* untuk *critter*), material, & makanan asing (cetak miring) |
+| PvP | *PvP* | *Player versus Player* (cetak miring, selaras dengan *PK* & *MPK*) |
+| halberd | *halberd* | Senjata tombak kapak panjang penjaga kota manusia (cetak miring) |
+| Confusion | *Confusion* | Efek status kebingungan dalam RPG (cetak miring, selaras dengan *Tumble*) |
+| damage per second / DPS | *damage per second* / DPS | Laju *damage* per detik (`DPS` tegak biasa seperti `HP`, `MVP`) |
+| Mistmoon Cloak | **Mistmoon Cloak** / Mistmoon Cloak | Jubah bermantra penyembunyi (*Hiding* 95%) milik Kizmel yang paling ampuh saat senja dan fajar |
+| camping / PvPer / chatbot / role-player / save point / dating sim | *camping* / *PvPer* / *chatbot* / *role-player* / *save point* / *dating sim* | Istilah MMO, teknis, dan genre gim asing (cetak miring) |
+| "The Flower Offering" | **"Persembahan Bunga"** / "Persembahan Bunga" | Bab ketiga *campaign quest* *dark elf* lantai tiga |
+| "Emergency Orders" | **"Perintah Darurat"** / "Perintah Darurat" | Bab keempat *campaign quest* *dark elf* lantai tiga |
+| "The Missing Soldier" | **"Prajurit yang Hilang"** / "Prajurit yang Hilang" | Bab kelima *campaign quest* *dark elf* lantai tiga |
+| EXP bar | EXP *bar* | Bilah *experience points* (`EXP` tegak biasa selaras dengan `HP` & `DPS`) |
+| yukata | *yukata* | Pakaian santai tradisional Jepang (cetak miring) |
+| "Infiltration" | **"Penyusupan"** / "Penyusupan" | Bab keenam *campaign quest* *dark elf* di lantai tiga (mencuri surat perintah dari perkemahan *forest elf*) |
+| Harsh Hatchet | **Harsh Hatchet** / Harsh Hatchet | Kapak satu tangan utama milik Morte (di-*upgrade* +6 *Heaviness*, bergagang pasak persegi) |
+| full-finish mode / half-finish mode / first-strike mode | mode tuntas penuh / mode tuntas separuh / mode pukulan pertama | Tiga mode sistem duel satu lawan satu di SAO |
+| screenshot / uppercut / hatchet | *screenshot* / *uppercut* / *hatchet* | Istilah gim, pukulan, & jenis kapak (cetak miring) |
+| Numb Dagger | **Numb Dagger** / Numb Dagger | Belati melengkung *rare drop* dari *minotaur* labirin lantai dua berpeluang menimbulkan *stun* (senjata Joe) |
+| cosplay / déjà vu | *cosplay* / *déjà vu* | Istilah serapan asing (cetak miring) |
+| "Butterfly Collection" | **"Mengumpulkan Kupu-Kupu"** / "Mengumpulkan Kupu-Kupu" | Bab ketujuh *campaign quest* *dark elf* lantai tiga |
+| "The Western Spirit Tree" | **"Pohon Roh Barat"** / "Pohon Roh Barat" | Bab kedelapan *campaign quest* *dark elf* lantai tiga (`spirit tree` -> pohon roh) |
+| "Pursuit" | **"Pengejaran"** / "Pengejaran" | Bab kesembilan *campaign quest* *dark elf* lantai tiga |
+| "Retrieving the Key" | **"Merebut Kembali Kunci"** / "Merebut Kembali Kunci" | Bab kesepuluh sekaligus penutup *campaign quest* lantai tiga |
+| flavor text | *flavor text* | Teks deskripsi latar pada *item* RPG (cetak miring) |
+| REMOVE EQUIPMENT | "LEPAS PERLENGKAPAN" | Tombol UI melepas perlengkapan pada jendela menu (selaras dengan `"LEPAS SEMUA PAKAIAN"`) |
+| pop rate | *pop rate* | Tingkat kemunculan monster (cetak miring, selaras dengan *spawn rate*) |
+| boxers | *boxer* | Jenis celana dalam/pendek pria (cetak miring) |
+| Muay Thai | Muay Thai | Seni bela diri Thailand (tegak biasa, selaras dengan `kendo`) |
+| Crystal Bottle of Kales'Oh | **Crystal Bottle of Kales'Oh** / Crystal Bottle of Kales'Oh | *Rare item* jatuhan Forest Elven Hallowed Knight yang dapat menyimpan *proficiency* suatu *skill* (hingga batas 1.000) |
+| proficiency | *proficiency* | Tingkat kemahiran/penguasaan suatu *skill* (cetak miring) |
+| panini / sashimi / teriyaki | *panini* / *sashimi* / *teriyaki* | Nama hidangan asing (cetak miring) |
+| "Shipwright of Yore" | **"Pembuat Kapal dari Masa Silam"** / "Pembuat Kapal dari Masa Silam" | *Quest* pertama di lantai empat untuk membuat perahu/gondola sendiri |
+| Noblewood Core | **Noblewood Core** / Noblewood Core | Bahan kayu berkualitas mewah dari pohon besar di hutan tenggara Rovia |
+| completionist / pre-effect / pop | *completionist* / *pre-effect* / *pop* | Istilah RPG & mekanik gim (cetak miring; selaras dengan *pre-motion* & *pop rate*) |
+| Tilnel (gondola) | **Tilnel** / Tilnel | Gondola pribadi dua penumpang putih gading & hijau hutan milik Kirito dan Asuna (dinamai dari mendiang adik Kizmel) |
+| Legendary Bear Fat | **Legendary Bear Fat** / Legendary Bear Fat | *Item* lemak kualitas terbaik jatuhan Magnatherium untuk pelapis kedap air kapal |
+| Fire-Bear's Horn / Fire-Bear's Palm / Fire-Bear Claw / Fire-Bear Pelt | **Fire-Bear's Horn** / **Fire-Bear's Palm** / **Fire-Bear Claw** / **Fire-Bear Pelt** | *Item* material jarahan Magnatherium (tanduknya dipasang sebagai penabrak opsional Tilnel) |
+| Immobile Object / sleep log-out / bitt / studded armor / studded leather / plated leather / gratin / mantelpiece | *Immobile Object* / *sleep log-out* / *bitt* / *studded armor* / *studded leather* / *plated leather* / *gratin* / *mantelpiece* | Istilah sistem, pelayaran, zirah, & asing (cetak miring; selaras dengan *immortal object*) |
+| Argyro's Sheet | **Argyro's Sheet** / Argyro's Sheet | *Item* kain sutra laba-laba air kelabu keperakan yang menyembunyikan objek di lingkungan perairan (*durability* turun ~10% per 5 menit) |
+| Great Crab Shell / Great Crab Leg Meat / Great Crab Claw Meat | **Great Crab Shell** / **Great Crab Leg Meat** / **Great Crab Claw Meat** | *Item* material & bahan makanan kelas D jatuhan Scuttle Crab |
+| foreman | *foreman* | Mandor/kepala perajin (cetak miring demi konteks dialog) |
+| Pequod | **Pequod** / Pequod | Gondola cokelat 4 penumpang milik tim Agil (dinamai dari kapal Kapten Ahab) |
+| Leviathan | **Leviathan** / Leviathan | Gondola induk 10 penumpang berwarna biru berpelengkap gong milik DKB |
+| Unleash | **Unleash** / Unleash | Gondola induk 6 penumpang berwarna hijau lumut milik ALS |
+| "Lapis Key" / Lapis Key | **"Kunci Lapis"** / **Kunci Lapis** / Kunci Lapis | Kunci rahasia kedua berwarna biru laut di dungeon bawah air lantai empat (selaras dengan Kunci Giok) |
+| Farscribing | **Tulis Jauh** / Tulis Jauh | Sebutan kaum *elf* untuk *instant message* pemain (selaras dengan Tulis Mistik) |
+| Sigil of Lyusula | **Sigil of Lyusula** / Sigil of Lyusula | Cincin perak berukir tanduk & *scimitar* pemberian Viscount Yofilis (+1 *agility*, bonus *proficiency* *skill*, jaminan perlindungan prajurit Lyusula) |
+| UNEQUIP ALL | "LEPAS SEMUA" | Tombol UI melepas seluruh perlengkapan sekaligus (selaras dengan `"LEPAS PERLENGKAPAN"`) |
+| orc / dullahan / suite / infinity edge pool | *orc* / *dullahan* / *suite* / *infinity edge pool* | Jenis monster fantasi & istilah asing (cetak miring; selaras dengan *goblin* & *minotaur*) |
+| "Laketop Fortress" | **"Benteng di Atas Danau"** / "Benteng di Atas Danau" | *Quest* pertahanan Kastel Yofel lanjutan dari *"Pembuat Kapal dari Masa Silam"* |
+| two-handed block | "tangkisan dua tangan" | Teknik menahan serangan pada sisi datar bilah dengan bantuan tangan bebas (risiko *durability* >2× & patah) |
+| MacGuffin / hippogriff / hippocampus | *MacGuffin* / *hippogriff* / *hippocampus* | Istilah penceritaan & makhluk mitologi (cetak miring) |
+| Elven Stout Sword | **Elven Stout Sword** / Elven Stout Sword | *Longsword* buatan kaum *elf* jatuhan Forest Elven Inferior Knight lantai empat yang sempat dipakai Kirito menggantikan Anneal Blade +8 sebelum beralih ke Sword of Eventide |
+| Fossilwood Branch / Fossilwood | **Fossilwood Branch** / Fossilwood | *Harvesting item* berupa ranting kayu membatu dari lantai bawah yang terbakar lama dengan nyala api kehijauan |
+| duel PK (DPK) / provocation PK (PPK) | duel *PK* (*DPK*) / provokasi *PK* (*PPK*) | Varian metode *PK* legal melalui duel dan manipulasi/adu domba antar pemain (melengkapi *MPK*) |
+| duel timer / harvesting item / subroutine / Todestrieb / rooibos / shinai | *duel timer* / *harvesting item* / *subroutine* / *Todestrieb* / *rooibos* / *shinai* | Istilah gim, teknis, dan kata asing (cetak miring) |
+| Karl Coin | **Karl Coin** / Karl Coin | Koin relik kuno (tembaga/perak/emas) berlambang dua pohon berdampingan di Karluin; dapat ditukar menjadi Cor di pedagang NPC |
+| ficklewine | *ficklewine* | Anggur khas Blink & Brink yang jenisnya berubah acak setiap dituang (*red*, *white*, *rosé*, manis, *dry*, atau *sparkling*) |
+| blue-blueberry tart | tar *blue-blueberry* | Hidangan penutup terbatas di Blink & Brink (30 porsi/hari, 1 per pelanggan, makan di tempat); memberi *buff* pendeteksi relik selama 1 jam di dalam & bawah Karluin |
+| chèvre / poro-poro / rosé / sparkling rosé / dry white / mochi | *chèvre* / *poro-poro* / *rosé* / *sparkling rosé* / *dry white* / *mochi* | Istilah hidangan, minuman, & makanan asing (cetak miring) |
+| minimap / maintenance / rolling maintenance / cluster / software / hardware | *minimap* / *maintenance* / *rolling maintenance* / *cluster* / *software* / *hardware* | Istilah UI gim & teknis server (cetak miring) |
+| Sword of Eventide | **Sword of Eventide** / Sword of Eventide | Pedang lurus satu tangan pilihan Kirito dari peti hadiah Viscount Yofilis (+7 AGI, kini di-*upgrade* ke +3: +2 *Accuracy*, +1 *Durability*; menggantikan Elven Stout Sword) |
+| Ring of Candlelight | **Ring of Candlelight** / Ring of Candlelight | Cincin relik perak berbatu kuning berefek **Candlepower** yang dipakai Asuna di jari tengah kanan |
+| "Little Lost Jenny" | **"Jenny Kecil yang Hilang"** / "Jenny Kecil yang Hilang" | *Quest* katakombe lantai lima (mencari hewan peliharaan yang hilang) |
+| "The Tasteless Collector" | **"Kolektor Tanpa Selera"** / "Kolektor Tanpa Selera" | *Quest* katakombe lantai lima (mencari jenis relik tertentu) |
+| "Thirty-Year Lament" | **"Ratapan Tiga Puluh Tahun"** / "Ratapan Tiga Puluh Tahun" | *Quest* katakombe lantai lima (menemukan roh jahat yang bergentayangan) |
+| auction house / waterlogged / spoiler | *auction house* / *waterlogged* / *spoiler* | Istilah MMO, efek status zirah basah, & kata asing (cetak miring) |
+| Astral / astral | **Astral** / *astral* | Kategori monster *undead* tanpa tubuh padat (*specter*, *wraith*) — `<strong>` saat perkenalan kategori |
+| Living Dead | **Living Dead** / *living dead* | Kategori monster *undead* bertubuh fisik (*ghoul*, *skeleton*) — `<strong>` saat perkenalan kategori |
+| safe room / quest item / party bonus / area boss / sub-dungeon | *safe room* / *quest item* / *party bonus* / *area boss* / *sub-dungeon* | Istilah sistem & struktur dungeon gim (cetak miring) |
+| REMOVE (button) | "LEPAS" | Tombol UI melepas pakaian/perlengkapan bertahap pada manekin perlengkapan (selaras dengan `"LEPAS SEMUA"`) |
+| golem / gargoyle / specter / wraith / wight / undead / ghoul / skeleton / yokai | *golem* / *gargoyle* / *specter* / *wraith* / *wight* / *undead* / *ghoul* / *skeleton* / *yokai* | Jenis makhluk fantasi & supranatural asing (cetak miring) |
+| sparkling red / flute (glass) / rating | *sparkling red* / *flute* / *rating* | Istilah minuman, gelas, & klasifikasi usia asing (cetak miring) |
+| OUTSIDE FIELD | `[OUTSIDE FIELD]` | Peringatan sistem saat meninggalkan *Safe Zone* / *safe haven* (selaras dengan `[SAFE HAVEN]`) |
+| SORT / SEND | "URUTKAN" / "KIRIM" | Tombol UI pengurutan inventori & pengiriman pesan |
+| Earrings of Ripples | **Earrings of Ripples** / Earrings of Ripples | Anting berbentuk kerang kecil hadiah Kastel Yofel milik Asuna (peningkat pendengaran) |
+| Prancing Boots | **Prancing Boots** / Prancing Boots | Sepatu bot setinggi betis dengan kaus kaki di atas lutut hadiah Kastel Yofel milik Asuna (bonus lompatan ringan & meredam bunyi langkah) |
+| Shrew Tail / Balloon Mushroom / Unknown Necklace / Wad of Paper | **Shrew Tail** / **Balloon Mushroom** / **Unknown Necklace** / **Wad of Paper** | *Item* jarahan Sly Shrewman di katakombe lantai lima |
+| "Blackie" | "Si Hitam" | Panggilan mengejek dari Morte untuk Kirito |
+| backspace | *backspace* | Tombol hapus pada *holo-keyboard* (cetak miring) |
+| Floater Sandals | **Floater Sandals** / Floater Sandals | Sandal khusus yang digunakan Argo untuk berlari di atas permukaan sungai lantai empat |
+| AGI | AGI | Singkatan kapital populer untuk *agility* (tegak biasa seperti `HP`, `EXP`, `DPS`) |
+| Non-Code / front-runner / one-piece / tankini | *Non-Code* / *front-runner* / *one-piece* / *tankini* | Istilah wilayah tanpa Kode Anti-Kriminal, julukan pasukan terdepan versi Argo, & jenis baju renang asing (cetak miring) |
+| Copper Mail | **Copper Mail** / Copper Mail | Zirah rantai tembaga belian toko yang sempat dipakai Liten di lantai satu |
+| guild flag | **bendera guild** / bendera guild | *Drop* khusus bos lantai lima yang memberi *buff* seluruh *stats* bagi anggota guild dalam radius 15–18 meter |
+| boss quest / infinite bug / glitching / glitch / roll back / ban / dev / honey trap / flag (pemrograman) | *boss quest* / *infinite bug* / *glitching* / *glitch* / *roll back* / *ban* / *dev* / *honey trap* / *flag* | Istilah MMO, *bug*, & teknis gim (cetak miring) |
+| armet / polearm / soba | *armet* / *polearm* / *soba* | Jenis helm baja tertutup, senjata tombak panjang, & hidangan mi Jepang (cetak miring) |
+| CC / crowd control | CC / *crowd control* | Peran pengendali *mob* musuh lewat *debuff* (`CC` tegak biasa seperti `DPS`, `HP`, `EXP`) |
+| Breath | *Breath* | Jenis serangan napas area luas pada bos/monster (cetak miring) |
+| Flag of Valor | **Flag of Valor** / Flag of Valor | Nama resmi bendera guild *drop* dari Fuscus the Vacant Colossus (tombak perak 3 meter berpanji segitiga putih murni; memberi *buff* serangan, pertahanan, & ketahanan *debuff* bagi anggota guild dalam radius 15–18 meter) |
+| Iron Mail | **Iron Mail** / Iron Mail | Zirah rantai besi berat milik Shivata yang hancur tergigit mulut Fuscus |
+| CTF / capture the flag / flag carrier / flag bearer / bearer | CTF / *capture the flag* / *flag carrier* / *flag bearer* / *bearer* | Mode perebutan bendera FPS & sebutan pembawa benderanya (`CTF`, `OS`, `LED` tegak biasa) |
+| dry-aged beef / subwoofer / frenzy / root folder / subfolder | *dry-aged beef* / *subwoofer* / *frenzy* / *root folder* / *subfolder* | Istilah asing & teknis sistem (cetak miring) |
+| REGISTER (button) | "DAFTAR" | Tombol UI pada jendela properti bendera guild untuk mendaftarkannya secara permanen ke sebuah guild |
+| o-kotatsu | *o-kotatsu* | Meja rendah tradisional Jepang berpemanas (cetak miring) |
+| power playing | *power playing* | Gaya bermain agresif dengan level jauh di atas batas aman area (cetak miring) |
+| bruschetta | *bruschetta* | Makanan ringan khas Italia (cetak miring, selaras dengan *panini* & *gratin*) |
+| tights | *tights* | Pakaian/stoking ketat penutup kaki (cetak miring) |
+| gamer | *gamer* | Pemain gim (cetak miring) |
+| patchouli / peppermint | *patchouli* / *peppermint* | Aroma minyak atsiri/mandi asing (cetak miring) |
+| sudoker | *sudoker* | Julukan era *beta test* bagi pemain yang kecanduan memecahkan 728 teka-teki sudoku di alun-alun Stachion hingga berhenti menaklukkan gim (cetak miring) |
+| hoarder | 'penimbun' | Julukan era *beta test* bagi pemain yang kecanduan mencari koin relik di reruntuhan lantai lima (selaras dengan `prog-vol-04/ch-03`) |
+| fifteen puzzle | teka-teki lima belas | Teka-teki geser 4×4 (angka 0–14) yang dipakai sebagai pengunci pintu kamar penginapan di Stachion |
+| Amber Key | **Kunci Ambar** / Kunci Ambar | Kunci rahasia ketiga dari lantai lima dalam *campaign quest* Perang Elf (selaras dengan Kunci Giok & Kunci Lapis) |
+| Toughness | *Toughness* | Padanan parameter *Sharpness* khusus senjata tumpul pada sistem *upgrade* senjata |
+| critical rate / crit | *critical rate* / *crit* | Peluang *critical hit* & singkatan *critical hit* (cetak miring) |
+| power boost | "*power boost*" | Teknik mengerahkan gerakan melampaui bantuan sistem selama *sword skill* demi tambahan *damage* |
+| moo-moo plank | *moo-moo plank* | Lempengan logam bercap sapi dari lantai dua yang mendongkrak peluang sukses *upgrade* hingga maksimal |
+| taste emulator | *taste emulator* | Emulator rasa dalam gim (cetak miring, selaras dengan *taste engine* & *flavor modeling*) |
+| "Curse of Stachion" | **"Kutukan Stachion"** / "Kutukan Stachion" | Rangkaian *quest* panjang utama lantai enam untuk mencari kubus emas Pithagrus dan mematahkan kutukan teka-teki Stachion |
+| NAMNEPENTH'S POISON JAR | "NAMNEPENTH'S POISON JAR" | Guci kecil berlambang tengkorak berisi gas racun pelumpuh milik Cylon |
+| Chillness / Chill | **Chillness** / *Chill* | *Debuff* penurunan suhu tubuh dari serangan *wraith* (memicu bersin; pulih dengan kehangatan api/selimut) |
+| Drowning | *Drowning* | Status tenggelam saat kepala berada di bawah air (bergantung kapasitas paru-paru tubuh asli) |
+| Toxicity | **Toxicity** | Atribut senjata amat langka yang memungkinkan senjata membawa efek racun/pelumpuh |
+| throwing pick | jarum lempar (*throwing pick*) | Senjata lempar tusuk sekali pakai isi 3 per paket (versi beracun milik Morte sepanjang ~10 cm) |
+| part-loss damage | *damage* pemutusan anggota tubuh (*part-loss damage*) | Efek putusnya anggota tubuh lawan (~3 menit hingga pulih) |
+| wrap bake | "bungkus panggang" | Kuliner khas Suribus berupa pai bundar renyah (~20 cm) berisi daging/ikan, sayuran tomat, dan keju |
+| dual-wielding / one-hit kill / estoc / stiletto / reptoid / phantom / spirit / apparition / osechi / gyoza / junk food / roller coaster / fetish | *dual-wielding* / *one-hit kill* / *estoc* / *stiletto* / *reptoid* / *phantom* / *spirit* / *apparition* / *osechi* / *gyoza* / *junk food* / *roller coaster* / *fetish* | Istilah gim, jenis senjata tusuk, kategori makhluk *astral*/monster, & kata asing (cetak miring) |
+| Agate Key | **Kunci Akik** / Kunci Akik | Kunci rahasia keempat yang dicari di lantai enam dalam *campaign quest* Perang Elf (selaras dengan Kunci Giok, Kunci Lapis, & Kunci Ambar) |
+| Spine of Shmargor | **Spine of Shmargor** / Spine of Shmargor | Jarum lempar hitam beracun pelumpuh level 2 (3 kali pakai) dari duri naga Shmargor potongan Jenderal N'ltzahh; dipakai Morte |
+| Dirk of Agony | **Dirk of Agony** / Dirk of Agony | Belati hitam bermata dua berukir lambang es & petir (hadiah *quest* dari Fallen Elf Commander; bonus ketahanan racun & es serta peluang *damage* pendarahan) milik rekan Morte |
+| Ichthyoid Potato | **Ichthyoid Potato** / Ichthyoid Potato | *Item* makanan ubi jalar jatuhan Ichthyoid Cultivator di lantai empat yang amat lezat bila dipanggang di api unggun |
+| Spider Monkey Pelt / Fluffy Tail | **Spider Monkey Pelt** / **Fluffy Tail** | Material jatuhan monster muriqui lantai enam |
+| "Alignment Recovery" | *quest* "*Alignment Recovery*" | *Quest* ujian dari pengembara NPC di alam liar untuk mengembalikan *Color Cursor* jingga menjadi hijau |
+| Month of Holly | Bulan Holly | Sebutan kaum *elf* untuk bulan Desember |
+| public / check out / Capisce / queen | *public* / *check out* / *Capisce* / *queen* | Istilah peta *public* (lawan kata *instance*) & kata asing (cetak miring) |
+| Greenleaf Cape | **Greenleaf Cape** / Greenleaf Cape | Jubah bertudung pusaka kerajaan *dark elf* dari dedaunan Pohon Suci (tersisa ≤10 helai); menangkal *debuff* Weakness di padang tandus |
+| Celusian Fruit | **Celusian Fruit** / Celusian Fruit | Buah kaktus merah bulat (<3 cm) langka di padang tandus lantai enam yang hanya berbuah sekali setahun selama 30 menit |
+| Droplets of Villi | **Droplets of Villi** / Droplets of Villi | Mantra cairan biru murni buatan para gadis roh air (*villi*/*undine*) untuk berjalan pelan di atas air (hilang jika berlari/melompat) |
+| Ooze Jelly | **Ooze Jelly** / Ooze Jelly | *Item* jatuhan Covetous Ooze |
+| Weakness | *Weakness* | *Debuff* pelemahan (ikon sosok menunduk) yang memangkas *strength* & *agility*; diderita kaum *elf* di padang tandus |
+| skill-lighting | *skill-lighting* | Teknik memanfaatkan kilatan cahaya *sword skill* (dengan memperlambat ayunan) untuk menerangi inti *slime* di kegelapan |
+| power leveling | *power leveling* | Metode menaikkan level cepat di mana pemain berlevel jauh lebih tinggi menggendong *party* |
+| FR | FR | Singkatan Argo untuk *front-runner* dalam *instant message* (tegak biasa seperti `HP`, `EXP`) |
+| villi / undine / ogre / personal space / squat / shogi / go / millipede / NP-hard | *villi* / *undine* / *ogre* / *personal space* / *squat* / *shogi* / *go* / *millipede* / *NP-hard* | Makhluk mitologi, istilah teknis/komputasi, & kata asing (cetak miring) |
+| blelf | *blelf* | Julukan slang anggota Qusack untuk kaum *dark elf* (cetak miring) |
+| Guardler / Guard Killer | *Guardler* / *Guard Killer* | Julukan era *beta* bagi pemain yang sengaja menjadi pemain jingga lalu menantang penjaga NPC kota (cetak miring) |
+| honey ale | *honey ale* | Minuman ale madu manis menyegarkan (cetak miring, selaras dengan *ale* & *black ale*) |
+| moontear wine | anggur air mata bulan | Minuman anggur keemasan pucat beraroma segar kegemaran kaum *dark elf* & mendiang Tilnel |
+| fricatelle | *fricatelle* | Sebutan kaum *dark elf* untuk steik hamburg (cetak miring) |
+| anecdotist / teri-mayo / perk / extension / Fatigue / game over | *anecdotist* / *teri-mayo* / *perk* / *extension* / *Fatigue* / *game over* | Gelar juru kisah Bouhroum, rasa burger *teriyaki*-mayones, serta istilah sistem/status gim (cetak miring) |
+| outer ring | cincin luar | Sebutan kaum *dark elf* untuk gunung batu melingkar di sekeliling Kastel Galey |
+| REPLY (button) / KEY ITEMS (tab) | "Balas" / "ITEM KUNCI" | Tombol UI membalas *instant message* & tab *key item* pada jendela inventori |
+| Platinum Shield | **Platinum Shield** / Platinum Shield | Perisai legendaris yang konon dipakai pahlawan kuno Selm untuk melindungi diri dari duri beracun naga Shmargor |
+| side-quest / romantic | *side-quest* / *romantic* | *Quest* sampingan & kata bahasa Inggris yang tertular ke kosakata Kizmel (cetak miring) |
+| lance / guard lance | *lance* / *guard lance* | Jenis senjata tusuk tombak panjang berat (hanya bisa menusuk); digunakan Asuna secara tak terduga di Kastel Galey |
+| mob train / fall damage / ichthyoid | *mob train* / *fall damage* / *ichthyoid* | Istilah MMO penarikan gerombolan monster, *damage* jatuh dari ketinggian, & ras monster setengah ikan (cetak miring) |
+| Ruby Key / Adamantine Key | **Kunci Rubi** / **Kunci Adamantin** | Kunci suci kelima (lantai tujuh) dan keenam (lantai delapan) dalam *campaign quest* Perang Elf (melengkapi Kunci Giok, Kunci Lapis, Kunci Ambar, & Kunci Akik) |
+| Lin-Kiba | Lin-Kiba | Julukan gabungan jahil dari Argo untuk duet rival Lind & Kibaou dalam *instant message* |
+| nodachi | *nodachi* | Pedang besar Jepang dua tangan (jenis senjata katana Illfang the Kobold Lord; cetak miring) |
+| oud / shish kebab / Adana kebab / doner kebab / urfa kebab / re-pop / cornering / ophidian / treant / nepenthes | *oud* / *shish kebab* / *Adana kebab* / *doner kebab* / *urfa kebab* / *re-pop* / *cornering* / *ophidian* / *treant* / *nepenthes* | Alat musik dawai Arab, aneka hidangan kebab Timur Tengah (`kebab` tunggal tegak KBBI), istilah mekanik gim, & ras/kategori monster (`*ophidian*` manusia ular menara lantai enam; cetak miring) |
+| Bind | **Bind** / *Bind* | Kemampuan pengikat mutlak dari kubus emas Pithagrus yang membekukan & membungkam seluruh ruangan (`<strong>` saat perkenalan, `*Bind*` untuk ikon *debuff*-nya) |
+| sallet / pull-down | *sallet* / *pull-down* | Jenis helm baja penutup kepala atas (selaras dengan *bascinet* & *armet*) serta menu daftar turun UI (cetak miring) |
+| Break | **Break** / Break | Kemampuan pengurai batu & tumbuhan menjadi kubus 20 cm milik kubus emas Pithagrus (pasangan **Bind**) |
+| MESSAGES (tab) | "PESAN" | Tab pesan pada jendela menu utama (selaras dengan `"ITEM KUNCI"`) |
+| hazel | *hazel* | Warna cokelat kemerahan/keemasan mata Asuna (cetak miring) |
+| hunger gauge | *hunger gauge* | Bilah rasa lapar pemain (selaras dengan HP *gauge* & *Salt Gauge*) |
+| gakuran / omurice / khao man gai / kaphrao / eatery / doner | *gakuran* / *omurice* / *khao man gai* / *kaphrao* / *eatery* / *doner* | Istilah seragam, kuliner, & kata asing (cetak miring) |
+| Fortified Breastplate / Skintight Shirt / Trousers of Shadowthread / Spiked Short Boots / Ring of Brawn | Fortified Breastplate / Skintight Shirt / Trousers of Shadowthread / Spiked Short Boots / Ring of Brawn | Perlengkapan Kirito per awal lantai tujuh (selain Sword of Eventide +3, Coat of Midnight +6, & Sigil of Lyusula) |
+| Woven Hooded Cape / Thinly Made Breastplate / Fencer's Tunic / Pleated Leather Skirt | Woven Hooded Cape / Thinly Made Breastplate / Fencer's Tunic / Pleated Leather Skirt | Perlengkapan Asuna per awal lantai tujuh (selain Chivalric Rapier +7, Prancing Boots +3, Earrings of Ripples, Ring of Candlelight, & Sigil of Lyusula) |
+| ITEM MATERIALIZE / Heal (perintah kristal) | "BUAT ITEM MENJADI OBJEK" / `'<em>Heal</em>'` | Tombol UI memunculkan *item* & perintah suara aktivasi kristal penyembuh |
+| chip (kasino) | *chip* | Keping taruhan kasino Volupta (1 *chip* = 100 Cor; 300 *chip* kemenangan membuka kartu akses VIP pantai) |
+| FB | FB | Singkatan santai Kirito untuk *Field Boss* (tegak biasa seperti `HP`, `FR`, `DPS`) |
+| hot spot / partridge / parsnip | *hot spot* / *partridge* / *parsnip* | Istilah lokasi strategis/beruntung (salah paham Asuna vs. Argo) serta bahan menu asing (puyuh gunung & wortel gula/peterseli Amerika; cetak miring) |
+| Snow Tree Bud | **Snow Tree Bud** / Snow Tree Bud | *Item* kuncup biru (<2 cm) yang mekar menjadi bunga es berbentuk kepingan salju di dalam air; mendinginkan air & memberi dua *buff* (regenerasi HP bertahap + ketahanan api) bila dihabiskan sebelum meleleh |
+| Sword of Volupta | **Sword of Volupta** / Sword of Volupta | *Longsword* hadiah tertinggi Volupta Grand Casino seharga 100.000 VC (10 juta Cor); bilah perak berhias emas & permata, efek regenerasi HP, pemurnian segala racun, dan *critical hit* konstan |
+| Vol Coin / VC | **Vol Coin** / VC | Nama resmi *chip* Volupta Grand Casino (1 VC = 100 Cor; `VC` tegak biasa) |
+| DLC / dress code / jackpot / odds / fetch quest / pinball / legging / slater / lykaon | DLC / *dress code* / *jackpot* / *odds* / *fetch quest* / *pinball* / *legging* / *slater* / *lykaon* | Singkatan kapital populer (`DLC` tegak biasa) & istilah gim/kasino/asing (cetak miring) |
+| narsos fruit / wurtz stone | buah **narsos** / **batu wurtz** | Dua bahan pembuatan cairan pemutih pewarna bulu *lykaon* (20 buah narsos matang dari Hutan Looserock + 50 batu wurtz hitam dari dasar sungai barat Volupta) |
+| orichalcum / muscat | *orichalcum* / *muscat* | Logam mitologi RPG (selaras dengan *mithril*) & varietas aroma anggur teh (cetak miring) |
+| Bartle Test | **Bartle Test** / Bartle Test | Pengelompokan 4 tipe *gamer* (**Achiever**, **Explorer**, **Socializer**, **Killer**) — ditambah kategori ke-5 rekaan Argo untuk Asuna: **Progressor** |
+| sangria / Bitter Orange | *sangria* / *Bitter Orange* | Minuman anggur merah rendaman buah-rempah & koktail bir campur sari jeruk (cetak miring) |
+| Bonfire Shroom / BONFIRE SHROOM | **Bonfire Shroom** / "BONFIRE SHROOM" | Jamur berpendar hijau pucat di Hutan Looserock (dinamai dari api unggun Obon) yang menyala berantai saat didekati dan langsung padam bila ada nyala api/cahaya lain di dekatnya |
+| LEAVING TOWN / EXTINGUISH (button) | `[LEAVING TOWN]` / "PADAMKAN" | Notifikasi sistem saat meninggalkan kota & tombol UI memadamkan obor |
+| aspen / quaking aspen / juniper / skyfish / Melibe viridis | *aspen* / *quaking aspen* / *juniper* / *skyfish* / *Melibe viridis* | Nama flora, makhluk kriptid terbang, & nama ilmiah siput laut asli (cetak miring) |
+| "Prisoners of the Tree Palace" | **"Tawanan Istana Pohon"** / "Tawanan Istana Pohon" | Bab pembuka rangkaian *campaign quest* **"Kunci Rubi"** (lantai tujuh) di Istana Pohon Harin |
+| Saber of Santalum Knights | **Saber of Santalum Knights** / Saber of Santalum Knights | *Saber* berat bergagang perak & bersarung kulit putih milik Lavik (Ksatria Cendana) yang tersimpan berdebu 30 tahun di gudang penjara Istana Pohon Harin |
+| IGNITE (button) / GJ / fugitive / head-mounted display / real-time | "NYALAKAN" / GJ / *fugitive* / *head-mounted display* / *real-time* | Tombol UI menyalakan obor (pasangan `"PADAMKAN"`), singkatan *gamer* (`GJ` tegak biasa), & istilah asing (cetak miring) |
+| mint oil / NARSOS STIMULATION | minyak *mint* / `"STIMULASI NARSOS"` | Minyak *mint* pengusir Hematomelibe (1 tetes per 30 detik); *buff* buah narsos (`"STIMULASI NARSOS: SEDIKIT MENINGKATKAN KETAHANAN TERHADAP KELUMPUHAN DAN STUN."`) |
+| sylph / mint | *sylph* / *mint* | Bangsa peri udara (disebut sejajar dengan *villi*) & tanaman/aroma *mint* (cetak miring) |
+| club sandwich / craps | *club sandwich* / *craps* | Menu roti lapis bar kasino & permainan dadu kasino (cetak miring; `poker` & `rolet` tegak KBBI) |
+| hot dog | *hot dog* | Menu sosis roti yang dimasak Bro Squad di *safe room* (cetak miring, selaras dengan *club sandwich*) |
+| Tattered Burlap Sack | **Tattered Burlap Sack** / Tattered Burlap Sack | Karung goni lusuh perlengkapan penutup kepala dari inventori Kirito yang dipakai menyamar di kandang keluarga Korloy |
+| RUBRABIUM FLOWER DYE / Rubrabium Dye | "RUBRABIUM FLOWER DYE" / Rubrabium Dye | Pewarna bulu merah beracun beraroma manis-tajam milik keluarga Korloy; memicu efek DoT tersembunyi bila mengenai mata atau luka terbuka |
+| HANDLER OF THE KORLOY FAMILY | "HANDLER OF THE KORLOY FAMILY" | Label kursor NPC pawang monster keluarga Korloy (berkemeja merah tua, rompi kulit, bersenjata cambuk pendek) |
+| OUT OF TOWN | `[OUT OF TOWN]` | Notifikasi grafis sistem saat melewati batas luar tembok kota (melengkapi `[OUTSIDE FIELD]` & `[LEAVING TOWN]`) |
+| DoT (damage over time) | DoT (*damage over time*) | Efek *damage* berkelanjutan seiring waktu (`DoT` tegak biasa seperti `HP`, `DPS`, `CC`) |
+| dolma / moussaka / ouzo | *dolma* / *moussaka* / *ouzo* | Tiga sajian khas Yunani di Menon's (nasi-daging bungkus daun anggur, *gratin* daging-kentang-terung panas, & minuman beralkohol herbal yang memutih saat dicampur air) |
+| ponnecorkle | *ponnecorkle* | Hidangan panekuk tipis bangsa *elf* asal Kales'Oh (disantap kaum *forest elf* dengan gula & kayu manis, kaum *dark elf* dengan selai & krim melimpah) |
+| kashiwa mochi / avant-garde / maple | *kashiwa mochi* / *avant-garde* / *maple* | Hidangan kue beras daun ek Jepang (selaras dengan *mochi*) & kata serapan asing (cetak miring) |
+| 2D | 2D | Singkatan dimensi dua (tegak biasa, selaras dengan `3D`) |
+| anise / questline | *anise* / *questline* | Aroma herbal khas *ouzo* (dipertahankan miring demi konteks ketidaktahuan Kirito) & alur rangkaian *quest* (cetak miring, selaras dengan *quest*) |
+| Dominus Nocte / Lord of the Night | **Dominus Nocte** / **Penguasa Malam** | Sebutan kuno bagi ras vampir agung dan abadi di Aincrad; kebal hampir segala racun/obat biasa (termasuk kristal penyembuh/pemurnian), namun lemah terhadap sinar matahari & perak murni |
+| Neusian | **Neusian** / Neusian | Istilah kuno bermakna *"Dia yang tidak berpihak pada siapa pun"* (bukan Lyusulian maupun Kalessian); hinaan terberat bagi kaum Fallen Elf |
+| Ring of Purification | **Ring of Purification** / Ring of Purification | Cincin pemurnian pemberian Yang Mulia Ratu kepada Kizmel yang bahkan tidak sanggup menyembuhkan racun bunga *lobelia* |
+| lobelia | bunga *lobelia* | Tanaman beracun mematikan (1 tetes cukup membunuh manusia/elf); digunakan Kio untuk menidurkan Nirrnir dalam koma demi memperlambat racun perak |
+| balance breaker / splash damage / pocket gopher / glyptodont | *balance breaker* / *splash damage* / *pocket gopher* / *glyptodont* | Istilah gim (perusak keseimbangan gim & *damage* percikan area) serta istilah hewan asing (cetak miring) |
+| Sparkling Wine | "Sparkling Wine" | Nama *item* resmi sampanye hadiah bagi penjudi besar di Volupta Grand Casino |
+| KERUMILA INCENSE / kerumila incense | "KERUMILA INCENSE" / **dupa kerumila** | Dupa dari bunga kerumila kering yang dihaluskan; perkakas pembunuh yang membuat nyala api memancarkan cahaya hijau beracun pelemah target (digunakan keluarga Korloy pada lampu sorot Battle Arena) |
+| Doleful Nocturne | **Doleful Nocturne** / Doleful Nocturne | Nama & wujud sejati Sword of Volupta (bilah hitam setengah transparan bagai obsidian, berarti *"nyanyian malam penuh duka"*, dahulunya pedang milik Falhari); memberi 3 *buff* dahsyat namun menyedot *experience points* penggunanya kecuali dipakai penghuni malam (Dominus/Civis Nocte), dan bila diayunkan dua tangan oleh vampir dapat menembakkan bilah cahaya merah jarak >10 m |
+| greatshield / drakon | *greatshield* / *drakon* | Jenis perisai besar *tank* (selaras dengan *tower shield* & *kite shield*) serta kata Yunani Kuno asal-usul *dragon* (cetak miring) |
+| Civis Nocte / Citizen of the Night | **Civis Nocte** / **Warga Malam** | Status vampir bawahan bagi manusia yang darahnya diisap oleh Dominus Nocte; lebih lemah daripada Penguasa Malam dan tidak dapat menciptakan pengikut baru, namun kebal penalti Doleful Nocturne dan lemah terhadap sinar matahari serta perak |
+| Fire Dragon Blood | **Fire Dragon Blood** / Fire Dragon Blood | *Item* darah naga api segar dalam guci hasil jatuhan Aghyellr khusus pemain yang terlibat *quest* Nirrnir (17 guci diperoleh Kirito, ~10 guci Asuna & Argo); 5 tetes menyembuhkan keracunan perak Nirrnir |
+| fruit punch / thong | *fruit punch* / *thong* | Minuman sari buah campur *sparkling wine* & anggur merah di pesta pantai serta jenis celana renang terbuka yang dipakai Bro Squad (cetak miring, selaras dengan *one-piece* & *tankini*) |
+| dragon's blood potion | ramuan darah naga | Ramuan rahasia keluarga Nachtoy buatan Nirrnir dari campuran Fire Dragon Blood, alkohol kuat, dan herba; 1 dosis per minggu mencegah kelemahan vampir (Kirito membawa 30 botol) |
+| "sun-poisoned" | "keracunan sinar matahari" | Status negatif vampir akibat pantulan sinar matahari pada siang hari (menurunkan seluruh *stats* & menimbulkan *damage* terus-menerus) |
+| cooldown | *cooldown* | Jeda waktu sebelum *skill* atau perangkat teleportasi dapat digunakan kembali (melengkapi *cooldown timer*) |
+| Liberator | **Liberator** / Liberator | Gondola besar 10 penumpang berwarna hijau lumut dan abu-abu gelap milik ALS yang tertambat di dermaga Menara Labirin lantai empat (berbeda kapasitas dengan gondola 6 penumpang **Unleash** di vol. 3) |
+| heir | *heir* | Kata bahasa Inggris yang sempat tidak diketahui Kirito pada kursor Cetrann lalu dijelaskan Asuna sebagai `"pewaris"` |
+| Employment | **"Pengerahan"** / Pengerahan | Kemampuan magis mirip dominasi/pemikat milik penghuni malam (Dominus/Civis Nocte) untuk menundukkan monster; peluang berhasil bergantung selisih kekuatan pengguna dan target (selaras dengan `"pengerahan"` di vol. 8) |
+| cole soup / potage / coleslaw / cauliflower / Yule | sup *cole* / *potage* / *coleslaw* / *cauliflower* / *Yule* | Menu sup kembang kol kental di Kastel Yofel beserta istilah etimologi bahasa asing dalam penjelasan Asuna (cetak miring) |
+| CLAW OF GIANT CRAB | `"CLAW OF GIANT CRAB"` | *Item* capit kepiting raksasa sepanjang ~60 cm jatuhan Scuttle Crab dari dungeon saluran air lantai empat yang diberikan Kirito kepada Mor |
+| Gold Ring | **Gold Ring** / Gold Ring | Cincin emas yang digunakan Kirito untuk menguji apakah Mor sudah tidak keberatan dengan logam setelah dikerahkan |
+| chiton / scuttle | *chiton* / *scuttle* | Gaun putih lipit gaya Yunani kuno buatan Asuna untuk dipakai seusai mandi serta istilah bahasa Inggris melubangi lambung kapal asal-usul nama Scuttle Crab (cetak miring) |
+| clotting of time | pembekuan waktu | Tabu besar kedua suku *elf* ketika seorang *elf* tidak menjalankan peran sosial/derajatnya sehingga waktu hidupnya tidak berputar dan tidak menua |
+| spirit wine | anggur roh | Anggur mistis hasil sulingan getah dan kulit kayu Pohon Suci hitam oleh sang pendeta wanita; konon diminum raja pertama Lyusula hingga kebal segala senjata tajam |
+| Month of Cinnamon / Hazel / Acacia | **Bulan Kayu Manis** (Agustus) / **Bulan Hazel** (September) / **Bulan Akasia** (musim semi) | Nama-nama bulan penanggalan Aincrad yang juga dipakai kaum *elf* sebagai kiasan usia (melengkapi **Bulan Holly** = Desember) |
+| earl / trout | *earl* / *trout* | Gelar bangsawan di atas *viscount* serta nama ikan air tawar asing (cetak miring) |
+| beastman | *beastman* | Ras manusia binatang (misalnya pemilik kedai biji ek bertubuh mungil mirip luwak berbulu cokelat di tingkat dua belas Frieven; cetak miring) |
+| flag mob | *flag mob* | Monster kunci penyelesaian *quest* (termasuk varian langka satu kali kemunculan setara bos; cetak miring) |
+| timer | *timer* | Penghitung waktu pada UI (cetak miring) |
+| Throwing Pick | **Throwing Pick** / Throwing Pick | Nama *item* jarum/pisau lempar spesifik untuk menghentikan gerak monster (melengkapi entri umum *throwing pick*) |
+| stand-alone | *stand-alone* | Istilah gim tunggal/luring (*stand-alone* RPG; cetak miring) |
+| anti-crystal area | area antikristal | Ruangan/zona dungeon tempat kristal teleportasi tidak dapat digunakan |
+| Self (tab) | "Self" | Halaman/tab daftar *item* pribadi pada jendela inventori (berdampingan dengan halaman *item* bersama rekan dekat/pasangan) |
+| red player / orange player | pemain merah / pemain jingga | Status pemain berdasarkan warna *Color Cursor* akibat kejahatan atau *PK* |
+| antidote crystal | kristal penawar racun | *Item* kristal penawar racun instan (melengkapi kristal teleportasi, kristal penyembuh, & kristal pemurnian) |
+| Divine Stone of Returning Soul | **Batu Suci dari Jiwa yang Kembali** / Batu Suci dari Jiwa yang Kembali | *Item* pembangkit langka jatuhan Nicholas the Renegade berwujud batu permata seukuran telur berpendar pelangi; hanya berlaku ±10 detik setelah kematian (diberikan Kirito kepada Klein) |
+| recording crystal | kristal perekam pesan | *Item* kristal perekam suara yang dapat diaktifkan dengan *timer* (digunakan Sachi untuk meninggalkan pesan Natal di halaman *item* bersama) |
+
+## Nama Monster, Bos, & Skill
+*(Gunakan `<strong>` hanya pada kemunculan pertama / perkenalan di bab terkait, selanjutnya tulis biasa.)*
+
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Lizardman Lord | **Lizardman Lord** | Monster level 82 |
+| Frenzied Boar | **Frenzy Boar** | Monster babi hutan biru level satu |
+| Fell Crescent | **Fell Crescent** | *Sword skill* pedang lengkung |
+| Horizontal Square | **Horizontal Square** | *Sword skill* 4-serangan |
+| Reaver | **Reaver** | *Skill* dasar pedang lengkung satu tangan |
+| Kobold / Swamp Kobold | **Kobold** / **Swamp Kobold** | Monster di lantai satu |
+| Little Nepenthe | **Little Nepenthe** | Monster tanaman (varian berbunga & berbuah) |
+| Kagachi the Samurai Lord | **Kagachi the Samurai Lord** | Bos lantai sepuluh |
+| Hiding | **Hiding** | *Skill* menyembunyikan diri |
+| Worm | **Worm** | Monster cacing di luar Horunka |
+| Forest Wasp | **Forest Wasp** | Monster tawon raksasa penyembur racun di sisi timur Hutan Horunka |
+| Yellow Wasp | **Yellow Wasp** | Kerabat level lebih rendah dari Forest Wasp di sekitar Kota Awal |
+| Slant | **Slant** | *Sword skill* tebasan diagonal tunggal pedang lurus satu tangan |
+| Swamp Kobold Rat Hunter / Rat Hunter | **Swamp Kobold Rat Hunter** / Rat Hunter | Monster Kobold kelas terlemah bersenjata tombak tulang |
+| Swamp Kobold Trapper / Trapper | **Swamp Kobold Trapper** / Trapper | Monster Kobold berbahaya bersenjata belati dan kait tali |
+| Weapon Dropper | **Weapon Dropper** | Serangan khusus Swamp Kobold Trapper untuk melucuti senjata pemain |
+| Illfang the Kobold Lord | **Illfang the Kobold Lord** | Bos lantai satu |
+| Large Whip Spider / Whip Spider | **Large Whip Spider** / Whip Spider | Monster serangga pipih berlengan berduri (*Udemushi*) di Gua Horunka |
+| Horizontal | **Horizontal** | *Sword skill* tebasan mendatar satu serangan pedang lurus satu tangan |
+| Antrotherium | **Antrotherium** | Bos beruang raksasa baru di Gua Horunka |
+| Rage Spike | **Rage Spike** | *Sword skill* menerjang pedang lurus satu tangan (terbuka di *proficiency* 50) |
+| Cross Hatch | **Cross Hatch** | *Sword skill* dasar senjata Claw berbentuk silang X |
+| Vertical | **Vertical** | *Sword skill* tebasan vertikal lurus pedang lurus satu tangan |
+| Ruin Kobold Trooper | **Ruin Kobold Trooper** | Monster Kobold level 6 bersenjata kapak di Labirin lantai satu |
+| Linear | **Linear** | *Sword skill* tusukan lurus dasar kategori Rapier |
+| Blacksmithing | **Blacksmithing** | *Skill* pandai besi / penempaan senjata |
+| Ruin Kobold Sentinel | **Ruin Kobold Sentinel** | Monster Kobold berzirah logam & tombak kapak, pengawal Illfang the Kobold Lord |
+| Riding | **Riding** | *Skill* menunggang hewan tunggangan |
+| Tsumuji-guruma ("Spiral Wheel") | **Tsumuji-guruma** ("Roda Pusaran") | *Skill* katana area 360 derajat berefek *stun* milik Illfang |
+| Ukifune ("Rising Ship") | **Ukifune** ("Kapal Terangkat") | *Skill* katana tebasan ke atas pembuka *combo* milik Illfang |
+| Hiougi ("Scarlet Fan") | **Hiougi** ("Kipas Merah Menyala") | *Skill* katana *combo* 3 serangan milik Illfang |
+| Orochi Elite Guard | **Orochi Elite Guard** | Monster samurai pengguna katana di Kastel Seribu Ular (lantai sepuluh) |
+| Tsujikaze ("Cyclone") | **Tsujikaze** ("Angin Puyuh") | *Skill* katana jarak jauh instan milik Illfang |
+| Gengetsu ("Phantom Moon") | **Gengetsu** ("Bulan Semu") | *Skill* katana tebasan atas/bawah acak milik Illfang |
+| Whirlwind | **Whirlwind** | *Skill* kapak dua tangan milik Agil |
+| Howl | **Howl** | *Skill* penarik *aggro* milik para *tank* |
+| Sonic Leap | **Sonic Leap** | *Sword skill* serbuan pedang satu tangan yang bisa dibidik menanjak ke udara |
+| Vertical Arc | **Vertical Arc** | *Sword skill* *combo* 2 serangan berbentuk huruf V milik Kirito |
+| Trembling Ox | **Trembling Ox** | Monster banteng raksasa lantai dua (tinggi bahu >2,5 meter, jangkauan target luas) |
+| Search / Pursuit | **Search** / **Pursuit** | *Skill* pencarian dan modifikasi pelacakan jejak kaki |
+| Meditation | **Meditation** | *Extra Skill* meditasi dari lantai enam (pemulihan HP & pengurangan durasi status negatif) |
+| Martial Arts | **Martial Arts** | *Extra Skill* bela diri tangan kosong dari guru NPC lantai dua |
+| Katana (*skill*) | **Katana** | Kategori *skill* senjata katana (`<strong>` pada perkenalan *skill*; kata benda `katana` tetap tegak biasa) |
+| Red Spotted Beetle | **Red Spotted Beetle** | Monster di pegunungan berbatu timur Marome (sumber material *upgrade* pedang satu tangan) |
+| Throwing Knife | **Throwing Knife** | *Skill* senjata lempar pisau jarak jauh (jumlah pisau terbatas) |
+| Windwasp | **Windwasp** | Monster tawon terbang hitam bergaris hijau (~45 cm) di zona barat lantai dua; sumber Windwasp Needle |
+| Jagged Worm | **Jagged Worm** | Monster cacing berbahaya di sisi selatan zona Windwasp (lantai dua) |
+| Storm Hornet | **Storm Hornet** | Monster tawon terbang varian lebih kuat daripada Windwasp |
+| Flash Blow | **Flash Blow** | *Skill* pukulan dasar kategori Martial Arts |
+| Trembling Cow | **Trembling Cow** | Varian betina dari Trembling Ox di lantai dua; ukurannya hampir dua kali lipat pejantannya, nyaris setara bos |
+| Eavesdropping | **Eavesdropping** | *Skill* menguping menembus pintu tertutup yang kedap suara |
+| Inventory Expansion / Expansion | **Inventory Expansion** / **Expansion** | *Skill* penambah kapasitas ruang inventori pemain |
+| Quick Change | **Quick Change** | Modifikasi *weapon skill* untuk mengganti senjata ke cadangan secara instan |
+| Robbing | **Robbing** | *Skill* milik *mob* penjarah yang langsung menimpa hak kepemilikan *item* |
+| Bullbous Bow | **Bullbous Bow** | Satu-satunya *Field Boss* di lantai dua; banteng raksasa bertanduk empat setinggi hampir 4 meter berdahi bulat menonjol |
+| Parallel Sting | **Parallel Sting** | *Sword skill* dua tusukan kategori Rapier |
+| Lesser Taurus Striker / Taurus | **Lesser Taurus Striker** / Taurus | Monster humanoid berkepala banteng bersenjata palu dua tangan di Menara Labirin lantai dua |
+| Numbing Impact | **Numbing Impact** | *Skill* serangan melumpuhkan milik monster Taurus dan bos lantai dua |
+| Numbing Detonation | **Numbing Detonation** | *Sword skill* khusus milik *Floor Boss* lantai dua berefek *debuff* pelumpuh |
+| Cooking | **Cooking** | *Skill* memasak makanan |
+| One-Handed Sword | **One-Handed Sword** | Kategori *skill* pedang satu tangan |
+| One-Handed Weapon Crafting | **One-Handed Weapon Crafting** | *Skill* penempaan senjata satu tangan |
+| Taurus Ringhurler | **Taurus Ringhurler** | Monster Taurus tangguh di labirin lantai dua; sumber senjata lempar jarak jauh eksentrik |
+| Baran the General Taurus | **Baran the General Taurus** / Jenderal Baran | Sub-bos / bos pembuka lantai dua Aincrad sebelum kemunculan Asterios the Taurus King; menggunakan versi elit serangan khusus ras Taurus |
+| Nato the Colonel Taurus | **Nato the Colonel Taurus** | Pengawal setara bos menengah milik Baran the General Taurus |
+| Asterios the Taurus King | **Asterios the Taurus King** / Raja Asterios | *Floor Boss* sejati lantai dua Aincrad; hitam pekat, bertanduk enam, bermahkota platina, 6 lapis HP, & memiliki serangan napas petir pelumpuh |
+| Taurus Ironguard | **Taurus Ironguard** | Varian monster Taurus berhelm logam berat di labirin lantai dua |
+| Crescent Moon | **Crescent Moon** | *Skill* tendangan vertikal berputar ke belakang kategori Martial Arts |
+| Shooting Star | **Shooting Star** | *Sword skill* serbuan kategori Rapier milik Asuna |
+| Treant Sapling | **Treant Sapling** | Monster pohon muda di Hutan Kabut Bergoyang (lantai tiga); tidak terdeteksi *Search* saat mematung |
+| Elder Treant | **Elder Treant** | Wujud dewasa yang jauh lebih kuat dari Treant Sapling |
+| Forest Elven Hallowed Knight | **Forest Elven Hallowed Knight** | *Mob* elit ksatria *forest elf* setara lantai tujuh |
+| Dark Elven Royal Guard | **Dark Elven Royal Guard** | *Mob* elit pengawal kerajaan *dark elf* setara lantai tujuh |
+| Forest Elven Falconer | **Forest Elven Falconer** | *Mob* penjinak elang *forest elf* lantai tiga yang menyerang dari darat & udara |
+| Dark Elven Wolfhandler | **Dark Elven Wolfhandler** | *Mob* pawang serigala milik pasukan *dark elf* lantai tiga |
+| Thicket Spider | **Thicket Spider** | Monster laba-laba beracun pelompat di Hutan Kabut Bergoyang (lantai tiga) |
+| Copse Spider | **Copse Spider** | Varian monster laba-laba yang lebih besar daripada Thicket Spider di lantai tiga |
+| Nephila Regina / Queen Nephila | **Nephila Regina** / Ratu Nephila | Bos ratu laba-laba gua sarang laba-laba lantai tiga (2 lapis HP; menjatuhkan "Taring Beracun Ratu Laba-Laba") |
+| Oblique | **Oblique** | *Sword skill* tusukan rendah kategori Rapier (jangkauan lebih pendek daripada Linear, daya serang lebih tinggi) |
+| Horizontal Arc | **Horizontal Arc** | *Sword skill* tebasan mendatar dua serangan kategori One-Handed Sword |
+| Roaring Wolf | **Roaring Wolf** | Monster serigala bersurai kuning di lantai tiga yang melolong memanggil kawanannya saat HP turun setengah |
+| Treble Scythe | **Treble Scythe** | *Sword skill* *saber* tingkat tinggi 3 serangan berputar milik ksatria *dark elf* |
+| Tailoring | **Tailoring** | *Skill* kerajinan menjahit pakaian (sempat diambil lalu dicopot Asuna) |
+| Light Metal Armor | **Light Metal Armor** | *Skill* mengenakan zirah logam ringan |
+| Acrobatics | **Acrobatics** | *Skill* kelincahan akrobatik |
+| Weight Limit Expansion | **Weight Limit Expansion** | *Skill* penambah batas bobot barang bawaan |
+| Fishing | **Fishing** | *Skill* memancing ikan |
+| Spotting Bonus | **Spotting Bonus** | *Skill mod* dari *Search* level 100 untuk mendeteksi target bersembunyi |
+| Search Distance Bonus | **Search Distance Bonus** | *Skill mod* dari *Search* level 50 untuk memperluas jangkauan pencarian |
+| Double Cleave | **Double Cleave** | *Sword skill* kapak satu tangan 2 serangan berputar milik Morte |
+| Sharp Nail | **Sharp Nail** | *Sword skill* 3 tebasan vertikal pedang satu tangan milik Kirito |
+| Fallen Elf / Fallen Elf Warrior / Fallen Elf Commander | **Fallen Elf Warrior** / **Fallen Elf Commander** / Fallen Elf | Ras *elf* terbuang berkulit ungu gelap membusuk yang bersekutu dengan kaum *forest elf* |
+| Nerius the Evil Treant | **Nerius the Evil Treant** | *Floor Boss* lantai tiga Aincrad; monster pohon raksasa yang memiliki *skill* racun area luas baru pada versi ritel |
+| Sprint | **Sprint** | *Skill* peningkatan kecepatan berlari milik Asuna |
+| Swimming | **Swimming** | *Skill* berenang (mempercepat renang, mengurangi hambatan air, memperpanjang waktu di bawah air) |
+| Magnatherium | **Magnatherium** | Monster raksasa bertanduk mirip beruang penyembur napas api setinggi ~7,5 meter di hutan tenggara Rovia |
+| Lumber | **Lumber** | *Skill* menebang pohon berukuran besar |
+| Gaudy Nepenthes | **Gaudy Nepenthes** | Monster tanaman di hutan tenggara Rovia |
+| Carpentry | **Carpentry** | *Skill* pertukangan kayu (dapat memulihkan *durability* kapal) |
+| Scuttle Crab | **Scuttle Crab** | Monster kepiting raksasa selebar ~4 meter di dungeon tenggelam lantai empat (titik lemah mulut, memiliki napas gelembung) |
+| Streak | **Streak** | *Sword skill* tebasan diagonal dasar kategori Rapier |
+| Distraction | **Distraction** | *Skill mod* dari *Throwing Knife* untuk mengalihkan perhatian musuh |
+| Biceps Archelon | **Biceps Archelon** / Archelon | *Field Boss* lantai empat Aincrad di danau kaldera; kura-kura air purba berkepala dua sepanjang ~18 meter |
+| Water Moon | **Water Moon** | *Skill* tendangan memutar kaki kiri kategori Martial Arts |
+| Flashing Penetrator | **Flashing Penetrator** | *Sword skill* tusukan teragung kategori Rapier (digunakan Viscount Yofilis) |
+| Wythege the Hippocampus | **Wythege the Hippocampus** | *Floor Boss* lantai empat Aincrad; setengah kuda bersirip cakar & surai tentakel, setengah ikan (6 lapis HP) |
+| Water Inflow | **Water Inflow** | Kemampuan khusus Wythege yang mengunci pintu dari dalam dan membanjiri ruang bos dengan air |
+| Triangular | **Triangular** | *Sword skill* *combo* 3 serangan kategori Rapier (serangan terkuat Asuna per awal lantai lima) |
+| Appraisal | **Appraisal** | *Skill* mengidentifikasi properti *item* yang belum teridentifikasi |
+| Recitation | **Recitation** | *Skill* non-tempur (pelafalan/deklamasi) |
+| Mixing | **Mixing** | *Skill* meramu/pencampuran bahan |
+| Candlepower | **Candlepower** | Efek sihir pada Ring of Candlelight |
+| Mournful Wraith | **Mournful Wraith** | Monster tipe *astral* yang keluar dari sarkofagus di tingkat kedua katakombe lantai lima |
+| Sly Shrewman | **Sly Shrewman** | Monster penjarah mungil (~45 cm) berkulit kebiruan & bermoncong tikus celurut di tingkat ketiga katakombe lantai lima; memiliki *skill* **Robbing** |
+| Moldy Mummy | **Moldy Mummy** | Monster mumi beracun di tingkat kedua katakombe lantai lima |
+| Heavy Armor | **Heavy Armor** | *Skill* mengenakan zirah logam berat (digunakan Liten) |
+| Throwing Weapons | **Throwing Weapons** | Kategori senjata lempar tempat *chakram* berada (selaras dengan **Throwing Knife**) |
+| Fuscus the Vacant Colossus | **Fuscus the Vacant Colossus** / Fuscus | *Floor Boss* lantai lima Aincrad (seluruh ruang bos adalah tubuh *golem*-nya; 6 lapis HP; wajah muncul di langit-langit & lantai mengubah tangga menjadi mulut; pada bilah HP ke-6 berwujud *golem* humanoid setinggi >9 meter) |
+| Snake Samurai | **Snake Samurai** | Monster samurai ular tangguh di labirin lantai sepuluh |
+| Cascade | **Cascade** | *Sword skill* tebasan atas kepala kategori pedang dua tangan milik Hafner |
+| Acute Vault | **Acute Vault** | *Sword skill* serbuan lompatan udara kategori Claw milik Argo |
+| Threatening Roar | **Threatening Roar** | *Taunt skill* pancingan *aggro* kategori **Shield** milik Shivata & Liten |
+| Shield (*skill*) | **Shield** | Kategori *skill* perisai (`<strong>` saat perkenalan *skill*) |
+| Cataract | **Cataract** | *Sword skill* 2 serangan kategori pedang dua tangan milik Hafner |
+| Diagonal Sting | **Diagonal Sting** | *Sword skill* tusukan atas-bawah kategori Rapier milik Asuna |
+| Wall-Running | **Wall-Running** | *Skill* non-sistem berlari menapaki dinding buatan Kirito (3 langkah normal; hingga ~10 langkah dengan Sword of Eventide) |
+| Shortened Skill Delay | **Shortened Skill Delay** | *Skill mod* pedang satu tangan di *proficiency* 150 untuk mempersingkat jeda pasca-*skill* |
+| Critical Rate Increase | **Critical Rate Increase** | *Skill mod* pedang satu tangan di *proficiency* 150 untuk meningkatkan peluang *critical hit* |
+| Kuchina Elite Assassin | **Kuchina Elite Assassin** | Monster ninja ular tangguh di Kastel Seribu Ular (lantai sepuluh), sejajar dengan Orochi Elite Guard |
+| Annoying Wraith | **Annoying Wraith** | Monster hantu *astral* wanita di kediaman rahasia Pithagrus (kursor `"ANNOYING WRAITH"`; titik lemah bintil padat di tengah dada & *debuff* Chillness) |
+| Resentful Wraith | **Resentful Wraith** | Bos hantu *astral* pria berjubah Romawi di gudang kediaman rahasia Pithagrus dengan berbagai *debuff* |
+| Vertical Square | **Vertical Square** | *Sword skill* 4 serangan vertikal pedang satu tangan pada *proficiency* 150 (pasangan Horizontal Square) |
+| Folium | **Folium** | *Sword skill* tebasan langka kategori Rapier pada *proficiency* 150 berbentuk huruf *l* kecil sambung (digunakan Asuna) |
+| Muriqui Snatcher / Muriqui Brawler / Muriqui Nut Thrower | **Muriqui Snatcher** / **Muriqui Brawler** / **Muriqui Nut Thrower** | Monster monyet hutan lantai enam setinggi ~120 cm (kursor `"MURIQUI"`); varian Snatcher memiliki kantong perut & *skill* **Robbing** |
+| Shmargor | **Shmargor** | Naga racun jahat legendaris asal ular pemakan buah Pohon Suci hitam yang kabur ke ujung utara setelah dikalahkan Selm; durinya dipotong Jenderal N'ltzahh |
+| Ichthyoid Cultivator | **Ichthyoid Cultivator** | Monster setengah ikan di menara labirin lantai empat yang kabur di 50% HP (penghasil Ichthyoid Potato) |
+| Living Statue | **Living Statue** | Monster patung hidup di ruang pertama dungeon penghubung lantai enam |
+| Mongolian death worm | *Mongolian death worm* | Monster cacing gurun di ngarai berpasir barat laut lantai enam |
+| Ophiometus | **Ophiometus** | Monster bintang laut raksasa tak terkalahkan di dasar Danau Talpha yang menjulurkan lengan panjang menyeret perenang ke dasar danau |
+| Covetous Ooze | **Covetous Ooze** | Monster *slime* kuning kecokelatan (~1 m) di gua selatan lantai enam bertentakel pencuri senjata; titik lemah inti bening (~2 cm) |
+| Dark Elven Scout | **Dark Elven Scout** | NPC pengawal *dark elf* laki-laki dingin (kursor `'Dark Elf Scout'`) yang menjadi anggota ke-5 *party* faksi *dark elf* bila Kizmel gugur di lantai tiga |
+| Awakening | **Awakening** | *Skill mod* pasif dari *Meditation* pada *proficiency* 500 (deskripsi: *"Memusatkan konsentrasi hingga batas ekstrem dan membangkitkan kekuatan tersembunyi."*) |
+| Shorten Sword Skill Cooldown I | **Shorten Sword Skill Cooldown I** | *Skill mod* One-Handed Sword pada *proficiency* 50 milik Kirito |
+| Increase Critical Hit Chance I / II / III | **Increase Critical Hit Chance I** / **II** / **III** | Rangkaian *skill mod* peningkat peluang *critical hit* pada One-Handed Sword |
+| Relax Equipment Conditions | **Relax Equipment Conditions** | *Skill mod* Martial Arts pada *proficiency* 50 yang memungkinkan aktivasi *skill* bela diri meski tangan dominan memegang senjata |
+| UNKNOWN BURGLAR | "UNKNOWN BURGLAR" | Label kursor NPC penyusup bertopeng & bermasker gas yang ternyata pembunuh bayaran kaum Fallen Elf (bersenjata bilah bulan sabit & jarum Spine of Shmargor) |
+| Fallen Elven Scout | **Fallen Elven Scout** | *Mob* pengintai kaum Fallen Elf pelempar jarum pelumpuh Spine of Shmargor (kursor `"FALLEN ELVEN SCOUT"`) |
+| Empty Wheel | **Empty Wheel** | *Skill* perampasan senjata kategori Martial Arts yang terbuka pada *proficiency* 100 (digunakan Kirito untuk merebut *scimitar* Fallen Elf) |
+| Two-Handed Spear (*skill*) | **Two-Handed Spear** | Kategori *skill* tombak dua tangan (mencakup tombak, *halberd*, trisula, & *glaive*) |
+| Lance (*skill*) | **Lance** | Kategori *skill* senjata *lance* & *guard lance* yang amat langka digunakan pemain (`<strong>` saat perkenalan kategori; benda fisiknya `*lance*`) |
+| Curved Blade (*skill*) | **Curved Blade** | Kategori *skill* senjata bilah lengkung (*scimitar* / *saber*; `<strong>` saat perkenalan kategori) |
+| TENTACLE OF OPHIOMETUS | "TENTACLE OF OPHIOMETUS" | Label kursor tentakel bintang laut raksasa Ophiometus di Danau Talpha |
+| Basalt Morpha | **Basalt Morpha** | *Field Boss* kelabang berzirah batu keras di gua area keempat lantai enam (dikalahkan ALS & DKB setelah zirahnya diurai kubus emas Theano) |
+| Musical Instrument (*skill*) | **Musical Instrument** | *Skill* non-tempur memainkan alat musik (`<strong>` saat perkenalan *skill*) |
+| Swift Lunge | **Swift Lunge** | *Sword skill* tusukan tunggal kategori tombak/tombak-kapak dengan kecepatan tertinggi di gim (digunakan pemimpin *ophidian*) |
+| Counter Parry | **Counter Parry** | Teknik tempur tingkat tinggi menepis arah tusukan *sword skill* lawan pada sudut optimal sambil tetap mendaratkan tebasan balasan (digunakan Kirito dengan Vertical) |
+| The Irrational Cube | **The Irrational Cube** / Irrational Cube | *Floor Boss* lantai enam Aincrad versi ritel (kursor `"THE IRRATIONAL CUBE"`); kubus Rubik emas raksasa 27 petak berangka 1–9 dengan laser bidik & lengan kubus yang zirahnya baru runtuh jika sisi depannya disusun menjadi persegi ajaib (`8,3,4 / 1,5,9 / 6,7,2`) dari meta-sudoku pintu |
+| Irritating Cube | **Irritating Cube** | Nama dan wujud *Floor Boss* lantai enam pada era *beta test* (kubus Rubik raksasa 6 warna klasik) |
+| Two-Handed Lance (*skill*) | **Two-Handed Lance** | Subkategori *skill* tombak *lance* dua tangan yang diduga sedang dilatih Asuna (melengkapi **Two-Handed Spear** & **Lance**) |
+| Verdian Lancer Beetle | **Verdian Lancer Beetle** / Lancer Beetle | Monster kumbang terbang zamrud (~50 cm, kursor `"VERDIAN LANCER BEETLE"`) bertanduk panjang tajam di Dataran Verdia; titik lemah ganglion di bawah perut |
+| Verdian Poison Wasp | **Verdian Poison Wasp** | Monster tawon beracun di Dataran Verdia (versi lebih kuat dari tawon lantai dua) |
+| Greasy Worm Lizard | **Greasy Worm Lizard** | Monster bawah tanah Dataran Verdia yang menyerupai persilangan ular, cacing tanah, dan kadal |
+| Zariegha | Zariegha | Naga Air legendaris yang dikalahkan Pahlawan Falhari |
+| Bouncy Slater | **Bouncy Slater** | Monster kutu bola raksasa (~1 m) bercangkang hitam kebiruan super keras di paruh akhir lantai tujuh; menggulung jadi bola 40 cm dan menyerang dengan pantulan berkecepatan tinggi |
+| Rusty Lykaon | **Rusty Lykaon** | Monster anjing buas berbulu merah gelap berbintik hitam di paruh akhir lantai tujuh (muncul berkelompok 2–3 ekor); kontestan pertandingan pertama malam Battle Arena |
+| Taming (*skill*) | **Taming** | *Extra Skill* penjinak monster yang diduga Kirito terkait dengan kuasa "pengerahan" milik keturunan Falhari |
+| Verdian Rock Boar / Braising Newt | **Verdian Rock Boar** / **Braising Newt** | Dua monster tangguh lantai tujuh (terlalu besar / rawan membakar arena bila dimasukkan ke sangkar Battle Arena) |
+| Hematomelibe / HEMATOMELIBE | **Hematomelibe** / "HEMATOMELIBE" | Monster siput laut pengisap darah tembus pandang (~50 cm, kursor merah muda pucat) di rawa Hutan Looserock; sangat lemah saat sendiri namun datang bergerombol bila mencium darah sesamanya |
+| Lock-picking (*skill*) | **Lock-picking** | *Skill* membongkar kunci |
+| Slashing Ray | **Slashing Ray** | *Sword skill* tingkat elit kategori Curved Blade milik Lavik (tebasan vertikal perak super cepat nan senyap yang membelah palang kunci tanpa suara) |
+| Giant Pincer Rat | **Giant Pincer Rat** | Monster tikus raksasa persilangan babi dan kapibara di sekitar Lectio; gerakannya lamban namun gigitan gigi penjepitnya sanggup mematahkan senjata pemain |
+| ARGENT SERPENT | "ARGENT SERPENT" | Monster ular misterius di kandang ke-5 berjeruji kisi besi rapat bawah tanah keluarga Korloy (belum dikenal Kirito dari era *beta*) |
+| Storm Lykaon / STORM LYKAON | **Storm Lykaon** / "STORM LYKAON" | Wujud asli *lykaon* yang dicat merah keluarga Korloy; varian tingkat tinggi berbulu abu-abu perak berbintik hitam dengan kecepatan ≥2× Rusty Lykaon (kursor cukup merah bagi pemain level 22) yang tidak tercantum di daftar peringkat monster keluarga Nachtoy |
+| Psychokinesis | **Psychokinesis** | *Skill* psikokinesis khayalan yang disebut Kirito secara bercanda |
+| Aghyellr the Igneous Wyrm / Aghyellr | **Aghyellr the Igneous Wyrm** / Aghyellr | *Floor Boss* lantai tujuh Aincrad berwujud naga api raksasa (dilafalkan `"Agiella"`, bukan `"Ahjierre"` seperti dugaan Kirito di *beta*); membutuhkan *raid* >50 pemain saat *beta* dan darah segarnya menjadi satu-satunya penawar racun perak Nirrnir |
+| Scaly Badger / Quad Scissors Crab | **Scaly Badger** / **Quad Scissors Crab** | Pertandingan ke-1 malam Battle Arena: luwak bersisik logam keras (Nachtoy, menang) vs. kepiting bercapit raksasa empat buah (Korloy, pengganti Rusty Lykaon) |
+| Studded Stag Beetle / Squiddy Vine | **Studded Stag Beetle** / **Squiddy Vine** | Pertandingan ke-2 malam Battle Arena: kumbang rusa berpaku perak (Nachtoy) vs. tanaman sepuluh sulur lentur mirip cumi-cumi (Korloy, menang) |
+| Lightning Squirrel / Rocket Gopher | **Lightning Squirrel** / **Rocket Gopher** | Pertandingan ke-3 malam Battle Arena: tupai biru secepat kilat ~40 cm (Nachtoy) vs. tikus tanah penyembur api ekor bak roket (Korloy, menang; plesetan *pocket gopher*) |
+| Bestial Hand / Ferocious Hand | **Bestial Hand** / **Ferocious Hand** | Pertandingan ke-4 malam Battle Arena: krustasea berbentuk tangan manusia raksasa 3× lipat (Nachtoy, spesies dasar berdaya cengkeram kuat, menang) vs. varian warna berkemampuan *stun* (Korloy) |
+| Tiny Glyptodont / Verdian Bighorn | **Tiny Glyptodont** / **Verdian Bighorn** | Pertandingan ke-5 malam Battle Arena: monster raksasa mirip armadilo purba bertempurung gunung & dahi palu (Nachtoy) vs. monster bertanduk melingkar ~1,8 m bertaring tajam dari Dataran Verdia (Korloy, menang sisa 3% HP) |
+| Scyia | **Scyia** | Monster amat langka yang selalu muncul berpasangan di puri dan kastel terbengkalai; kertas hasil pengeringan pasangan Scyia terikat daya mistis sehingga tetesan darah segar di satu lembar muncul pada titik sama di lembar pasangannya (dipakai kaum Fallen Elf & Bardun sebagai peta komunikasi) |
+| Amphicyon | **Amphicyon** | Monster karnivora raksasa purba di pegunungan utara lantai tujuh (dari karnivora punah 20 juta tahun lalu); salah satu monster terkuat lantai tujuh yang menewaskan ayah Kio dan Huazo |
+| Two-Handed Sword (*skill*) | **Two-Handed Sword** | Kategori *skill* pedang dua tangan (selaras dengan **One-Handed Sword**) |
+| Daggers (*skill*) | **Daggers** | Kategori *skill* belati/pisau pendek (selaras dengan **One-Handed Sword** & **Two-Handed Sword**) |
+| Tiny Lurking Spider | **Tiny Lurking Spider** | Monster laba-laba hitam kecil (~5 cm) yang dijinakkan Nirrnir sebagai sistem alarm di dekat pintu rahasia puncak Menara Labirin lantai tujuh |
+| Armor-Plated Monitor | **Armor-Plated Monitor** | Monster biasa terkuat di Menara Labirin lantai tujuh berwujud kadal berlapis sisik logam; kebal kecuali terhadap senjata tumpul kuat, titik lemah tepat di bawah kepala |
+| kelpie / KELPIE | *kelpie* / `"KELPIE"` | Makhluk sihir/kuda air legendaris Danau Yofel berwarna biru murni bersurai & berekor sirip sebening kristal, bersisik halus, berkaki cakar berselaput yang mampu berjalan di atas air (pernah dilihat Kizmel & Tilnel 3 tahun lalu sebelum fajar) |
+| Water Gun | **Water Gun** | *Skill* semprotan air khayalan yang disebut Kirito secara bercanda saat Asuna menjentikkan air ke dahinya di pemandian (selaras dengan **Psychokinesis**) |
+| Morvarc'h the Lake Kelpie / Mor | **Morvarc'h the Lake Kelpie** / **Morvarc'h** / Mor | Monster bos langka *kelpie* Danau Yofel (kursor `"MORVARC'H THE LAKE KELPIE"`, dilafalkan `"Mor-vark"`, dipanggil `"Mor"` oleh Kirito); seukuran unta, biru kehijauan bersirip layaknya ekor ikan mas koki Ryukin; berhasil ditundukkan Kirito lewat tatapan kuasa Pengerahan & diberi makan daging capit Scuttle Crab |
+| Vorpal Strike | **Vorpal Strike** | *Sword skill* serangan tunggal kelas berat pedang satu tangan (*proficiency* 950; kilat merah darah, jangkauan 2× bilah pedang, kekuatan setara tombak dua tangan) |
+| Nicholas the Renegade | **Nicholas the Renegade** / Nicholas | *Flag mob* bos Natal legendaris yang muncul pukul 00.00 tanggal 24 Desember (Bulan Holly) di bawah pohon cemara raksasa; dirumorkan membawa *item* pembangkit |
+| Battle Healing | **Battle Healing** | *Skill* pasif pemulihan HP otomatis milik Kirito selama bertarung |
