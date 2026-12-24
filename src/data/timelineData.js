@@ -534,6 +534,343 @@ export const TIMELINE_DATA = [
   },
   {
     id: 23,
+    date: "1 Januari 2023",
+    event: "Kota Teka-Teki Stachion & Intrik Lantai 6",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 005 | Kanon Aturan Emas - Prolog",
+        title: "Di tengah udara dingin menjelang Lantai 6, Kirito menggoda Asuna yang bersin dan keduanya berspekulasi apakah Lantai 7 akan menjadi surga musim panas abadi.",
+        url: "/progressive-v/kanon-aturan-emas-prolog",
+      },
+      {
+        serie: "Sword Art Online Progressive 005 | Kanon Aturan Emas - Bagian 1",
+        title: "Berteleportasi ke Stachion yang seluruh bangunannya serba kotak dan berpola teka-teki, Kirito dan Asuna mulai mengenal keunikan kota utama Lantai 6 sebelum beristirahat di penginapan.",
+        url: "/progressive-v/kanon-aturan-emas-1",
+      },
+      {
+        serie: "Sword Art Online Progressive 005 | Kanon Aturan Emas - Bagian 2",
+        title: "Pada pagi pertama mereka di Lantai 6, Kirito dan Asuna menjalani quest bersama NPC Cylon hingga kembali berhadapan dengan ancaman pria berponco hitam beserta komplotannya.",
+        url: "/progressive-v/kanon-aturan-emas-2",
+      },
+      {
+        serie: "Sword Art Online Progressive 005 | Kanon Aturan Emas - Bagian 3",
+        title: "Kembali ke Stachion yang sudah dipadati pemain dan penuh pintu berteka-teki, Kirito dan Asuna menemui para tokoh garis depan untuk membahas masa depan bendera guild hasil drop Boss Lantai 5.",
+        url: "/progressive-v/kanon-aturan-emas-3",
+      },
+      {
+        serie: "Sword Art Online Progressive 005 | Kanon Aturan Emas - Bagian 4",
+        title: "Selepas meninggalkan penginapan Pegasus Hoof, Kirito dan Asuna merenungkan respons para pemimpin garis depan soal penggabungan bendera guild sebelum mengakhiri hari pertama mereka di Lantai 6.",
+        url: "/progressive-v/kanon-aturan-emas-4",
+      },
+    ]
+  },
+  {
+    id: 24,
+    date: "2 Januari 2023",
+    event: "Penelusuran Misteri Cylon (Lantai 6)",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 005 | Kanon Aturan Emas - Bagian 5",
+        title: "Memulai hari 2 Januari dengan memilah inventori barang peninggalan mendiang Cylon, Kirito dan Asuna melangkah lebih dalam menelusuri misteri quest Lantai 6 sembari Kirito meneguhkan tekad menjaga rekannya.",
+        url: "/progressive-v/kanon-aturan-emas-5",
+      },
+    ]
+  },
+  {
+    id: 25,
+    date: "3 Januari 2023",
+    event: "Quest Kunci Akik & Kastel Galey",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 6",
+        title: "Terbangun lebih awal untuk menemui Kizmel, Kirito dan Asuna menjalani misi bersama sang ksatria Dark Elf hingga menikmati pemandangan senja penuh haru di Lantai 6.",
+        url: "/progressive-vi/kanon-aturan-emas-6",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 7",
+        title: "Laporan kepada Count Galeyon menuntaskan quest 'Kunci Akik' sekaligus memberi Kizmel waktu libur sehari pada 4 Januari, sementara Kirito menitipkan info bos kelabang baru kepada Argo.",
+        url: "/progressive-vi/kanon-aturan-emas-7",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 8",
+        title: "Di kamar tamu Kastel Galey, Kizmel menyambut Kirito dan Asuna yang baru saja berbincang dengan party Quask, yang mengungkap bahwa Tuan Cylon mendadak menghilang sejak malam 1 Januari.",
+        url: "/progressive-vi/kanon-aturan-emas-8",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 9",
+        title: "Curiga bahwa hilangnya Cylon berkaitan dengan penyergapan komplotan Morte, Kirito, Asuna, dan Kizmel bergegas kembali menelusuri kediaman sang tuan tanah di Stachion.",
+        url: "/progressive-vi/kanon-aturan-emas-9",
+      },
+    ]
+  },
+  {
+    id: 26,
+    date: "4 – 5 Januari 2023",
+    event: "Serangan Fallen Elf & Penaklukan Boss Lantai 6",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 10",
+        title: "Gagal menemukan Theano maupun benda penting di bawah kediaman Cylon setelah bertanya kepada Terro, ketenangan di Kastel Galey mendadak pecah oleh dentang lonceng bahaya.",
+        url: "/progressive-vi/kanon-aturan-emas-10",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 11",
+        title: "Pertempuran pecah di halaman Kastel Galey akibat serangan Fallen Elf, sementara seorang pemain yang putus asa mengungkap bahwa rekan-rekannya telah diracun dan ditawan.",
+        url: "/progressive-vi/kanon-aturan-emas-11",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 12",
+        title: "Usai membantu Count Melan Gus Galeyon menumpas sisa penyerang Fallen Elf di halaman kastel, Kirito dan Asuna berpisah sementara dengan Kizmel untuk menuju arah selatan.",
+        url: "/progressive-vi/kanon-aturan-emas-12",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 13",
+        title: "Menyeberangi padang tandus bersama Myia hingga tiba di tepi Danau Talpha menjelang senja, pasukan raid akhirnya bersiap dan Kibaou membuka pintu ruang boss Lantai 6 pada pukul 21.00.",
+        url: "/progressive-vi/kanon-aturan-emas-13",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 14",
+        title: "Di ruang boss segi lima berukir bintang raksasa di puncak Menara Labirin Lantai 6, pertarungan sengit berlangsung hingga tuntas dan menguras tenaga Kirito yang segera dihampiri Asuna, Myia, Argo, dan Theano.",
+        url: "/progressive-vi/kanon-aturan-emas-14",
+      },
+      {
+        serie: "Sword Art Online Progressive 006 | Kanon Aturan Emas - Bagian 15",
+        title: "Pukul 00.40 dini hari 5 Januari, Kirito dan Asuna kembali ke alun-alun Stachion yang telah lengang usai gerbang teleportasi Lantai 7 aktif, menutup perjalanan Lantai 6 dengan lega.",
+        url: "/progressive-vi/kanon-aturan-emas-15",
+      },
+    ]
+  },
+  {
+    id: 27,
+    date: "5 Januari 2023",
+    event: "Memasuki Lantai 7 & Kota Kasino Volupta",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 1",
+        title: "Berteleportasi ke Lantai 7 yang bersuhu terik bagaikan musim panas abadi, Kirito dan Asuna sepakat meng-upgrade perlengkapan mereka terlebih dahulu sebelum memulai penjelajahan.",
+        url: "/progressive-vii/rapsodi-panas-membara-1",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 2",
+        title: "Memeriksa status skill serta perlengkapan terbaru mereka pada 5 Januari, Kirito dan Asuna bergegas melintasi jalan berbatu menuju kota kasino Volupta menjelang senja.",
+        url: "/progressive-vii/rapsodi-panas-membara-2",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 3",
+        title: "Melintasi Dataran Verdia hingga tiba di kota pesisir Volupta yang megah beratap biru, Kirito dan Asuna bertemu kembali dengan Argo yang merekomendasikan penginapan terbaik.",
+        url: "/progressive-vii/rapsodi-panas-membara-3",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 4",
+        title: "Memesan kamar suite platinum di Ambermoon Inn bersama Argo, Kirito menjelaskan kepada Asuna tentang Battle Arena—koloseum pertarungan monster yang dulu menguras hartanya saat beta test.",
+        url: "/progressive-vii/rapsodi-panas-membara-4",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 5",
+        title: "Seusai beristirahat dan melatih skill Meditation di penginapan, Kirito, Asuna, dan Argo bersiap mendatangi Grand Casino dengan janji untuk tidak ikut memasang taruhan.",
+        url: "/progressive-vii/rapsodi-panas-membara-5",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 6",
+        title: "Mencurigai kemenangan beruntun ALS dan DKB di Battle Arena, Kirito, Asuna, dan Argo bertemu dengan Nirrnir sang pengelola muda kasino beserta pengawalnya, Kio.",
+        url: "/progressive-vii/rapsodi-panas-membara-6",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 7",
+        title: "Setelah meninggalkan ruangan Nirrnir, Argo memantau jalannya taruhan hingga membawa kabar bahwa ALS dan DKB sama-sama kalah telak dan kehilangan lebih dari lima puluh ribu chip di laga terakhir.",
+        url: "/progressive-vii/rapsodi-panas-membara-7",
+      },
+    ]
+  },
+  {
+    id: 28,
+    date: "6 Januari 2023",
+    event: "Pelarian Istana Pohon Harin & Ramuan Narsos",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 8",
+        title: "Terbangun pada pukul 02.00 dini hari di penginapan, Kirito tak lagi bisa memejamkan mata memikirkan jadwal padat esok pagi dan merenungkan kesehariannya di Aincrad.",
+        url: "/progressive-vii/rapsodi-panas-membara-8",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 9",
+        title: "Berangkat pukul 03.10 menuju Hutan Looserock untuk menemui Kizmel dan mengumpulkan buah narsos, Kirito dan Asuna justru mendadak ditangkap prajurit Dark Elf atas tuduhan bersekongkol mencuri kunci suci.",
+        url: "/progressive-vii/rapsodi-panas-membara-9",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 10",
+        title: "Dijebloskan ke sel kayu di Istana Pohon Harin, Kirito dan Asuna menyusun rencana pelarian bersama seorang Dark Elf berjanggut untuk membongkar kebenaran dengan pedang.",
+        url: "/progressive-vii/rapsodi-panas-membara-10",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 11",
+        title: "Berhasil meloloskan diri dari sel dan menuruni dinding batang pohon setinggi 45 meter dengan tali tipis pada pukul 07.00 pagi, Kirito meminta bantuan Kizmel untuk misi lanjutan menuju Volupta.",
+        url: "/progressive-vii/rapsodi-panas-membara-11",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 12",
+        title: "Argo berkenalan langsung dengan Kizmel sembari mereka mengumpulkan batu wurtz di dasar sungai, disusul momen jenaka saat Kirito harus memeras dua puluh buah narsos.",
+        url: "/progressive-vii/rapsodi-panas-membara-12",
+      },
+      {
+        serie: "Sword Art Online Progressive 007 | Rapsodi Panas Membara - Bagian 13",
+        title: "Menunggu Kio merebus ramuan dari sari buah narsos dan batu wurtz di Grand Casino, Kirito mencemaskan kemungkinan komplotan pria berponco hitam telah mulai menghasut para NPC.",
+        url: "/progressive-vii/rapsodi-panas-membara-bagian-13",
+      },
+    ]
+  },
+  {
+    id: 29,
+    date: "6 Januari 2023",
+    event: "Penyelidikan Arena & Pertaruhan Grand Casino",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 14",
+        title: "Saat Kirito menyelidiki secara terpisah, Asuna, Argo, dan Kizmel menerima ajakan Nirrnir bersantai di fasilitas spa Grand Casino dan menikmati momen akrab sejenak.",
+        url: "/progressive-viii/rapsodi-panas-membara-14",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 15",
+        title: "Menyusup seorang diri di tengah teriknya Lantai 7, Kirito menemukan dan berusaha menolong seekor monster lykaon berkalung rantai besi yang terluka parah.",
+        url: "/progressive-viii/rapsodi-panas-membara-15",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 16",
+        title: "Argo dan Kio tiba lima belas menit kemudian untuk membantu Kirito menyelamatkan sang lykaon, sambil mendiskusikan dugaan di balik manipulasi pertarungan arena.",
+        url: "/progressive-viii/rapsodi-panas-membara-16",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 17",
+        title: "Kembali memasuki gerbang barat Volupta bersama Kio yang mengenakan jubah bertudung khusus, kelompok tersebut mencocokkan petunjuk mengenai lorong kandang bawah tanah.",
+        url: "/progressive-viii/rapsodi-panas-membara-17",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 18",
+        title: "Menunggu keluarga Korloy menghubungi Nirrnir, Kirito, Asuna, Kizmel, dan Argo menyempatkan diri makan siang di luar Grand Casino sebelum sesi siang arena usai.",
+        url: "/progressive-viii/rapsodi-panas-membara-18",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 19",
+        title: "Saat rencana pemeriksaan kandang hendak membongkar kecurangan arena, sebuah serangan tak terduga membuat Nirrnir Nachtoy ambruk ke pelukan Kio sambil menyebut nama Bardun.",
+        url: "/progressive-viii/rapsodi-panas-membara-19",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 20",
+        title: "Mengungkap bahwa seekor ular kecil telah melumpuhkan Nirrnir, Kirito bersama Asuna, Argo, Kizmel, dan Kio merancang siasat balasan untuk memancing Bardun keluar.",
+        url: "/progressive-viii/rapsodi-panas-membara-20",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 21",
+        title: "Mengumpulkan modal perang 200.000 Cor dan menyamar memakai topeng ke sesi malam Battle Arena pukul 21.00, Kirito dan Asuna dikejutkan oleh teriakan penuh amarah dari kerumunan bar.",
+        url: "/progressive-viii/rapsodi-panas-membara-21",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 22",
+        title: "Kirito menyerahkan serpihan Kerumila Incense yang ditemukannya di arena kepada Kio sebagai petunjuk krusial, diakhiri gurauan ringan dengan Asuna di penginapan.",
+        url: "/progressive-viii/rapsodi-panas-membara-22",
+      },
+    ]
+  },
+  {
+    id: 30,
+    date: "7 Januari 2023",
+    event: "Pengejaran Melintasi Padang Tulang (Lantai 7)",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 23",
+        title: "Pukul 08.00 pagi 7 Januari, party beranggotakan enam orang termasuk Kio yang menggendong Nirrnir yang masih koma melintasi Padang Tulang di barat Lantai 7 untuk melacak dua sosok misterius menuju lembah.",
+        url: "/progressive-viii/rapsodi-panas-membara-23",
+      },
+    ]
+  },
+  {
+    id: 31,
+    date: "8 Januari 2023",
+    event: "Penaklukan Boss Lantai 7 & Kutukan Vampir",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 24",
+        title: "Terbangun menjelang dimulainya operasi raid, Kirito dan rekan-rekannya bersiaga di depan ruang boss Lantai 7 ketika gemuruh langkah pasukan garis depan akhirnya tiba.",
+        url: "/progressive-viii/rapsodi-panas-membara-24",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 25",
+        title: "Menghadapi tatapan mematikan dan semburan api biru Aghyellr the Igneous Wyrm, pasukan raid berjuang sengit hingga Kirito melancarkan serangan pemungkas yang menumbangkan Boss Lantai 7.",
+        url: "/progressive-viii/rapsodi-panas-membara-25",
+      },
+      {
+        serie: "Sword Art Online Progressive 008 | Rapsodi Panas Membara - Bagian 26",
+        title: "Pada pukul 21.00 malam 8 Januari di pantai pribadi Volupta Grand Casino, Kirito yang kini terkena kutukan lemah terhadap sinar matahari menikmati malam tenang bersama rekan-rekannya di bawah sinar bulan.",
+        url: "/progressive-viii/rapsodi-panas-membara-26",
+      },
+    ]
+  },
+  {
+    id: 32,
+    date: "9 Januari 2023",
+    event: "Kembali ke Lantai 4 & Kastel Yofel",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 1",
+        title: "Merasakan gigi taring atasnya memanjang akibat kutukan, Kirito bersiap bersama Asuna dan Kizmel di safe room Menara Labirin Lantai 7 sebelum berangkat pada pukul 02.30 dini hari.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-1",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 2",
+        title: "Meninggalkan Menara Labirin Lantai 7 yang terasa dingin sepeninggal Aghyellr, Kirito, Asuna, dan Kizmel berpacu dengan waktu untuk kembali menuju Kastel Yofel di Lantai 4.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-2",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 3",
+        title: "Membuka pintu rahasia menggunakan Spine of Shmargor, rombongan Kirito menemui seorang mantan komandan yang meminta Viscount Yofilis dibawa menemuinya seorang diri malam itu.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-3",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 4",
+        title: "Berlayar menembus kabut pagi Danau Yofel hingga tiba di Kastel Yofel, Kirito akhirnya terlelap kelelahan dengan rasa tenang mengetahui Asuna berada di sisinya.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-4",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 5",
+        title: "Terbangun panik pada pukul 17.52 setelah tertidur hampir dua belas jam penuh pada 9 Januari, Kirito merancang rencana memanfaatkan kabut tebal perbatasan instance Danau Yofel.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-5",
+      },
+    ]
+  },
+  {
+    id: 33,
+    date: "9 Januari 2023",
+    event: "Misteri Danau Yofel & Reuni Tak Terduga",
+    items: [
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 6",
+        title: "Pukul 20.00 malam, Kirito dan Asuna melaju menaiki gondola Tilnel menuju kabut perbatasan instance Danau Yofel dan berhadapan dengan makhluk kelpie bernama Mor.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-6",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 7",
+        title: "Menunggangi punggung Mor melintasi perairan, Kirito dan Asuna mendengar kisah tragedi 272 tahun silam tentang sosok bangsawan yang terseret tenggelam ke dasar danau.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-7",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 8",
+        title: "Usai berbincang dengan Asuna mengenai kemungkinan NPC ber-AI setingkat AGI seperti Kizmel, Nirrnir, dan Yofilis, Kirito memisahkan diri menunggangi Mor menuju Menara Labirin.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-8",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 9",
+        title: "Memberi Mor tujuh porsi kepiting sungai goreng di dermaga Menara Labirin Lantai 4, Kirito kemudian terlibat pertarungan menguras mental melawan Kysarah sebelum bergegas menuju Karluin.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-9",
+      },
+      {
+        serie: "Sword Art Online Progressive 009 | Nokturnal Pantulan Bulan Biru - Bagian 10",
+        title: "Mendapat kabar bahwa Asuna dan Kizmel berhasil mencuri dengar informasi krusial dari markas Fallen Elf, Kirito tiba di Karluin dan tertegun saat tak terduga bertemu kembali dengan Klein.",
+        url: "/progressive-ix/nokturnal-pantulan-bulan-biru-10",
+      },
+    ]
+  },
+  {
+    id: 34,
     date: "17 Oktober 2024",
     event: "Garis Depan Lantai 74",
     items: [
