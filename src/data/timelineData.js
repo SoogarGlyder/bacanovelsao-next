@@ -871,6 +871,40 @@ export const TIMELINE_DATA = [
   },
   {
     id: 34,
+    date: "April – Juni 2023",
+    event: "Tragedi Guild Moonlit Black Cats",
+    items: [
+      {
+        serie: "Sword Art Online 002: Aincrad II | Rusa Kutub Berhidung Merah - Bagian 2",
+        title: "Menyembunyikan level aslinya untuk bergabung dengan guild Moonlit Black Cats, Kirito merasakan kehangatan kebersamaan bersama Sachi dan rekan-rekannya sebelum tragedi ruang jebakan merenggut semuanya.",
+        url: "/aincrad-ii/rusa-kutub-hidung-merah-2",
+      },
+    ]
+  },
+  {
+    id: 35,
+    date: "19 – 25 Desember 2023",
+    event: "Rusa Kutub Berhidung Merah & Malam Natal",
+    items: [
+      {
+        serie: "Sword Art Online 002: Aincrad II | Rusa Kutub Berhidung Merah - Bagian 1",
+        title: "Berburu monster semut raksasa seorang diri dengan sword skill baru Vorpal Strike demi menaikkan level, Kirito kembali bertemu Klein yang mengkhawatirkan tekadnya mengejar rumor item pembangkit.",
+        url: "/aincrad-ii/rusa-kutub-hidung-merah-1",
+      },
+      {
+        serie: "Sword Art Online 002: Aincrad II | Rusa Kutub Berhidung Merah - Bagian 3",
+        title: "Setelah memaksakan diri menaikkan level hingga level 70 tanpa tidur selama empat hari menjelang Natal, Kirito melangkah seorang diri menantang bos event Natal Nicholas the Renegade di tengah salju.",
+        url: "/aincrad-ii/rusa-kutub-hidung-merah-3",
+      },
+      {
+        serie: "Sword Art Online 002: Aincrad II | Rusa Kutub Berhidung Merah - Bagian 4",
+        title: "Berhasil menumbangkan Nicholas the Renegade dengan sisa HP di zona merah dan menerima kenyataan pahit soal item pembangkit, Kirito akhirnya mendengarkan pesan suara terakhir peninggalan Sachi pada malam Natal.",
+        url: "/aincrad-ii/rusa-kutub-hidung-merah-4",
+      },
+    ]
+  },
+  {
+    id: 36,
     date: "17 Oktober 2024",
     event: "Garis Depan Lantai 74",
     items: [

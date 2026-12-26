@@ -148,7 +148,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
   - `src/app/blog/[slug]/BlogClient.jsx` (gunakan `RichContentRenderer` & ekstraktor TOC yang bebas bug `[object-object]`)
 
 ### 2.3 Langkah Perubahan Konkret
-1. **Sinkronisasi Daftar Seri (`src/constants/series.js`):** Definisikan seluruh 8 seri (`main`, `progressive`, `ggo`, `clover`, `anthology`, `gourmet`, `mystery`, `alternative`) di satu file dan gunakan di `NovelForm.jsx`, `Header.jsx`, dan `CategoryFilter.jsx`.
+1. **Sinkronisasi Daftar Seri (`src/constants/series.js`):** Definisikan seluruh 8 seri (`main`, `progressive`, `ggo`, `clover`, `anthology`, `gourmet`, `mystery`, `side`) di satu file dan gunakan di `NovelForm.jsx`, `Header.jsx`, dan `CategoryFilter.jsx`.
 2. **Penyatuan Sanitizer & `RichContentRenderer.jsx`:**
    - Di `src/lib/sanitizeContent.js`: pertahankan seluruh tag dan atribut yang dibutuhkan konten existing (`img`, `div`, `span`, `br`, `hr`, `h2`, `h3`, `blockquote`, `ul`, `ol`, `li`, `b`, `strong`, `i`, `em`, `a`, `p`, serta atribut `class`, `style`, `id`, `data-math`, `src`, `alt`, `width`, `height`, `title`, `href`, `target`). Pertahankan konversi `\n` menjadi spacer `<div style="height: 0.75em;"></div>`.
    - Di `src/components/RichContentRenderer.jsx`:
@@ -194,7 +194,7 @@ Dokumen ini merupakan cetak biru (blueprint) eksekusi refactoring bertahap untuk
 ### 3.3 Langkah Perubahan Konkret
 1. **SSR + ISR Beranda & Crawlability Seluruh Seri (`HomeCatalog.jsx`):**
    - `src/app/page.jsx` mengambil seluruh daftar novel dari semua 8 seri (hanya field kartu: `title`, `novel_slug`, `serie`, `cover_image`, `last_updated`) di server dan merender `HomeCatalog`.
-   - **Catatan Pengaman Crawlability Tab Non-`main`:** Agar novel dari seri selain `main` (`progressive`, `ggo`, `alternative`, dll.) tetap 100% ditemukan crawler tanpa mengorbankan canonical `/`, `HomeCatalog.jsx` tetap me-render seluruh daftar `<Link href="/[novelSlug]">` dari ke-8 seri di dalam HTML SSR awal (menyembunyikan grup seri yang tidak aktif menggunakan CSS class/`hidden`, bukan meng-unmount dari DOM), sekaligus mendukung query opsional `/?serie=<id>` melalui `<Link>` pada tab `CategoryFilter` (dengan `<link rel="canonical" href="https://www.linkstart.id/" />` tetap mengarah ke root `/`). Hasilnya: Googlebot langsung menemukan seluruh novel dari semua seri dalam 1 hop dari Beranda, dan perpindahan tab di browser tetap `0 ms`.
+   - **Catatan Pengaman Crawlability Tab Non-`main`:** Agar novel dari seri selain `main` (`progressive`, `ggo`, `side`, dll.) tetap 100% ditemukan crawler tanpa mengorbankan canonical `/`, `HomeCatalog.jsx` tetap me-render seluruh daftar `<Link href="/[novelSlug]">` dari ke-8 seri di dalam HTML SSR awal (menyembunyikan grup seri yang tidak aktif menggunakan CSS class/`hidden`, bukan meng-unmount dari DOM), sekaligus mendukung query opsional `/?serie=<id>` melalui `<Link>` pada tab `CategoryFilter` (dengan `<link rel="canonical" href="https://www.linkstart.id/" />` tetap mengarah ke root `/`). Hasilnya: Googlebot langsung menemukan seluruh novel dari semua seri dalam 1 hop dari Beranda, dan perpindahan tab di browser tetap `0 ms`.
 2. **Invalidasi Cache ISR & Kepatuhan Signature Cache Next.js `16.x`:**
    - **Catatan Pengaman Next.js 16.x (Terverifikasi dari `node_modules/next/cache.d.ts` & `revalidate.js`):**
      - `unstable_cache(cb, keyParts, { revalidate, tags })` didukung penuh dari `'next/cache'`.

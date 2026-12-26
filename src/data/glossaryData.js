@@ -10959,6 +10959,116 @@ export const GLOSSARY_DATA = [
       "Battle Healing"
     ],
     "sourceHash": "9ac4a5064995"
+  },
+  {
+    "id": "silica",
+    "term": "Silica",
+    "originalTerm": "Silica",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Progressive",
+      "ALO",
+      "Alicization"
+    ],
+    "description": "Gadis berusia 12 tahun pengguna belati yang memenangkan NerveGear dari undian daring; sempat mengalami perundungan di sekolah dunia nyata sebelum memulai petualangannya di Aincrad lewat penemuan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal.",
+    "relatedWikiSlug": "silica",
+    "aliases": [
+      "Silica",
+      "Ayano Keiko",
+      "Keiko Ayano"
+    ],
+    "sourceHash": "130bdab5a0ba"
+  },
+  {
+    "id": "pina",
+    "term": "Pina",
+    "originalTerm": "Pina",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Kucing berbulu abu-abu peliharaan Silica di dunia nyata sekaligus nama sementara yang ia berikan kepada kucing abu-abu yang dikejarnya di Kota Awal, yang kelak juga menjadi nama naga berbulu familiar miliknya di Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Pina"
+    ],
+    "sourceHash": "b7c8cac2530b"
+  },
+  {
+    "id": "lisbeth",
+    "term": "Lisbeth (Shinozaki Rika)",
+    "originalTerm": "Lisbeth / Shinozaki Rika",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Progressive",
+      "ALO",
+      "Alicization"
+    ],
+    "description": "Gadis pengguna gada sekaligus pandai besi terampil di Aincrad yang sempat terpuruk tiga minggu setelah insiden SAO dimulai sebelum bangkit kembali berkat tekad Asuna di tengah hujan.",
+    "relatedWikiSlug": "lisbeth",
+    "aliases": [
+      "Lisbeth / Shinozaki Rika",
+      "Lisbeth",
+      "Shinozaki Rika",
+      "Rika Shinozaki",
+      "Liz"
+    ],
+    "sourceHash": "6818977566f5"
+  },
+  {
+    "id": "alun-alun-gerbang-teleportasi",
+    "term": "Alun-Alun Gerbang Teleportasi",
+    "originalTerm": "Teleport Gate Plaza",
+    "category": "Lokasi",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Alun-alun utama di sekitar gerbang teleportasi Kota Awal tempat seluruh sepuluh ribu pemain dikumpulkan secara paksa pada hari pertama insiden SAO.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Teleport Gate Plaza",
+      "Alun-Alun Gerbang Teleportasi"
+    ],
+    "sourceHash": "6ef90940264f"
+  },
+  {
+    "id": "outer-field",
+    "term": "Field Luar (Outer Field)",
+    "originalTerm": "Outer Field / field",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Area perburuan terbuka di luar gerbang kota Aincrad yang dihuni monster dan berada di luar zona aman, melengkapi peringatan sistem [OUTSIDE FIELD].",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Outer Field / field",
+      "Outer Field",
+      "field luar / field",
+      "field luar"
+    ],
+    "sourceHash": "a91abdfb5595"
+  },
+  {
+    "id": "green-worm",
+    "term": "Green Worm",
+    "originalTerm": "Green Worm",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Salah satu monster paling lemah yang berkeliaran di field luar sekitar Kota Awal pada lantai pertama Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Green Worm"
+    ],
+    "sourceHash": "948630a8adfe"
   }
 ];
 
@@ -11055,5 +11165,6 @@ export const IGNORED_GLOSSARY_TERMS = [
   "timer",
   "stand-alone",
   "Psychokinesis",
-  "Water Gun"
+  "Water Gun",
+  "randoseru"
 ];

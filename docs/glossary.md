@@ -85,6 +85,9 @@
 | Keita | Keita | Aku / Kau (awal: Kami / Anda) | Ketua guild Moonlit Black Cats (pengguna tongkat dua tangan, teman satu klub komputer SMP di dunia nyata); ramah, idealis; bunuh diri melompat dari tepi Aincrad setelah seluruh anggotanya tewas di ruang perangkap |
 | Tetsuo | Tetsuo | Aku / Kita | Anggota Moonlit Black Cats pengguna gada dan perisai (satu-satunya penyerang depan sebelum Kirito bergabung); tewas di ruang perangkap antikristal |
 | Sachi | Sachi | Aku / Kau (awal: Aku / Anda) | Satu-satunya anggota perempuan Moonlit Black Cats berambut hitam sebahu (pengguna tombak panjang dua tangan); pendiam, penakut, amat takut mati; gugur di ruang perangkap antikristal |
+| Silica | Silica | Aku / Kau | Narator `audio-drama/silica-edition`; gadis berusia 12 tahun pengguna belati yang memenangkan NerveGear dari undian *online*; sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal |
+| Pina | Pina | — | Kucing berbulu abu-abu peliharaan Silica di dunia nyata (sekaligus nama sementara yang diberikan Silica kepada kucing abu-abu yang dikejarnya di Kota Awal) |
+| Lisbeth / Shinozaki Rika | Lisbeth / Shinozaki Rika | Aku / Kau | Narator `audio-drama/lisbeth-edition`; gadis pengguna gada yang sempat terpuruk tiga minggu setelah SAO dimulai sebelum tergerak kembali oleh tekad Asuna di tengah hujan; urutan nama Jepang Shinozaki Rika |
 
 ## Dunia, Tempat, & Organisasi
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -190,6 +193,7 @@
 | Moonlit Black Cats | **Moonlit Black Cats** / Moonlit Black Cats | Mantan guild Kirito yang seluruh anggotanya selain dirinya gugur akibat alarm perangkap peti harta karun setengah tahun sebelumnya |
 | Divine Dragons Alliance | **Divine Dragons Alliance** / Divine Dragons Alliance | Salah satu guild besar garis terdepan di Aincrad |
 | Forest of Wandering | **Hutan Kelana** / Hutan Kelana | Hutan labirin di lantai 35 Aincrad berpetak persegi yang dapat meneleportasikan pemain secara acak; lokasi pohon cemara raksasa tempat kemunculan Nicholas the Renegade |
+| Teleport Gate Plaza | Alun-Alun Gerbang Teleportasi | Alun-alun di sekitar gerbang teleportasi Kota Awal tempat seluruh pemain dikumpulkan secara paksa pada hari pertama SAO |
 
 ## Perangkat Keras & Teknologi VR
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -572,6 +576,8 @@
 | antidote crystal | kristal penawar racun | *Item* kristal penawar racun instan (melengkapi kristal teleportasi, kristal penyembuh, & kristal pemurnian) |
 | Divine Stone of Returning Soul | **Batu Suci dari Jiwa yang Kembali** / Batu Suci dari Jiwa yang Kembali | *Item* pembangkit langka jatuhan Nicholas the Renegade berwujud batu permata seukuran telur berpendar pelangi; hanya berlaku ±10 detik setelah kematian (diberikan Kirito kepada Klein) |
 | recording crystal | kristal perekam pesan | *Item* kristal perekam suara yang dapat diaktifkan dengan *timer* (digunakan Sachi untuk meninggalkan pesan Natal di halaman *item* bersama) |
+| randoseru | *randoseru* | Tas punggung kulit berbentuk kotak khas siswa sekolah dasar di Jepang (cetak miring) |
+| Outer Field / field | *field* luar / *field* | Area perburuan terbuka di luar gerbang kota (melengkapi `[OUTSIDE FIELD]`) |
 
 ## Nama Monster, Bos, & Skill
 *(Gunakan `<strong>` hanya pada kemunculan pertama / perkenalan di bab terkait, selanjutnya tulis biasa.)*
@@ -770,3 +776,4 @@
 | Vorpal Strike | **Vorpal Strike** | *Sword skill* serangan tunggal kelas berat pedang satu tangan (*proficiency* 950; kilat merah darah, jangkauan 2× bilah pedang, kekuatan setara tombak dua tangan) |
 | Nicholas the Renegade | **Nicholas the Renegade** / Nicholas | *Flag mob* bos Natal legendaris yang muncul pukul 00.00 tanggal 24 Desember (Bulan Holly) di bawah pohon cemara raksasa; dirumorkan membawa *item* pembangkit |
 | Battle Healing | **Battle Healing** | *Skill* pasif pemulihan HP otomatis milik Kirito selama bertarung |
+| Green Worm | **Green Worm** | Salah satu monster terlemah di *field* luar Kota Awal (lantai satu) |
