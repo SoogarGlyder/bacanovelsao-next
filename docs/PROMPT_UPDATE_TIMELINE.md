@@ -54,9 +54,17 @@ Sebelum menyisipkan hasil `missing_chapters` ke `TIMELINE_DATA`, wajib terapkan 
 
 ### Langkah 4 — Jaga Konsistensi Format & Gaya Bahasa
 - Ikuti struktur objek `TIMELINE_DATA` di `src/data/timelineData.js` tanpa merusak atau menghapus blok lama.
-- **`serie`:** ikuti pola existing, misalnya `"Sword Art Online Progressive 001 | Rondo Pedang Rapuh - Bagian 1"` (sertakan nama arc bila dalam satu volume terdapat beberapa arc).
-- **`title`:** 1 kalimat ringkas dalam bahasa Indonesia yang natural, konkret, akurat sesuai isi cuplikan chapter, setara gaya bahasa blok `id: 1–6`, dan hindari spoiler akhir berlebihan bila arc belum tuntas.
-- **Ruang Lingkup File:** hanya ubah `src/data/timelineData.js`. Dilarang menyentuh JSX `src/app/timeline/page.jsx`, komponen, atau halaman lain saat update konten timeline rutin.
+- **`serie`:** ikuti pola existing, misalnya `"Sword Art Online Progressive 001 | Rondo untuk Pedang yang Rapuh - Bagian 1"` (sertakan nama arc bila dalam satu volume terdapat beberapa arc).
+- **`title` (WAJIB RINGKAS — Maksimal 13–14 Kata):**
+  - **Panjang wajib:** **maksimal 13–14 kata** (target ideal **8–13 kata**, **DILARANG** melebihi 14 kata) agar tampilan kartu `/timeline` tetap rapi dan cepat dipindai pembaca.
+  - **Gaya bahasa:** 1 kalimat ringkas (atau maksimal 2 kalimat pendek) dalam bahasa Indonesia yang natural, konkret, akurat sesuai cuplikan chapter, setara gaya bahasa blok `id: 1–3`, dan hindari spoiler akhir berlebihan bila arc belum tuntas.
+  - **Contoh standar:**
+    - `"Kirito menunjukkan kepada Klein dasar-dasar gim SAO."` *(7 kata)*
+    - `"Pengenalan 'fitur' tidak bisa log out oleh Kayaba Akihiko. Lalu, Kirito berpisah dengan Klein."` *(14 kata)*
+    - `"Di hari ketujuh, Kirito mulai merasakan tekanan batin yang membuatnya tidak bisa tidur."` *(13 kata)*
+  - Setelah mengedit `src/data/timelineData.js`, verifikasi bahwa **0 item** melebihi batas 14 kata.
+- **Cakupan `AINCRAD_NOVEL_SLUGS`:** Jika ada novel/side story baru berlatar Aincrad di database MongoDB yang belum terdaftar di `AINCRAD_NOVEL_SLUGS` pada `scripts/check-missing-timeline.mjs`, tambahkan slug-nya agar otomatis ikut terdeteksi ke depannya.
+- **Ruang Lingkup File:** hanya ubah `src/data/timelineData.js` (serta `scripts/check-missing-timeline.mjs` bila perlu mendaftarkan slug novel Aincrad baru). Dilarang menyentuh JSX `src/app/timeline/page.jsx`, komponen, atau halaman lain saat update konten timeline rutin.
 
 ### Langkah 5 — Verifikasi Wajib (Tanpa Auto-Commit)
 1. Jalankan dan pastikan keduanya lulus tanpa error:
