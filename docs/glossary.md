@@ -81,13 +81,25 @@
 | Cetrann Zi Yofilis / Cetrann | Cetrann Zi Yofilis / Cetrann | Aku / Kau / Kalian | Putra sekaligus pewaris Viscount Leyshren Zed Yofilis, penguasa Kastel Yofel (kursor `"CETRANN: HEIR OF YOFEL"`); tampak sebaya Kirito, berambut ikal, berkemeja katun & bersenjata *rapier* latihan, telapak tangan berkapalan tebal karena latihan keras sebelum fajar; sopan-ningrat namun ramah dan akrab (meminta Kirito memanggilnya cukup `"Cetrann"`) |
 | Zerra & Gotorra | Zerra & Gotorra | Kami / Kalian | Dua prajurit pengawal pribadi Viscount Yofilis berzirah lengkap dan helm berpenutup wajah di depan ruang kerja lantai lima Kastel Yofel (juga berperan sebagai *tank* saat pertarungan bos lantai empat) |
 | Almarc / Marc | Almarc / Marc | — | Pemuda roh air (*villi*) Danau Yofel berkulit amat pucat, berambut biru panjang cemerlang, berkaki bersisik perak; menyelamatkan Viscount Yofilis berusia 11 tahun dari sergapan *kelpie*, menjadi sahabat & cinta pertama Viscount (saling memanggil `"Marc"` & `"Zed"`), hingga dibunuh ayah Viscount 272 tahun lalu (memicu kutukan *villi* yang menewaskan sang ayah) |
-| Heathcliff | Heathcliff | — | Figur dari guild KoB berjuluk "Heathcliff sang Ksatria Suci" yang pernyataannya mengenai mengejar peluang 1% demi menyelamatkan rekan dikutip Kirito |
+| Heathcliff | Heathcliff | Aku / Kau | Ketua sekaligus "Komandan" guild **Knights of the Blood** (berambut panjang kelabu baja diikat di belakang, bermata kuningan tajam, berjubah merah tua); pembawaan tenang layaknya cendekiawan, pragmatis, dan andal di bidang intelijen; dijuluki "Heathcliff sang Ksatria Suci" (Asuna dan anggota KoB menyapanya formal `saya–Anda`) |
 | Keita | Keita | Aku / Kau (awal: Kami / Anda) | Ketua guild Moonlit Black Cats (pengguna tongkat dua tangan, teman satu klub komputer SMP di dunia nyata); ramah, idealis; bunuh diri melompat dari tepi Aincrad setelah seluruh anggotanya tewas di ruang perangkap |
 | Tetsuo | Tetsuo | Aku / Kita | Anggota Moonlit Black Cats pengguna gada dan perisai (satu-satunya penyerang depan sebelum Kirito bergabung); tewas di ruang perangkap antikristal |
 | Sachi | Sachi | Aku / Kau (awal: Aku / Anda) | Satu-satunya anggota perempuan Moonlit Black Cats berambut hitam sebahu (pengguna tombak panjang dua tangan); pendiam, penakut, amat takut mati; gugur di ruang perangkap antikristal |
-| Silica | Silica | Aku / Kau | Narator `audio-drama/silica-edition`; gadis berusia 12 tahun pengguna belati yang memenangkan NerveGear dari undian *online*; sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal |
+| Silica | Silica | Aku / Kau | Narator `prog-audio-drama/silica-edition`; gadis berusia 12 tahun pengguna belati yang memenangkan NerveGear dari undian *online*; sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal |
 | Pina | Pina | — | Kucing berbulu abu-abu peliharaan Silica di dunia nyata (sekaligus nama sementara yang diberikan Silica kepada kucing abu-abu yang dikejarnya di Kota Awal) |
-| Lisbeth / Shinozaki Rika | Lisbeth / Shinozaki Rika | Aku / Kau | Narator `audio-drama/lisbeth-edition`; gadis pengguna gada yang sempat terpuruk tiga minggu setelah SAO dimulai sebelum tergerak kembali oleh tekad Asuna di tengah hujan; urutan nama Jepang Shinozaki Rika |
+| Lisbeth / Shinozaki Rika | Lisbeth / Shinozaki Rika | Aku / Kau | Narator `prog-audio-drama/lisbeth-edition`; gadis pengguna gada yang sempat terpuruk tiga minggu setelah SAO dimulai sebelum tergerak kembali oleh tekad Asuna di tengah hujan; urutan nama Jepang Shinozaki Rika |
+| Mito / Misumi Tozawa | Mito / Tozawa Misumi | Aku / Kau | Teman sekelas Asuna di Akademi Putri Aeterna, mantan *beta tester* pengguna sabit besar yang mengajarkan dasar bertarung SAO kepada Asuna sebelum terpisah akibat insiden Little Nepenthe berbuah di Hutan Horunka; urutan nama Jepang Tozawa Misumi |
+| Yuna / "Yu-chan" / "Utachan" ("Uta-chan") / Shigemura Yuuna | Yuna / "Yu-chan" / "Utachan" ("Uta-chan") / Shigemura Yuuna | Aku / Kau | Nama asli Shigemura Yuuna (urutan Jepang), putri semata wayang Profesor Shigemura; gadis *bard* pemain kecapi sebaya Mito, berambut cokelat muda teh susu hasil pewarna langka, mengenakan jubah bertudung putih saat melatih **Chant** larut malam lalu tampil penuh dengan topi putih berhias bulu buatan Ashley dan gaun biru, selalu membawa botol permen pelega tenggorokan rasa buah; dijuluki para penggemarnya **"Utachan"** / **"Uta-chan"** (singkatan *"Uta Enchanter"* — Penyihir Lagu); menyukai anime "Nanana dan Hacchi", menulis lirik orisinal untuk musik latar, ramah, ceria, tulus; menguasai *skill* **Daggers** serta **Extra Skill** **Chant**; memanggil Ashley `"Ley"`, dan teman masa kecilnya `"Nau"` (atau keceplosan `"Ei"` dari nama aslinya) |
+| Ashley / "Ley" | Ashley / "Ley" | Aku / Kau | Penjahit wanita modis bertubuh tinggi (~170 cm), bermata kelabu asap, berambut bob pendek bergelombang bertopi baret & bersenjata pedang lengkung ramping; pengawal sukarela sekaligus penggemar nyanyian Yuna; santai, hangat, jenaka-teatrikal dengan tawa `"Fufu"`, memanggil Yuna `"Yu-chan"` dan Mito `"Mi-chan"` |
+| Nautilus / "Nau" / Nochizawa Eiji | Nautilus / "Nau" / Nochizawa Eiji | Aku / Kau | Nama asli Nochizawa Eiji (urutan Jepang; disapa `"Ei"` oleh Yuna dari nama aslinya dan `"Nau"` di dalam SAO); teman masa kecil laki-laki Yuna sejak TK yang diam-diam menyukainya; berlatih **Vertical** pada boneka latihan 6 bulan hingga *proficiency* 150 (**Horizontal Square**) sebelum keluar dari Kota Awal demi menepati janji melindungi Yuna; kini anggota baru tim utama guild Knights of the Blood (Tim B, pedang satu tangan & perisai) berambut sewarna daun gugur yang tubuhnya membeku menghadapi bahaya ekstrem |
+| Sanza | Sanza | Aku / Kau | Anggota baru tim utama guild Knights of the Blood (Tim B) bertubuh besar pengguna tombak bersilang bergagang kayu; temperamental dan kecewa berat ketika Nautilus gagal melakukan *Switch* |
+| Segro & Muldar | Segro & Muldar | — | Dua *tank* perisai besar Tim B Knights of the Blood di bawah komando Asuna pengguna **Threatening Roar** |
+| Fultz | Fultz | — | *Attacker* pengguna gada Tim B Knights of the Blood yang bertarung di sayap kanan bersama Asuna |
+| Godfree | Godfree | — | Pengurus guild Knights of the Blood sekaligus pemimpin Tim A tim utama; pengguna pedang dua tangan |
+| Uzala | Uzala | — | Pengurus guild Knights of the Blood sekaligus pemimpin Tim C tim utama yang baru dibentuk saat markas pindah ke Nolfret; pengguna *glaive* |
+| Daizen | Daizen | — | Pengurus guild Knights of the Blood berwatak periang yang mengelola seluruh sumber daya guild seorang diri sehingga jarang bertarung di garis terdepan |
+| Professor Shigemura Tetsuhiro / Professor Shigemura | Profesor Shigemura Tetsuhiro / Profesor Shigemura | — | Nama lengkap ayah kandung Shigemura Yuuna (urutan Jepang) sekaligus profesor pembimbing Kayaba Akihiko semasa kuliah; peneliti elektrofisiologi & teknologi *Brain-Machine Interface* yang membantu memperoleh dua paket SAO bagi Eiji dan Yuuna, serta pencipta perangkat **Augma** dan AI **YUNA** yang merancang "rencana" mengumpulkan serpihan ingatan para penyintas SAO demi membangkitkan kembali Yuuna; berwatak tegas dan hanya mengizinkan Yuuna mempelajari musik klasik |
+| YUNA | **YUNA** / YUNA | Aku / Kau | AI idola AR sekaligus *data crawler* ciptaan Profesor Shigemura Tetsuhiro yang wujudnya direproduksi menyerupai Shigemura Yuuna (bergaun hitam-ungu futuristik, rambut putih lurus amat panjang, *tights* hitam, mata merah); mendekap botol kaca virtual berisi serpihan ingatan para penyintas SAO dalam rupa permen berkilau |
 
 ## Dunia, Tempat, & Organisasi
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -194,6 +206,15 @@
 | Divine Dragons Alliance | **Divine Dragons Alliance** / Divine Dragons Alliance | Salah satu guild besar garis terdepan di Aincrad |
 | Forest of Wandering | **Hutan Kelana** / Hutan Kelana | Hutan labirin di lantai 35 Aincrad berpetak persegi yang dapat meneleportasikan pemain secara acak; lokasi pohon cemara raksasa tempat kemunculan Nicholas the Renegade |
 | Teleport Gate Plaza | Alun-Alun Gerbang Teleportasi | Alun-alun di sekitar gerbang teleportasi Kota Awal tempat seluruh pemain dikumpulkan secara paksa pada hari pertama SAO |
+| Aeterna Girls' Academy / Aeterna | **Akademi Putri Aeterna** / Aeterna | Sekolah menengah putri tempat Yuuki Asuna dan Tozawa Misumi bersekolah di dunia nyata; melarang siswinya mendekati *game center* |
+| Outside Field Villages | "Desa *Field* Luar" / Desa *Field* Luar | Desa-desa kecil di luar wilayah perlindungan Kode Anti-Kriminal |
+| Roesel Village / Roesel | **Desa Roesel** / Roesel | Desa *Field* Luar sunyi di sudut berundak barat daya Hutan Horunka, tepat di pinggiran barat daya lantai satu Aincrad |
+| Dalhari Canyon | **Ngarai Dalhari** / Ngarai Dalhari | Ngarai di tengah Dataran Tinggi Dalhari (lantai satu) tempat kemunculan *Field Boss* |
+| Minami-Azabu | Minami-Azabu | Kawasan tempat tinggal Tozawa Misumi di dunia nyata (~20 menit lari kecil dari Akademi Putri Aeterna) |
+| Nolfret | **Nolfret** / Nolfret | Kota utama lantai tiga puluh sembilan Aincrad bernuansa pedesaan beratap merah (dibuka 8 Oktober 2023); lokasi markas rumah besar pedesaan guild Knights of the Blood karena *field* sekitarnya kaya material dan monster latihan |
+| Giltstein | **Giltstein** / Giltstein | Kota metropolitan utama lantai dua puluh lima Aincrad; lokasi lama markas guild Knights of the Blood sebelum pindah ke Nolfret |
+| Jaileum | **Jaileum** / Jaileum | Kota utama lantai empat puluh Aincrad bertema penjara raksasa yang dikelilingi tembok batu setinggi ≥20 meter; temaram dan penuh gerbang jeruji besi |
+| Divine Division | **Divine Division** / Divine Division | Guild penaklukan terbesar kedua di garis terdepan Aincrad pada periode lantai empat puluh (berbeda dari **Divine Dragons Alliance**) |
 
 ## Perangkat Keras & Teknologi VR
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -212,6 +233,10 @@
 | FNC (Full-Dive Nonconformity) | **FNC** / *Full-Dive Nonconformity* | Ketidaksesuaian *full dive* pada tes koneksi awal NerveGear (`<strong>` saat perkenalan) |
 | AGI (Artificial General Intelligence) | **AGI** (*artificial general intelligence*) | Kecerdasan buatan umum setara manusia (dibedakan dari *stats* `AGI` = *agility*) |
 | narrow AI / general AI / smart speaker | *narrow AI* / *general AI* / *smart speaker* | Istilah teknologi AI (cetak miring) |
+| Augma | **Augma** / Augma | Perangkat terminal AR siap pakai (*wearable*) ciptaan Profesor Shigemura Tetsuhiro (`<strong>` saat perkenalan) |
+| AR | AR | Singkatan kapital *Augmented Reality* (tegak biasa seperti `VR`, `AI`, `UI`, `OS`) |
+| data crawler | *data crawler* | Program/AI pengumpul data (cetak miring) |
+| Brain-Machine Interface | *Brain-Machine Interface* | Teknologi antarmuka otak-mesin (cetak miring, selaras dengan *man-machine interface*) |
 
 ## Istilah Gim, UI, & Pertarungan
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -239,6 +264,7 @@
 | "That Player Doesn't Exist" | "Pemain Tersebut Tidak Ada" | Pesan galat sistem saat mengirim pesan ke pemain yang telah mati |
 | Anneal Blade / AB | **Anneal Blade** / Anneal Blade / AB | Pedang lurus satu tangan hadiah *quest* di Horunka (`<strong>` saat perkenalan; sempat mencapai +8 4S4D milik Kirito sebelum patah saat duel di dermaga Kastel Yofel lantai empat dan direncanakan dilebur) |
 | Small Sword | **Small Sword** / Small Sword | Pedang pendek bawaan awal Kirito |
+| Bronze Sword | **Bronze Sword** / Bronze Sword | Pedang lurus satu tangan belian toko senjata Horunka (daya serang lebih tinggi tetapi *durability* lebih rendah daripada Small Sword) |
 | Claw | **Claw** / Claw | Senjata tipe cakar logam di buku-buku jari (senjata utama Argo) |
 | Flail | **Flail** / Flail | Jenis senjata langka bertipe bandul rantai (senjata Bron) |
 | Rapier | **Rapier** / *rapier* | **Rapier** untuk kategori *skill* (saat perkenalan); *rapier* untuk bilah pedang |
@@ -286,7 +312,7 @@
 | Extra Skill | **Extra Skill** / Extra Skill | Kategori *skill* rahasia yang hanya terbuka dengan syarat khusus (`<strong>` saat perkenalan) |
 | immortal object | *immortal object* | Objek tak dapat dihancurkan oleh sistem (cetak miring) |
 | limoncello / lemon sour / shochu / mead | *limoncello* / *lemon sour* / *shochu* / *mead* | Nama minuman asing (cetak miring) |
-| katana / shuriken / tatami / shogun | katana / shuriken / tatami / shogun | Serapan bahasa Jepang yang lazim / KBBI (tegak biasa tanpa `<em>`) |
+| katana / shuriken / tatami / shogun / manga | katana / shuriken / tatami / shogun / manga | Serapan bahasa Jepang yang lazim / KBBI (tegak biasa tanpa `<em>`) |
 | Vendor's Carpet | **Vendor's Carpet** / Vendor's Carpet | *Item* karpet mahal untuk membuka lapak dagang/jasa di dalam kota |
 | Iron Hammer | **Iron Hammer** / Iron Hammer | Palu tempa besi tingkat lebih tinggi daripada Bronze Hammer milik NPC Urbus |
 | Bronze Hammer | **Bronze Hammer** / Bronze Hammer | Palu tempa perunggu yang digunakan pandai besi NPC di Urbus |
@@ -578,6 +604,29 @@
 | recording crystal | kristal perekam pesan | *Item* kristal perekam suara yang dapat diaktifkan dengan *timer* (digunakan Sachi untuk meninggalkan pesan Natal di halaman *item* bersama) |
 | randoseru | *randoseru* | Tas punggung kulit berbentuk kotak khas siswa sekolah dasar di Jepang (cetak miring) |
 | Outer Field / field | *field* luar / *field* | Area perburuan terbuka di luar gerbang kota (melengkapi `[OUTSIDE FIELD]`) |
+| Co-op / game center | *Co-op* / *game center* | Mode kerja sama multipemain & pusat permainan arkade di dunia nyata (cetak miring) |
+| Gimlet / Moonlight Cooler / Violet Fizz / Parfait Amour / Martini / Margarita / Tom Collins / Manhattan / cordial / lime cordial | *Gimlet* / *Moonlight Cooler* / *Violet Fizz* / *Parfait Amour* / *Martini* / *Margarita* / *Tom Collins* / *Manhattan* / *cordial* / *lime cordial* | Nama-nama koktail dan racikan dunia nyata yang disajikan di bar rahasia bawah tanah Desa Roesel (cetak miring) |
+| bard / candy sleeve / BPM | *bard* / *candy sleeve* / BPM | Penyanyi-pemusik kelana, gaya lengan kemeja berkerut (cetak miring), serta singkatan tempo (`BPM` tegak biasa) |
+| "Nanana and Hacchi" / "Nanahachi" | "Nanana dan Hacchi" / "Nanahachi" | Anime anak-anak lawas tentang kakak beradik yang memasuki dunia gim video, kesukaan Misumi kecil dan Yuna |
+| Iron Scythe | **Iron Scythe** / Iron Scythe | Sabit besar hampir seluruhnya berbahan logam milik Mito yang dibeli pada hari pertama SAO |
+| Train Hunt / Flow Control / AoE | "*Train Hunt*" / "*Flow Control*" / AoE | Taktik MMO mengumpulkan monster untuk dibasmi sekaligus, teknik menggiring arus musuh ke satu titik, serta singkatan *Area of Effect* (`AoE` tegak biasa) |
+| lute | kecapi | Alat musik petik berdawai kuno bergaya Eropa (konsisten di `prog-vol-02`, `prog-vol-05`, & `memorable-song`) |
+| Wintry Stroke | **Wintry Stroke** / Wintry Stroke | *Rapier* milik Asuna di lantai empat puluh (+2) yang ditempa ulang dari bahan hasil peleburan Chivalric Rapier; berbilah putih kebiruan dengan daya serang dan *durability* tinggi |
+| Party Switch | *Party Switch* | Teknik *Switch* pertukaran posisi seluruh anggota satu *party* (6 orang) sekaligus dengan menciptakan jeda *knockback* minimal 3 detik |
+| Bullying | **Bullying** | Algoritma khusus monster sipir lantai empat puluh ("menindas yang lemah") yang mengabaikan *hate* biasa untuk langsung mengincar pemain yang terjatuh atau terkena *debuff* |
+| Protection of the Sound of the Wind | **Perlindungan Suara Angin** / Perlindungan Suara Angin | Efek *buff* berikon not musik kuning dari *skill* **Chant** milik Yuna (menambah pertahanan, ketahanan racun, dan ketahanan *stun*) |
+| STR | STR | Singkatan kapital *strength* (tegak biasa seperti `HP`, `EXP`, `AGI`, `DPS`) |
+| overlay / nocturne / mezzo-soprano / encore | *overlay* / *nocturne* / *mezzo-soprano* / *encore* | Istilah UI & musik asing (cetak miring) |
+| blindsense / link / live / enchant | *blindsense* / *link* / *live* / *enchant* | Tipe deteksi monster tanpa penglihatan, mekanik pemicuan *aggro* berantai antar-monster sejenis, pertunjukan langsung, & istilah etimologi bahasa Inggris (cetak miring) |
+| Corridor Crystal | **kristal koridor** / kristal koridor | *Item* kristal teramat langka yang sanggup meneleportasikan hingga satu *raid party* penuh (48 orang) menuju titik yang ditentukan (selaras dengan kristal teleportasi, penyembuh, pemurnian, & penawar racun) |
+| Silencing | **Silencing** / *Silencing* | *Debuff* pembisu yang melarang komunikasi suara sekaligus menyegel penggunaan seluruh *item* kristal (sebab aktivasi kristal butuh perintah suara) |
+| Cough Potion | **Cough Potion** / Cough Potion | *Potion* penawar khusus untuk memulihkan status *Silencing* |
+| HoT | HoT | Singkatan kapital *Heal over Time* / pemulihan HP bertahap (tegak biasa seperti `DoT`, `HP`, `EXP`, `STR`, `AGI`) |
+| hi-potion / croque monsieur / troubadour / sasumata / deba | *hi-potion* / *croque monsieur* / *troubadour* / *sasumata* / *deba* | *Potion* pemulih tingkat tinggi, roti lapis panggang ham-keju Prancis, penyair-penyanyi kelana, senjata tongkat bercabang Jepang, & pisau golok berat Jepang (cetak miring) |
+| Elden Grass Wine (Elden Glass Wine) | **Elden Grass Wine** / Elden Grass Wine | Minuman anggur herbal hijau pucat beraroma bunga segar dan rempah dedaunan di kedai remang gang utara Urbus (lantai dua); namanya memicu salah baca *Glass* vs. *Grass* oleh Mito |
+| speedrun / level up / oolong / knickerbockers | *speedrun* / *level up* / *oolong* / *knickerbockers* | Istilah gim (laju cepat & efek kenaikan level; `level` tunggal tetap tegak biasa), jenis teh asing (selaras dengan *rooibos* & *muscat*), & celana menggembung sebatas mata kaki (cetak miring) |
+| piton / minestrone / sleeping potion / mouse | *piton* / *minestrone* / *sleeping potion* / *mouse* | Pasak panjat tebing (dimiringkan agar tidak rancu dengan ular piton), sup sayuran Italia, ramuan tidur, & tetikus komputer (cetak miring) |
+| shinobi | *shinobi* | Istilah ninja tradisional Jepang non-KBBI (cetak miring; dibedakan dari `ninja`/`katana`/`shuriken`/`shogun`/`tatami`/`manga` yang tegak biasa) |
 
 ## Nama Monster, Bos, & Skill
 *(Gunakan `<strong>` hanya pada kemunculan pertama / perkenalan di bab terkait, selanjutnya tulis biasa.)*
@@ -591,6 +640,7 @@
 | Reaver | **Reaver** | *Skill* dasar pedang lengkung satu tangan |
 | Kobold / Swamp Kobold | **Kobold** / **Swamp Kobold** | Monster di lantai satu |
 | Little Nepenthe | **Little Nepenthe** | Monster tanaman (varian berbunga & berbuah) |
+| Large Nepenthe | **Large Nepenthe** | Varian monster tanaman lebih kuat daripada Little Nepenthe di pedalaman barat Hutan Horunka |
 | Kagachi the Samurai Lord | **Kagachi the Samurai Lord** | Bos lantai sepuluh |
 | Hiding | **Hiding** | *Skill* menyembunyikan diri |
 | Worm | **Worm** | Monster cacing di luar Horunka |
@@ -777,3 +827,21 @@
 | Nicholas the Renegade | **Nicholas the Renegade** / Nicholas | *Flag mob* bos Natal legendaris yang muncul pukul 00.00 tanggal 24 Desember (Bulan Holly) di bawah pohon cemara raksasa; dirumorkan membawa *item* pembangkit |
 | Battle Healing | **Battle Healing** | *Skill* pasif pemulihan HP otomatis milik Kirito selama bertarung |
 | Green Worm | **Green Worm** | Salah satu monster terlemah di *field* luar Kota Awal (lantai satu) |
+| Spry Shrewman | **Spry Shrewman** | Monster manusia tikus bertudung abu-abu super cepat di lantai satu (kerabat lantai awal dari Sly Shrewman) |
+| Dire Wolf / Wily Wolf | **Dire Wolf** / **Wily Wolf** | Dua spesies monster serigala malam hari di sekitar Kota Awal dan Desa Roesel (lantai satu) |
+| Dire Wolf Leader | **Dire Wolf Leader** | Varian bos alfa langka dari Dire Wolf yang mampu memanggil kawanan serigala |
+| Calling | **Calling** | *Skill* lolongan khusus milik Dire Wolf Leader untuk memanggil kawanan serigala |
+| Sand Lacerta | **Sand Lacerta** | Monster kadal besar (~1 m) berkulit keras & bertaring racun di lantai satu; titik lemah di bagian perut saat melompat |
+| Rock Scorpion | **Rock Scorpion** | Monster kalajengking tangguh lantai satu yang ikut terseret dalam *mob train* ke Desa Roesel |
+| Mower / Feller / Pruner | **Mower** / **Feller** / **Pruner** | Tiga *sword skill* sabit milik Mito (tebasan mendatar dasar, tebasan rendah luas berefek *debuff* pelumpuh gerak, & tebasan miring) |
+| Pheasant / Canine | **Pheasant** / **Canine** | Dua *sword skill* dasar kategori belati milik Yuna (tusukan rendah & tusukan ke atas) |
+| Ruthless Warder Chief | **Ruthless Warder Chief** / Warder Chief | Monster bos menengah tingkat 23 Menara Labirin lantai empat puluh (tema Penjara); sipir raksasa berkulit merah gelap bertopeng baja bersenjata batang besi berduri |
+| Chant (*Extra Skill*) | **Chant** / Chant | **Extra Skill** langka milik Yuna yang memberikan efek *buff* kepada pemain di sekitar melalui nyanyian (`<strong>` saat perkenalan) |
+| Balloon Roussette | **Balloon Roussette** / Balloon Roussette | Monster kelelawar malam di perbukitan timur laut lantai tiga puluh sembilan (lebar sayap ~60 cm, tubuh bulat seperti balon, bertipe *blindsense* dengan jarak *link* luar biasa luas); sasaran *farming* solo malam hari Kirito |
+| Bracken the Prison Warden | **Bracken the Prison Warden** | *Floor Boss* lantai empat puluh Aincrad (tema Penjara); dihadapi oleh satu *raid party* pilihan beranggotakan 48 pemain pada 18 Oktober 2023 |
+| Feral Warder Chief | **Feral Warder Chief** / Warder Chief | Bos *field* dungeon reruntuhan penjara lantai empat puluh (varian sejenis Ruthless Warder Chief, tinggi >2 m, bertopeng baja, bersenjata kapak besar dua tangan dengan serangan area ber-*debuff* kelumpuhan 600 detik dan 20 anak buah Tormentor) |
+| Tormentor | **Tormentor** / Tormentor | Monster *demihuman* pendek-gempal bertudung compang-camping penghuni dungeon lantai empat puluh; bersenjata tombak pendek hitam atau kapak jagal/pisau *deba* dan mampu menimpakan *debuff* *Silencing* |
+| Snake Bite | **Snake Bite** | *Sword skill* dua serangan kategori One-Handed Sword yang digunakan Nautilus |
+| Sixth Sense | **Sixth Sense** | *Extra Skill* khayalan yang disebut Morte secara bercanda di lantai tiga (selaras dengan **Psychokinesis** & **Water Gun**) |
+| UNKNOWN MARAUDER | "UNKNOWN MARAUDER" | Label kursor NPC penyergap bertopeng kaum Fallen Elf di lantai tiga (selaras dengan `"UNKNOWN BURGLAR"`) |
+| Persuasion | **Persuasion** | *Skill* persuasi khayalan yang disebut secara bercanda di lantai lima (selaras dengan **Psychokinesis**, **Water Gun**, & **Sixth Sense**) |

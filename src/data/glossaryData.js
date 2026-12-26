@@ -1356,12 +1356,14 @@ export const GLOSSARY_DATA = [
       "SAO",
       "Progressive"
     ],
-    "description": "Figur dari guild KoB berjuluk \"Heathcliff sang Ksatria Suci\" yang pernyataannya mengenai mengejar peluang 1% demi menyelamatkan rekan dikutip Kirito.",
+    "description": "Ketua sekaligus \"Komandan\" guild Knights of the Blood berambut panjang kelabu baja, bermata kuningan tajam, dan berjubah merah tua; berpembawaan tenang layaknya cendekiawan, pragmatis, andal di bidang intelijen, serta dijuluki \"Heathcliff sang Ksatria Suci\".",
     "relatedWikiSlug": null,
     "aliases": [
-      "Heathcliff"
+      "Heathcliff",
+      "Heathcliff sang Ksatria Suci",
+      "Komandan Heathcliff"
     ],
-    "sourceHash": "1e70c5089978"
+    "sourceHash": "9865ccb7bbd7"
   },
   {
     "id": "keita",
@@ -11069,6 +11071,872 @@ export const GLOSSARY_DATA = [
       "Green Worm"
     ],
     "sourceHash": "948630a8adfe"
+  },
+  {
+    "id": "mito",
+    "term": "Mito (Tozawa Misumi)",
+    "originalTerm": "Mito / Misumi Tozawa",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Teman sekelas Asuna di Akademi Putri Aeterna sekaligus mantan beta tester pengguna sabit besar (Iron Scythe) yang mengajarkan dasar bertarung SAO kepada Asuna sebelum terpisah akibat insiden Little Nepenthe di Hutan Horunka.",
+    "relatedWikiSlug": "mito",
+    "aliases": [
+      "Mito",
+      "Tozawa Misumi",
+      "Misumi Tozawa",
+      "Mito / Misumi Tozawa",
+      "Mito / Tozawa Misumi",
+      "Mi-chan"
+    ],
+    "sourceHash": "c0392a1b5340"
+  },
+  {
+    "id": "yuna",
+    "term": "Yuna (Shigemura Yuuna)",
+    "originalTerm": "Yuna / \"Yu-chan\" / \"Utachan\" (\"Uta-chan\") / Shigemura Yuuna",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Progressive",
+      "Ordinal Scale"
+    ],
+    "description": "Putri semata wayang Profesor Shigemura sekaligus gadis bard pemain kecapi berjuluk \"Utachan\" (\"Uta-chan\", dari Uta Enchanter) yang menguasai skill Daggers serta Extra Skill langka Chant untuk memberikan buff kepada pemain di sekitarnya.",
+    "relatedWikiSlug": "yuna",
+    "aliases": [
+      "Yuna",
+      "Yu-chan",
+      "Utachan",
+      "Uta-chan",
+      "Shigemura Yuuna",
+      "Yuuna Shigemura",
+      "Uta Enchanter"
+    ],
+    "sourceHash": "fc662299fc0c"
+  },
+  {
+    "id": "ashley",
+    "term": "Ashley (\"Ley\")",
+    "originalTerm": "Ashley / \"Ley\"",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Penjahit wanita modis bertubuh tinggi (~170 cm) bertopi baret dan bersenjata pedang lengkung ramping yang menjadi pengawal sukarela sekaligus penggemar nyanyian Yuna; akrab dipanggil \"Ley\" oleh Yuna.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ashley",
+      "Ley",
+      "Ashley / \"Ley\""
+    ],
+    "sourceHash": "31ad603a10fc"
+  },
+  {
+    "id": "nautilus",
+    "term": "Nautilus (Nochizawa Eiji)",
+    "originalTerm": "Nautilus / \"Nau\" / Nochizawa Eiji",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Ordinal Scale"
+    ],
+    "description": "Teman masa kecil Yuna sejak TK yang berlatih pedang di Kota Awal selama enam bulan demi menepati janji melindunginya sebelum bergabung ke Tim B Knights of the Blood (pedang satu tangan & perisai), meski tubuhnya kerap membeku menghadapi bahaya ekstrem.",
+    "relatedWikiSlug": "nautilus",
+    "aliases": [
+      "Nautilus",
+      "Nau",
+      "Nochizawa Eiji",
+      "Eiji Nochizawa",
+      "Eiji",
+      "Ei"
+    ],
+    "sourceHash": "ad5053140c90"
+  },
+  {
+    "id": "sanza",
+    "term": "Sanza",
+    "originalTerm": "Sanza",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Anggota baru tim utama Knights of the Blood (Tim B) bertubuh besar pengguna tombak bersilang bergagang kayu; berwatak temperamental dan kecewa berat ketika Nautilus gagal melakukan Switch.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sanza"
+    ],
+    "sourceHash": "4a33b087fe78"
+  },
+  {
+    "id": "segro-muldar",
+    "term": "Segro & Muldar",
+    "originalTerm": "Segro & Muldar",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Dua pemain tank perisai besar di Tim B Knights of the Blood di bawah komando Asuna yang mengandalkan skill Threatening Roar.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Segro & Muldar",
+      "Segro",
+      "Muldar"
+    ],
+    "sourceHash": "5e476eeae401"
+  },
+  {
+    "id": "fultz",
+    "term": "Fultz",
+    "originalTerm": "Fultz",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Pemain penyerang (attacker) pengguna gada di Tim B Knights of the Blood yang bertarung menjaga sayap kanan bersama Asuna.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Fultz"
+    ],
+    "sourceHash": "09555e37a7dd"
+  },
+  {
+    "id": "godfree",
+    "term": "Godfree",
+    "originalTerm": "Godfree",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Pengurus guild Knights of the Blood sekaligus pemimpin Tim A pada pasukan utama yang bertarung menggunakan pedang dua tangan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Godfree"
+    ],
+    "sourceHash": "b44708cc7d50"
+  },
+  {
+    "id": "uzala",
+    "term": "Uzala",
+    "originalTerm": "Uzala",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Pengurus guild Knights of the Blood pengguna glaive sekaligus pemimpin Tim C yang baru dibentuk ketika markas guild berpindah ke Nolfret.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Uzala"
+    ],
+    "sourceHash": "20b71fe1712b"
+  },
+  {
+    "id": "daizen",
+    "term": "Daizen",
+    "originalTerm": "Daizen",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Pengurus guild Knights of the Blood berwatak periang yang mengelola seluruh sumber daya dan logistik guild seorang diri sehingga jarang turun ke garis terdepan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Daizen"
+    ],
+    "sourceHash": "a65ff790cb99"
+  },
+  {
+    "id": "profesor-shigemura-tetsuhiro",
+    "term": "Profesor Shigemura Tetsuhiro",
+    "originalTerm": "Professor Shigemura Tetsuhiro / Professor Shigemura",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Ordinal Scale"
+    ],
+    "description": "Ayah kandung Shigemura Yuuna sekaligus profesor pembimbing Kayaba Akihiko semasa kuliah; peneliti elektrofisiologi dan Brain-Machine Interface pencipta perangkat AR Augma serta AI YUNA.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Profesor Shigemura Tetsuhiro",
+      "Profesor Shigemura",
+      "Professor Shigemura Tetsuhiro",
+      "Professor Shigemura",
+      "Shigemura Tetsuhiro"
+    ],
+    "sourceHash": "34c931209184"
+  },
+  {
+    "id": "yuna-ai",
+    "term": "YUNA (AI)",
+    "originalTerm": "YUNA",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "Ordinal Scale"
+    ],
+    "description": "AI idola Augmented Reality sekaligus data crawler ciptaan Profesor Shigemura Tetsuhiro yang wujudnya direproduksi menyerupai Shigemura Yuuna dalam gaun hitam-ungu futuristik dan rambut putih panjang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "YUNA (AI)",
+      "AI YUNA"
+    ],
+    "sourceHash": "8123802faf8e"
+  },
+  {
+    "id": "unknown-marauder",
+    "term": "UNKNOWN MARAUDER",
+    "originalTerm": "UNKNOWN MARAUDER",
+    "category": "Karakter",
+    "series": [
+      "Progressive"
+    ],
+    "description": "Label kursor untuk NPC penyergap bertopeng dari kaum Fallen Elf yang muncul di lantai tiga Aincrad, selaras dengan label \"UNKNOWN BURGLAR\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "UNKNOWN MARAUDER",
+      "\"UNKNOWN MARAUDER\""
+    ],
+    "sourceHash": "c5d0220965d9"
+  },
+  {
+    "id": "akademi-putri-aeterna",
+    "term": "Akademi Putri Aeterna",
+    "originalTerm": "Aeterna Girls' Academy / Aeterna",
+    "category": "Lokasi",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Sekolah menengah putri bergengsi di dunia nyata tempat Yuuki Asuna dan Tozawa Misumi (Mito) bersekolah, dengan peraturan ketat yang melarang siswinya mendekati game center.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Akademi Putri Aeterna",
+      "Aeterna Girls' Academy",
+      "Aeterna"
+    ],
+    "sourceHash": "3f493103be77"
+  },
+  {
+    "id": "desa-field-luar",
+    "term": "Desa Field Luar",
+    "originalTerm": "Outside Field Villages",
+    "category": "Lokasi",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Sebutan bagi desa-desa kecil di Aincrad yang terletak di luar jangkauan zona perlindungan Kode Anti-Kriminal.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Desa Field Luar",
+      "\"Desa Field Luar\"",
+      "Outside Field Villages"
+    ],
+    "sourceHash": "c9023147756c"
+  },
+  {
+    "id": "desa-roesel",
+    "term": "Desa Roesel",
+    "originalTerm": "Roesel Village / Roesel",
+    "category": "Lokasi",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Desa Field Luar sunyi di sudut berundak barat daya Hutan Horunka, tepat di pinggiran barat daya lantai satu Aincrad, tempat Mito bertemu Yuna dan Ashley.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Desa Roesel",
+      "Roesel Village",
+      "Roesel"
+    ],
+    "sourceHash": "a7abb3cf7866"
+  },
+  {
+    "id": "ngarai-dalhari",
+    "term": "Ngarai Dalhari",
+    "originalTerm": "Dalhari Canyon",
+    "category": "Lokasi",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Ngarai yang membentang di tengah Dataran Tinggi Dalhari pada lantai satu Aincrad dan menjadi lokasi kemunculan Field Boss.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ngarai Dalhari",
+      "Dalhari Canyon"
+    ],
+    "sourceHash": "2a941d84ea67"
+  },
+  {
+    "id": "nolfret",
+    "term": "Nolfret",
+    "originalTerm": "Nolfret",
+    "category": "Lokasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Kota utama lantai tiga puluh sembilan Aincrad bernuansa pedesaan beratap merah yang dibuka pada 8 Oktober 2023; dipilih sebagai lokasi markas baru Knights of the Blood karena field sekitarnya kaya material dan monster latihan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Nolfret"
+    ],
+    "sourceHash": "88056791dd78"
+  },
+  {
+    "id": "giltstein",
+    "term": "Giltstein",
+    "originalTerm": "Giltstein",
+    "category": "Lokasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Kota metropolitan utama lantai dua puluh lima Aincrad yang menjadi lokasi lama markas guild Knights of the Blood sebelum dipindahkan ke Nolfret.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Giltstein"
+    ],
+    "sourceHash": "20569268954e"
+  },
+  {
+    "id": "jaileum",
+    "term": "Jaileum",
+    "originalTerm": "Jaileum",
+    "category": "Lokasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Kota utama lantai empat puluh Aincrad bertema penjara raksasa yang dikelilingi tembok batu setinggi lebih dari dua puluh meter dengan suasana temaram penuh gerbang jeruji besi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Jaileum"
+    ],
+    "sourceHash": "fe1c5b3bf1bf"
+  },
+  {
+    "id": "divine-division",
+    "term": "Divine Division",
+    "originalTerm": "Divine Division",
+    "category": "Organisasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Guild penaklukan terbesar kedua di garis terdepan Aincrad pada periode lantai empat puluh (entitas berbeda dari Divine Dragons Alliance).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Divine Division"
+    ],
+    "sourceHash": "8ceb7182519b"
+  },
+  {
+    "id": "augma",
+    "term": "Augma",
+    "originalTerm": "Augma",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Ordinal Scale"
+    ],
+    "description": "Perangkat terminal Augmented Reality (AR) siap pakai (wearable) generasi baru ciptaan Profesor Shigemura Tetsuhiro yang beroperasi tanpa menidurkan kesadaran pengguna seperti FullDive.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Augma"
+    ],
+    "sourceHash": "94afb63df99a"
+  },
+  {
+    "id": "train-hunt-flow-control-aoe",
+    "term": "Train Hunt / Flow Control / AoE",
+    "originalTerm": "Train Hunt / Flow Control / AoE",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Tiga istilah taktik pertempuran MMO di Aincrad: Train Hunt (mengumpulkan banyak monster untuk dibasmi sekaligus), Flow Control (menggiring arus musuh ke satu titik), dan AoE (Area of Effect / serangan area).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Train Hunt",
+      "Flow Control",
+      "AoE",
+      "\"Train Hunt\" / \"Flow Control\" / AoE"
+    ],
+    "sourceHash": "f9520561d28b"
+  },
+  {
+    "id": "bullying",
+    "term": "Bullying",
+    "originalTerm": "Bullying",
+    "category": "Sistem",
+    "series": [
+      "SAO"
+    ],
+    "description": "Algoritma perilaku khusus monster sipir lantai empat puluh (\"menindas yang lemah\") yang mengabaikan hate standar untuk langsung mengincar pemain yang terjatuh atau terkena debuff.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Bullying"
+    ],
+    "sourceHash": "0f07faf9b87e"
+  },
+  {
+    "id": "perlindungan-suara-angin",
+    "term": "Perlindungan Suara Angin",
+    "originalTerm": "Protection of the Sound of the Wind",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Efek buff berikon not musik kuning yang dipicu oleh Extra Skill Chant milik Yuna untuk meningkatkan pertahanan, ketahanan racun, serta ketahanan terhadap stun.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Perlindungan Suara Angin",
+      "Protection of the Sound of the Wind"
+    ],
+    "sourceHash": "e83060612819"
+  },
+  {
+    "id": "str",
+    "term": "STR",
+    "originalTerm": "STR",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Singkatan kapital dari Strength, yakni atribut kekuatan fisik karakter yang menentukan daya serang serta batas beban perlengkapan di Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "STR",
+      "Strength"
+    ],
+    "sourceHash": "bbd1194e4b46"
+  },
+  {
+    "id": "silencing",
+    "term": "Silencing",
+    "originalTerm": "Silencing",
+    "category": "Sistem",
+    "series": [
+      "SAO"
+    ],
+    "description": "Efek debuff pembisu yang melumpuhkan komunikasi suara sekaligus menyegel penggunaan seluruh item kristal karena aktivasi kristal memerlukan perintah suara.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Silencing"
+    ],
+    "sourceHash": "5d5739f5273a"
+  },
+  {
+    "id": "hot",
+    "term": "HoT (Heal over Time)",
+    "originalTerm": "HoT",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Singkatan kapital dari Heal over Time, yakni mekanik pemulihan HP secara bertahap dalam rentang waktu tertentu (kebalikan dari DoT).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "HoT",
+      "Heal over Time"
+    ],
+    "sourceHash": "9ebe39dfac11"
+  },
+  {
+    "id": "chant",
+    "term": "Chant",
+    "originalTerm": "Chant (Extra Skill)",
+    "category": "Skill",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Extra Skill langka milik Yuna yang memungkinkan penggunanya menyalurkan berbagai efek buff—seperti Perlindungan Suara Angin—kepada pemain di sekitar melalui nyanyian.",
+    "relatedWikiSlug": "yuna",
+    "aliases": [
+      "Chant",
+      "Chant (Extra Skill)"
+    ],
+    "sourceHash": "10a6f8f18f2a"
+  },
+  {
+    "id": "party-switch",
+    "term": "Party Switch",
+    "originalTerm": "Party Switch",
+    "category": "Skill",
+    "series": [
+      "SAO"
+    ],
+    "description": "Teknik Switch tingkat lanjut yang menukar posisi seluruh anggota satu party (enam orang) secara serentak dengan menciptakan jeda knockback minimal tiga detik.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Party Switch"
+    ],
+    "sourceHash": "77192b3069f0"
+  },
+  {
+    "id": "calling",
+    "term": "Calling",
+    "originalTerm": "Calling",
+    "category": "Skill",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Skill lolongan khusus milik monster alfa Dire Wolf Leader untuk memanggil kawanan serigala di sekitarnya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Calling"
+    ],
+    "sourceHash": "e54c914a1757"
+  },
+  {
+    "id": "mower-feller-pruner",
+    "term": "Mower / Feller / Pruner",
+    "originalTerm": "Mower / Feller / Pruner",
+    "category": "Skill",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Tiga sword skill senjata sabit milik Mito: Mower (tebasan mendatar dasar), Feller (tebasan rendah luas berefek debuff pelumpuh gerak), dan Pruner (tebasan miring).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Mower / Feller / Pruner",
+      "Mower",
+      "Feller",
+      "Pruner"
+    ],
+    "sourceHash": "2474062f8798"
+  },
+  {
+    "id": "pheasant-canine",
+    "term": "Pheasant / Canine",
+    "originalTerm": "Pheasant / Canine",
+    "category": "Skill",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Dua sword skill dasar kategori belati (Daggers) milik Yuna berupa tusukan rendah dan tusukan menyodok ke atas.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Pheasant / Canine",
+      "Pheasant",
+      "Canine"
+    ],
+    "sourceHash": "0bb2f9d3b362"
+  },
+  {
+    "id": "snake-bite",
+    "term": "Snake Bite",
+    "originalTerm": "Snake Bite",
+    "category": "Skill",
+    "series": [
+      "SAO"
+    ],
+    "description": "Sword skill dua serangan beruntun kategori pedang satu tangan (One-Handed Sword) yang digunakan Nautilus saat bertempur.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Snake Bite"
+    ],
+    "sourceHash": "2c0f75ee40d0"
+  },
+  {
+    "id": "bronze-sword",
+    "term": "Bronze Sword",
+    "originalTerm": "Bronze Sword",
+    "category": "Item",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Pedang lurus satu tangan yang dijual di toko senjata Desa Horunka lantai satu; memiliki daya serang lebih tinggi tetapi durability lebih rendah dibanding Small Sword.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Bronze Sword"
+    ],
+    "sourceHash": "e31114721c56"
+  },
+  {
+    "id": "iron-scythe",
+    "term": "Iron Scythe",
+    "originalTerm": "Iron Scythe",
+    "category": "Item",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Senjata sabit besar yang hampir seluruh bagiannya terbuat dari logam milik Mito, dibeli sejak hari pertama insiden Sword Art Online.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Iron Scythe"
+    ],
+    "sourceHash": "5ac4c8d48524"
+  },
+  {
+    "id": "wintry-stroke",
+    "term": "Wintry Stroke",
+    "originalTerm": "Wintry Stroke",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Rapier andalan Asuna di lantai empat puluh (+2) berbilah putih kebiruan dengan daya serang dan durability tinggi, ditempa ulang dari bahan hasil peleburan Chivalric Rapier.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Wintry Stroke"
+    ],
+    "sourceHash": "ac3bedd9ae16"
+  },
+  {
+    "id": "kristal-koridor",
+    "term": "kristal koridor",
+    "originalTerm": "Corridor Crystal",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Item kristal teramat langka di Aincrad yang sanggup meneleportasikan hingga satu raid party penuh beranggotakan 48 orang menuju titik koordinat yang telah ditentukan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "kristal koridor",
+      "Corridor Crystal"
+    ],
+    "sourceHash": "39a66d123f19"
+  },
+  {
+    "id": "cough-potion",
+    "term": "Cough Potion",
+    "originalTerm": "Cough Potion",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Ramuan penawar khusus di Aincrad yang berfungsi memulihkan status debuff pembisu (Silencing).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Cough Potion"
+    ],
+    "sourceHash": "368071fdaa74"
+  },
+  {
+    "id": "elden-grass-wine",
+    "term": "Elden Grass Wine",
+    "originalTerm": "Elden Grass Wine (Elden Glass Wine)",
+    "category": "Item",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Minuman anggur herbal hijau pucat beraroma bunga segar dan rempah dedaunan yang disajikan di kedai remang gang utara Urbus (lantai dua); namanya memicu salah baca \"Glass\" vs. \"Grass\" oleh Mito.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Elden Grass Wine",
+      "Elden Glass Wine",
+      "Elden Grass Wine (Elden Glass Wine)"
+    ],
+    "sourceHash": "0ca9a02ef24a"
+  },
+  {
+    "id": "nanana-dan-hacchi",
+    "term": "\"Nanana dan Hacchi\" (\"Nanahachi\")",
+    "originalTerm": "\"Nanana and Hacchi\" / \"Nanahachi\"",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Serial anime anak-anak lawas di dunia SAO yang mengisahkan kakak beradik memasuki dunia gim video; tontonan favorit Misumi (Mito) semasa kecil sekaligus Yuna.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Nanana dan Hacchi",
+      "Nanana and Hacchi",
+      "Nanahachi",
+      "\"Nanana dan Hacchi\" / \"Nanahachi\""
+    ],
+    "sourceHash": "8b215b897c08"
+  },
+  {
+    "id": "large-nepenthe",
+    "term": "Large Nepenthe",
+    "originalTerm": "Large Nepenthe",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Varian monster tanaman karnivora yang jauh lebih kuat daripada Little Nepenthe dan menghuni pedalaman barat Hutan Horunka di lantai satu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Large Nepenthe"
+    ],
+    "sourceHash": "7dc1d312faf9"
+  },
+  {
+    "id": "spry-shrewman",
+    "term": "Spry Shrewman",
+    "originalTerm": "Spry Shrewman",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Monster manusia tikus bertudung abu-abu berkecepatan tinggi di lantai satu Aincrad, merupakan kerabat lantai awal dari Sly Shrewman.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Spry Shrewman"
+    ],
+    "sourceHash": "0c9b585bfd31"
+  },
+  {
+    "id": "dire-wolf-wily-wolf",
+    "term": "Dire Wolf / Wily Wolf",
+    "originalTerm": "Dire Wolf / Wily Wolf",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Dua spesies monster serigala pemburu malam hari yang berkeliaran di field sekitar Kota Awal dan Desa Roesel pada lantai satu Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dire Wolf / Wily Wolf",
+      "Dire Wolf",
+      "Wily Wolf"
+    ],
+    "sourceHash": "cde12c4832e5"
+  },
+  {
+    "id": "dire-wolf-leader",
+    "term": "Dire Wolf Leader",
+    "originalTerm": "Dire Wolf Leader",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Varian monster bos alfa langka dari Dire Wolf yang mampu melolong dengan skill Calling untuk mengerahkan kawanan serigala.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dire Wolf Leader"
+    ],
+    "sourceHash": "d562751d5ac2"
+  },
+  {
+    "id": "sand-lacerta",
+    "term": "Sand Lacerta",
+    "originalTerm": "Sand Lacerta",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Monster kadal besar (~1 meter) berkulit keras dan bertaring racun di lantai satu Aincrad yang memiliki titik lemah di bagian perut saat melompat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sand Lacerta"
+    ],
+    "sourceHash": "50f6c8892e9f"
+  },
+  {
+    "id": "rock-scorpion",
+    "term": "Rock Scorpion",
+    "originalTerm": "Rock Scorpion",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Monster kalajengking tangguh penghuni lantai satu Aincrad yang ikut terseret dalam gelombang mob train menuju Desa Roesel.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rock Scorpion"
+    ],
+    "sourceHash": "96c150efcfd1"
+  },
+  {
+    "id": "ruthless-warder-chief",
+    "term": "Ruthless Warder Chief",
+    "originalTerm": "Ruthless Warder Chief",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Monster bos menengah tingkat 23 Menara Labirin lantai empat puluh bertema penjara; sipir raksasa berkulit merah gelap bertopeng baja bersenjata batang besi berduri.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ruthless Warder Chief",
+      "Ruthless Warder Chief / Warder Chief",
+      "Warder Chief"
+    ],
+    "sourceHash": "8b6b2ae3ef28"
+  },
+  {
+    "id": "balloon-roussette",
+    "term": "Balloon Roussette",
+    "originalTerm": "Balloon Roussette",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Monster kelelawar malam bertubuh bulat mirip balon di perbukitan timur laut lantai tiga puluh sembilan bertipe deteksi blindsense dengan jarak link luar biasa luas; sasaran farming solo malam hari Kirito.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Balloon Roussette"
+    ],
+    "sourceHash": "8cc6bae1a73f"
+  },
+  {
+    "id": "bracken-the-prison-warden",
+    "term": "Bracken the Prison Warden",
+    "originalTerm": "Bracken the Prison Warden",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Floor Boss lantai empat puluh Aincrad bertema penjara yang dihadapi oleh satu raid party pilihan beranggotakan 48 pemain pada 18 Oktober 2023.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Bracken the Prison Warden"
+    ],
+    "sourceHash": "585dad1b257d"
+  },
+  {
+    "id": "feral-warder-chief",
+    "term": "Feral Warder Chief",
+    "originalTerm": "Feral Warder Chief",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Bos field dungeon reruntuhan penjara lantai empat puluh setinggi lebih dari dua meter bertopeng baja bersenjata kapak besar dua tangan dengan serangan area ber-debuff kelumpuhan 600 detik dan 20 anak buah Tormentor.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Feral Warder Chief",
+      "Feral Warder Chief / Warder Chief"
+    ],
+    "sourceHash": "b629f1dd62fc"
+  },
+  {
+    "id": "tormentor",
+    "term": "Tormentor",
+    "originalTerm": "Tormentor",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Monster demihuman pendek-gempal bertudung compang-camping penghuni dungeon lantai empat puluh yang bersenjata tombak pendek hitam atau pisau deba serta mampu menimpakan debuff Silencing.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Tormentor"
+    ],
+    "sourceHash": "246e33ab3bba"
   }
 ];
 
@@ -11094,6 +11962,7 @@ export const IGNORED_GLOSSARY_TERMS = [
   "cheater / noob / friend message / friend list",
   "limoncello / lemon sour / shochu / mead",
   "katana / shuriken / tatami / shogun",
+  "katana / shuriken / tatami / shogun / manga",
   "dwarf / gnome",
   "database / mana points",
   "kendo",
@@ -11166,5 +12035,21 @@ export const IGNORED_GLOSSARY_TERMS = [
   "stand-alone",
   "Psychokinesis",
   "Water Gun",
-  "randoseru"
+  "randoseru",
+  "Minami-Azabu",
+  "AR",
+  "data crawler",
+  "Brain-Machine Interface",
+  "Co-op / game center",
+  "Gimlet / Moonlight Cooler / Violet Fizz / Parfait Amour / Martini / Margarita / Tom Collins / Manhattan / cordial / lime cordial",
+  "bard / candy sleeve / BPM",
+  "lute",
+  "overlay / nocturne / mezzo-soprano / encore",
+  "blindsense / link / live / enchant",
+  "hi-potion / croque monsieur / troubadour / sasumata / deba",
+  "speedrun / level up / oolong / knickerbockers",
+  "piton / minestrone / sleeping potion / mouse",
+  "shinobi",
+  "Sixth Sense",
+  "Persuasion"
 ];
