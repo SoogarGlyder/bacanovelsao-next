@@ -611,7 +611,7 @@ async function runNovelsMigration(options) {
           sourceType,
           category: 'covers',
           novelSlug: slug,
-          publicId: `${slug}-cover-${shortHash(novel.cover_image.trim())}`,
+          publicId: `${slug}-cover`,
         });
       }
     }
@@ -623,22 +623,24 @@ async function runNovelsMigration(options) {
           sourceType,
           category: 'affiliates',
           novelSlug: slug,
-          publicId: `${slug}-affiliate-${shortHash(novel.affiliate_image.trim())}`,
+          publicId: `${slug}-affiliate`,
         });
       }
     }
-    for (const url of extractHtmlImageUrls(novel.synopsis)) {
+    const synopsisUrls = extractHtmlImageUrls(novel.synopsis);
+    synopsisUrls.forEach((url, idx) => {
       const sourceType = classifyImageUrl(url);
       if (options.sources.has(sourceType)) {
+        const seq = String(idx + 1).padStart(2, '0');
         tasks.push({
           oldUrl: url,
           sourceType,
           category: 'covers',
           novelSlug: slug,
-          publicId: `${slug}-synopsis-${shortHash(url)}`,
+          publicId: `${slug}-synopsis-${seq}`,
         });
       }
-    }
+    });
   }
 
   const { resolvedMap, stats } = await migrateUniqueTasks(tasks, options);
@@ -692,7 +694,7 @@ async function runArticlesMigration(options) {
           sourceType,
           category: 'articles',
           novelSlug: '',
-          publicId: `${slug}-cover-${shortHash(article.image.trim())}`,
+          publicId: `${slug}-cover`,
         });
       }
     }
@@ -704,22 +706,24 @@ async function runArticlesMigration(options) {
           sourceType,
           category: 'affiliates',
           novelSlug: '',
-          publicId: `${slug}-affiliate-${shortHash(article.affiliate_image.trim())}`,
+          publicId: `${slug}-affiliate`,
         });
       }
     }
-    for (const url of extractHtmlImageUrls(article.content)) {
+    const articleUrls = extractHtmlImageUrls(article.content);
+    articleUrls.forEach((url, idx) => {
       const sourceType = classifyImageUrl(url);
       if (options.sources.has(sourceType)) {
+        const seq = String(idx + 1).padStart(2, '0');
         tasks.push({
           oldUrl: url,
           sourceType,
           category: 'articles',
           novelSlug: '',
-          publicId: `${slug}-img-${shortHash(url)}`,
+          publicId: `${slug}-${seq}`,
         });
       }
-    }
+    });
   }
 
   const { resolvedMap, stats } = await migrateUniqueTasks(tasks, options);
@@ -780,18 +784,20 @@ async function runChaptersMigration(options) {
     );
     const chSlug = sanitizeFolderSegment(chapter.chapter_slug || String(chapter._id));
 
-    for (const url of extractHtmlImageUrls(chapter.content)) {
+    const chapterUrls = extractHtmlImageUrls(chapter.content);
+    chapterUrls.forEach((url, idx) => {
       const sourceType = classifyImageUrl(url);
       if (options.sources.has(sourceType)) {
+        const seq = String(idx + 1).padStart(2, '0');
         tasks.push({
           oldUrl: url,
           sourceType,
           category: 'chapters',
           novelSlug: parentSlug,
-          publicId: `${chSlug}-${shortHash(url)}`,
+          publicId: `${chSlug}-${seq}`,
         });
       }
-    }
+    });
   }
 
   const { resolvedMap, stats } = await migrateUniqueTasks(tasks, options);

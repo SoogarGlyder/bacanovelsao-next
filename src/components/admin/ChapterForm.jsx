@@ -402,6 +402,15 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
                   <CloudinaryUploadButton
                     category="chapters"
                     novelSlug={selectedNovelSlug}
+                    publicId={(file) => {
+                      const chSlug = slugify(formData.chapter_slug || formData.title || '');
+                      const stem = slugify(file.name.replace(/\.[^.]+$/, ''));
+                      if (chSlug && stem && !stem.startsWith(chSlug)) {
+                        return `${chSlug}-${stem}`;
+                      }
+                      return stem || chSlug;
+                    }}
+                    overwrite={true}
                     label="+ Upload Gambar (Cloudinary)"
                     className={styles.snippetBtnPrimary}
                     onBeforeSelect={captureCursorPosition}

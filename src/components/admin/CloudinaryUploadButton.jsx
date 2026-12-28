@@ -5,6 +5,8 @@ import React, { useRef, useState } from 'react';
 export default function CloudinaryUploadButton({
   category = 'misc',
   novelSlug = '',
+  publicId = '',
+  overwrite = false,
   label = 'Upload Cloudinary',
   uploadingLabel = 'Mengunggah...',
   className = '',
@@ -38,6 +40,15 @@ export default function CloudinaryUploadButton({
       formData.append('category', category);
       if (novelSlug) {
         formData.append('novelSlug', novelSlug);
+      }
+
+      const resolvedPublicId =
+        typeof publicId === 'function' ? publicId(file) : publicId;
+      if (resolvedPublicId) {
+        formData.append('publicId', resolvedPublicId);
+      }
+      if (overwrite) {
+        formData.append('overwrite', 'true');
       }
 
       const response = await fetch('/api/admin/upload', {

@@ -265,6 +265,12 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
         />
         <CloudinaryUploadButton
           category="covers"
+          publicId={
+            formData.novel_slug || formData.title
+              ? `${slugify(formData.novel_slug || formData.title)}-cover`
+              : ''
+          }
+          overwrite={true}
           label="Upload Cover"
           className={styles.uploadBtn}
           onUploaded={(uploaded) => {
@@ -322,6 +328,12 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
               <span className={styles.snippetLabel}>Sisip di kursor:</span>
               <CloudinaryUploadButton
                 category="covers"
+                publicId={(file) => {
+                  const base = slugify(formData.novel_slug || formData.title || '');
+                  const stem = slugify(file.name.replace(/\.[^.]+$/, ''));
+                  return base && stem ? `${base}-${stem}` : stem || base;
+                }}
+                overwrite={true}
                 label="+ Upload Gambar (Cloudinary)"
                 className={styles.snippetBtnPrimary}
                 onBeforeSelect={captureCursorPosition}
@@ -432,6 +444,12 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
           />
           <CloudinaryUploadButton
             category="affiliates"
+            publicId={
+              formData.novel_slug || formData.title
+                ? `${slugify(formData.novel_slug || formData.title)}-affiliate`
+                : ''
+            }
+            overwrite={true}
             label="Upload Gambar"
             className={styles.uploadBtn}
             onUploaded={(uploaded) => {

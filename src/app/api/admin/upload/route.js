@@ -6,6 +6,7 @@ import {
   isCloudinaryConfigured,
   isEmbeddedRasterSvg,
   resolveUploadFolder,
+  sanitizeFolderSegment,
   uploadBufferToCloudinary,
 } from '@/lib/cloudinary';
 
@@ -60,6 +61,8 @@ export async function POST(request) {
     const file = formData.get('file');
     const category = String(formData.get('category') || 'misc');
     const novelSlug = String(formData.get('novelSlug') || '');
+    const requestedPublicId = String(formData.get('publicId') || '').trim();
+    const overwriteFlag = String(formData.get('overwrite') || '').toLowerCase() === 'true';
 
     if (!file || typeof file === 'string' || typeof file.arrayBuffer !== 'function') {
       return NextResponse.json(
@@ -112,11 +115,19 @@ export async function POST(request) {
 
     const folder = resolveUploadFolder({ category, novelSlug });
 
+    // Gunakan publicId rapi: prioritas dari form (mis. aincrad-i-cover),
+    // fallback ke nama file asli tanpa ekstensi yang disanitasi.
+    const fileStem = uploadFilename.replace(/\.[^.]+$/, '');
+    const cleanPublicId = sanitizeFolderSegment(requestedPublicId || fileStem);
+
     const uploaded = await uploadBufferToCloudinary({
       buffer,
       filename: uploadFilename,
       mimeType: uploadMimeType,
       folder,
+      publicId: cleanPublicId || undefined,
+      overwrite: Boolean(cleanPublicId) && overwriteFlag,
+      uniqueFilename: !cleanPublicId || !overwriteFlag,
       tags: ['linkstart', category],
     });
 

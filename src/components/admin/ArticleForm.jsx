@@ -302,6 +302,12 @@ export default function ArticleForm({
           />
           <CloudinaryUploadButton
             category="articles"
+            publicId={
+              formData.slug || formData.title
+                ? `${slugify(formData.slug || formData.title)}-cover`
+                : ''
+            }
+            overwrite={true}
             label="Upload Cover"
             className={styles.uploadBtn}
             onUploaded={(uploaded) => {
@@ -383,6 +389,15 @@ export default function ArticleForm({
                 <span className={styles.snippetLabel}>Sisip di kursor:</span>
                 <CloudinaryUploadButton
                   category="articles"
+                  publicId={(file) => {
+                    const base = slugify(formData.slug || formData.title || '');
+                    const stem = slugify(file.name.replace(/\.[^.]+$/, ''));
+                    if (base && stem && !stem.startsWith(base)) {
+                      return `${base}-${stem}`;
+                    }
+                    return stem || base;
+                  }}
+                  overwrite={true}
                   label="+ Upload Gambar (Cloudinary)"
                   className={styles.snippetBtnPrimary}
                   onBeforeSelect={captureCursorPosition}
@@ -497,6 +512,12 @@ export default function ArticleForm({
             />
             <CloudinaryUploadButton
               category="affiliates"
+              publicId={
+                formData.slug || formData.title
+                  ? `${slugify(formData.slug || formData.title)}-affiliate`
+                  : ''
+              }
+              overwrite={true}
               label="Upload Gambar"
               className={styles.uploadBtn}
               onUploaded={(uploaded) => {

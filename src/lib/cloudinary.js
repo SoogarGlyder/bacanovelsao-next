@@ -169,7 +169,9 @@ async function postToCloudinaryUpload({
   };
 
   if (publicId) {
-    signParams.public_id = sanitizeFolderSegment(publicId);
+    const cleanId = sanitizeFolderSegment(publicId);
+    signParams.public_id = cleanId;
+    signParams.display_name = cleanId;
     signParams.overwrite = overwrite ? 'true' : 'false';
     signParams.unique_filename = uniqueFilename ? 'true' : 'false';
   }
@@ -198,6 +200,7 @@ async function postToCloudinaryUpload({
 
   if (signParams.public_id) {
     formData.append('public_id', signParams.public_id);
+    formData.append('display_name', signParams.display_name);
     formData.append('overwrite', signParams.overwrite);
     formData.append('unique_filename', signParams.unique_filename);
   }
@@ -302,4 +305,172 @@ export async function uploadRemoteUrlToCloudinary({
     tags,
     transformation,
   });
+}
+
+/**
+ * Mengubah public_id aset yang sudah ada di Cloudinary secara in-place
+ * (tanpa menyisakan file duplikat di Media Library).
+ */
+export async function renameCloudinaryAsset({
+  fromPublicId,
+  toPublicId,
+  overwrite = true,
+  invalidate = true,
+  transformation = DEFAULT_OPTIMIZATION,
+}) {
+  if (!fromPublicId || !toPublicId) {
+    throw new Error('fromPublicId dan toPublicId wajib diisi.');
+  }
+
+  const { cloudName, apiKey, apiSecret } = getCloudinaryConfig();
+  const timestamp = Math.floor(Date.now() / 1000);
+
+  const signParams = {
+    from_public_id: fromPublicId,
+    invalidate: invalidate ? 'true' : 'false',
+    overwrite: overwrite ? 'true' : 'false',
+    timestamp,
+    to_public_id: toPublicId,
+  };
+
+  const signature = signCloudinaryParams(signParams, apiSecret);
+
+  const formData = new FormData();
+  formData.append('from_public_id', fromPublicId);
+  formData.append('to_public_id', toPublicId);
+  formData.append('overwrite', signParams.overwrite);
+  formData.append('invalidate', signParams.invalidate);
+  formData.append('timestamp', String(timestamp));
+  formData.append('api_key', apiKey);
+  formData.append('signature', signature);
+
+  const endpoint = `https://api.cloudinary.com/v1_1/${encodeURIComponent(
+    cloudName
+  )}/image/rename`;
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    body: formData,
+  });
+
+  const payload = await response.json().catch(() => ({}));
+
+  if (!response.ok || !payload.secure_url) {
+    const message =
+      payload?.error?.message ||
+      `Gagal rename aset Cloudinary (HTTP ${response.status}).`;
+    throw new Error(message);
+  }
+
+  const nextDisplayName = String(payload.public_id || toPublicId)
+    .split('/')
+    .pop();
+  if (nextDisplayName) {
+    try {
+      await updateCloudinaryDisplayName({
+        publicId: payload.public_id,
+        displayName: nextDisplayName,
+      });
+    } catch {
+      // Abaikan jika akun memakai Fixed Folder Mode yang tidak memerlukan display_name
+    }
+  }
+
+  return {
+    url: buildOptimizedCloudinaryUrl(payload.secure_url, transformation),
+    rawUrl: payload.secure_url,
+    publicId: payload.public_id,
+    displayName: nextDisplayName,
+    bytes: payload.bytes,
+    format: payload.format,
+  };
+}
+
+/**
+ * Memperbarui display_name aset di Cloudinary Media Library (Dynamic Folder Mode).
+ */
+export async function updateCloudinaryDisplayName({ publicId, displayName }) {
+  if (!publicId || !displayName) {
+    throw new Error('publicId dan displayName wajib diisi.');
+  }
+
+  const { cloudName, apiKey, apiSecret } = getCloudinaryConfig();
+  const auth = Buffer.from(`${apiKey}:${apiSecret}`).toString('base64');
+  const encodedPath = publicId
+    .split('/')
+    .map((seg) => encodeURIComponent(seg))
+    .join('/');
+
+  const endpoint = `https://api.cloudinary.com/v1_1/${encodeURIComponent(
+    cloudName
+  )}/resources/image/upload/${encodedPath}`;
+
+  const body = new URLSearchParams({ display_name: displayName });
+
+  const response = await fetch(endpoint, {
+    method: 'POST',
+    headers: {
+      Authorization: `Basic ${auth}`,
+      'Content-Type': 'application/x-www-form-urlencoded',
+    },
+    body,
+  });
+
+  const payload = await response.json().catch(() => ({}));
+
+  if (!response.ok || payload.error) {
+    throw new Error(
+      payload?.error?.message ||
+        `Gagal memperbarui display_name (HTTP ${response.status}).`
+    );
+  }
+
+  return {
+    publicId: payload.public_id,
+    displayName: payload.display_name,
+  };
+}
+
+/**
+ * Mengambil daftar aset gambar di bawah prefix tertentu (via Cloudinary Admin API).
+ */
+export async function listCloudinaryResources({ prefix = 'linkstart/', maxResults = 500 } = {}) {
+  const { cloudName, apiKey, apiSecret } = getCloudinaryConfig();
+  const auth = Buffer.from(`${apiKey}:${apiSecret}`).toString('base64');
+
+  const resources = [];
+  let nextCursor = '';
+
+  do {
+    const params = new URLSearchParams({
+      prefix,
+      max_results: String(Math.min(maxResults, 500)),
+    });
+    if (nextCursor) {
+      params.set('next_cursor', nextCursor);
+    }
+
+    const endpoint = `https://api.cloudinary.com/v1_1/${encodeURIComponent(
+      cloudName
+    )}/resources/image/upload?${params.toString()}`;
+
+    const response = await fetch(endpoint, {
+      headers: { Authorization: `Basic ${auth}` },
+    });
+    const payload = await response.json().catch(() => ({}));
+
+    if (!response.ok || payload.error) {
+      throw new Error(
+        payload?.error?.message ||
+          `Gagal mengambil daftar aset Cloudinary (HTTP ${response.status}).`
+      );
+    }
+
+    if (Array.isArray(payload.resources)) {
+      resources.push(...payload.resources);
+    }
+    nextCursor = payload.next_cursor || '';
+  } while (nextCursor && resources.length < maxResults);
+
+  return resources;
 }
