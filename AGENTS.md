@@ -89,8 +89,8 @@ File ini berisi aturan arsitektur, batasan bisnis, dan standar verifikasi yang *
 ---
 
 ## Shortcut Perintah Rutin
-- **Update / Cek Timeline (`"update timeline"`, `"update timeline <novel_slug>"`, `"cek timeline"`):**
-  - Agent WAJIB langsung menjalankan SOP di `docs/PROMPT_UPDATE_TIMELINE.md` menggunakan script read-only `scripts/check-missing-timeline.mjs` (tambahkan `--novel=<slug>` bila pengguna menyebut novel tertentu) tanpa perlu bertanya ulang chapter mana yang harus diinput.
+- **Update / Cek Timeline (`"update timeline"`, `"update timeline <arc>"`, `"update timeline <novel_slug>"`, `"cek timeline"`):**
+  - Agent WAJIB langsung menjalankan SOP multi-arc di `docs/PROMPT_UPDATE_TIMELINE.md` menggunakan script read-only `scripts/check-missing-timeline.mjs` (tambahkan `--arc=<aincrad|alfheim|ggo|underworld|unital-ring>` atau `--novel=<slug>` bila pengguna menyebut arc/novel tertentu; gunakan `--summary` untuk `"cek timeline"`) tanpa perlu bertanya ulang chapter mana yang harus diinput.
   - Standar ringkasan `title` tiap item timeline: **maksimal 13–14 kata** (target ideal 8–13 kata, dilarang melebihi 14 kata) agar ringkas dan konsisten.
   - Jika tidak ada chapter baru yang ditemukan (`missing_count === 0`), cukup laporkan bahwa timeline sudah sinkron 100% dengan database.
 - **Update / Cek Halaman Wiki (`"update halaman wiki"`, `"update wiki"`, `"update halaman wiki <nama-file.md>"`, `"cek wiki"`):**

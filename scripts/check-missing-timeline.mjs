@@ -2,31 +2,16 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import mongoose from 'mongoose';
 import {
+  ALL_CANONICAL_NOVEL_SLUGS,
+  TIMELINE_ARCS,
+  TIMELINE_ARC_MAP,
+} from '../src/data/timeline/arcs.js';
+import {
   IGNORED_TIMELINE_URLS,
   TIMELINE_DATA,
 } from '../src/data/timelineData.js';
 
-export const AINCRAD_NOVEL_SLUGS = [
-  'aincrad-i',
-  'aincrad-ii',
-  'early-late',
-  'kiss-fly',
-  'progressive-the-next-day',
-  'progressive-the-seventh-day',
-  'progressive-aria-audio-drama',
-  'memorable-song',
-  'progressive-cureable-pain',
-  'hopeful-chant',
-  'progressive-i',
-  'progressive-ii',
-  'progressive-iii',
-  'progressive-iv',
-  'progressive-v',
-  'progressive-vi',
-  'progressive-vii',
-  'progressive-viii',
-  'progressive-ix',
-];
+export const AINCRAD_NOVEL_SLUGS = TIMELINE_ARC_MAP.aincrad.novelSlugs;
 
 const EXCERPT_START_LENGTH = 700;
 const EXCERPT_END_LENGTH = 300;
@@ -86,6 +71,10 @@ function loadMongoUriFallback() {
 
 function parseArgs(argv) {
   let novelFilter = null;
+  let arcFilter = null;
+  let summaryOnly = false;
+
+  const validArcs = ['all', ...TIMELINE_ARCS.map((arc) => arc.id)];
 
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -94,14 +83,46 @@ function parseArgs(argv) {
       console.log(
         [
           'Penggunaan:',
-          '  node --env-file=.env.local scripts/check-missing-timeline.mjs [--novel=<slug>]',
+          '  node --env-file=.env.local scripts/check-missing-timeline.mjs [--arc=<arc>] [--novel=<slug>] [--summary]',
           '',
           'Opsi:',
+          `  --arc=<arc>     Filter arc tertentu (${validArcs.join(' | ')}). Default: all.`,
           '  --novel=<slug>  Filter pengecekan hanya untuk satu novel_slug tertentu.',
+          '  --summary       Tampilkan ringkasan jumlah missing tanpa isi excerpt chapter.',
           '  -h, --help      Tampilkan bantuan ini.',
         ].join('\n')
       );
       process.exit(0);
+    }
+
+    if (arg === '--summary') {
+      summaryOnly = true;
+      continue;
+    }
+
+    if (arg.startsWith('--arc=')) {
+      const value = arg.slice('--arc='.length).trim().toLowerCase();
+      if (!validArcs.includes(value)) {
+        console.error(
+          `[ERROR] Nilai --arc tidak valid: "${value}". Pilihan: ${validArcs.join(', ')}`
+        );
+        process.exit(1);
+      }
+      arcFilter = value;
+      continue;
+    }
+
+    if (arg === '--arc') {
+      const next = argv[i + 1]?.trim().toLowerCase();
+      if (!next || !validArcs.includes(next)) {
+        console.error(
+          `[ERROR] Flag --arc membutuhkan salah satu nilai: ${validArcs.join(', ')}`
+        );
+        process.exit(1);
+      }
+      arcFilter = next;
+      i += 1;
+      continue;
     }
 
     if (arg.startsWith('--novel=')) {
@@ -129,7 +150,7 @@ function parseArgs(argv) {
     process.exit(1);
   }
 
-  return { novelFilter };
+  return { novelFilter, arcFilter, summaryOnly };
 }
 
 function normalizeUrl(url) {
@@ -203,6 +224,13 @@ function buildExcerpt(html) {
   };
 }
 
+function resolveNovelArcs(slug) {
+  const matched = TIMELINE_ARCS.filter((arc) => arc.novelSlugs.includes(slug)).map(
+    (arc) => arc.id
+  );
+  return matched.length > 0 ? matched : ['unknown'];
+}
+
 // Skema read-only (autoIndex: false agar tidak melakukan operasi tulis/index apa pun ke MongoDB).
 const NovelSchema = new mongoose.Schema(
   {
@@ -229,7 +257,9 @@ const Chapter =
   mongoose.models.Chapter || mongoose.model('Chapter', ChapterSchema);
 
 async function run() {
-  const { novelFilter } = parseArgs(process.argv.slice(2));
+  const { novelFilter, arcFilter, summaryOnly } = parseArgs(
+    process.argv.slice(2)
+  );
   loadMongoUriFallback();
 
   const mongoUri = process.env.MONGODB_URI;
@@ -241,7 +271,15 @@ async function run() {
     process.exit(1);
   }
 
-  const targetSlugs = novelFilter ? [novelFilter] : AINCRAD_NOVEL_SLUGS;
+  const effectiveArc = arcFilter || (novelFilter ? null : 'all');
+  let targetSlugs;
+  if (novelFilter) {
+    targetSlugs = [novelFilter];
+  } else if (effectiveArc && effectiveArc !== 'all') {
+    targetSlugs = TIMELINE_ARC_MAP[effectiveArc].novelSlugs;
+  } else {
+    targetSlugs = ALL_CANONICAL_NOVEL_SLUGS;
+  }
 
   const timelineUrlSet = new Set();
   for (const block of TIMELINE_DATA) {
@@ -282,9 +320,13 @@ async function run() {
 
     const novelIds = foundNovels.map((novel) => novel._id);
 
+    const chapterProjection = summaryOnly
+      ? 'novel title chapter_number chapter_slug'
+      : 'novel title chapter_number chapter_slug content';
+
     const chapters = novelIds.length
       ? await Chapter.find({ novel: { $in: novelIds } })
-          .select('novel title chapter_number chapter_slug content')
+          .select(chapterProjection)
           .sort({ chapter_number: 1, _id: 1 })
           .lean()
       : [];
@@ -306,6 +348,8 @@ async function run() {
     });
 
     const missingChapters = [];
+    const missingByArc = {};
+
     for (const chapter of chapters) {
       const parentNovel = novelById.get(String(chapter.novel));
       if (!parentNovel) continue;
@@ -317,20 +361,34 @@ async function run() {
         continue;
       }
 
-      const { excerpt_start, excerpt_end } = buildExcerpt(chapter.content);
+      const candidateArcs =
+        effectiveArc && effectiveArc !== 'all'
+          ? [effectiveArc]
+          : resolveNovelArcs(parentNovel.novel_slug);
+      const primaryArc = candidateArcs[0];
+      missingByArc[primaryArc] = (missingByArc[primaryArc] || 0) + 1;
 
-      missingChapters.push({
+      const entry = {
+        arc: primaryArc,
+        candidate_arcs: candidateArcs,
         novel_slug: parentNovel.novel_slug,
         novel_title: parentNovel.title,
         chapter_number: chapter.chapter_number,
         chapter_title: chapter.title,
         url,
-        excerpt_start,
-        excerpt_end,
-      });
+      };
+
+      if (!summaryOnly) {
+        const { excerpt_start, excerpt_end } = buildExcerpt(chapter.content);
+        entry.excerpt_start = excerpt_start;
+        entry.excerpt_end = excerpt_end;
+      }
+
+      missingChapters.push(entry);
     }
 
     const output = {
+      filter_arc: effectiveArc,
       filter_novel: novelFilter,
       checked_novels: foundNovels.map((novel) => novel.novel_slug),
       not_found_in_db: notFoundInDb,
@@ -338,6 +396,7 @@ async function run() {
       timeline_urls_count: timelineUrlSet.size,
       ignored_urls_count: ignoredUrlSet.size,
       missing_count: missingChapters.length,
+      missing_by_arc: missingByArc,
       missing_chapters: missingChapters,
     };
 

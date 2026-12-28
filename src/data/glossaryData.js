@@ -10973,14 +10973,15 @@ export const GLOSSARY_DATA = [
       "ALO",
       "Alicization"
     ],
-    "description": "Gadis berusia 12 tahun pengguna belati yang memenangkan NerveGear dari undian daring; sempat mengalami perundungan di sekolah dunia nyata sebelum memulai petualangannya di Aincrad lewat penemuan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal.",
+    "description": "Gadis pengguna belati berusia 13 tahun (level 44 di lantai 35) yang memenangkan NerveGear dari undian daring dan merupakan putri seorang reporter. Dijuluki \"Dragon Master Silica\" karena menjadi beast tamer langka yang menjinakkan Pina (Feathered Little Dragon) di lantai 8 dekat Frieven; ia menyapa Kirito \"Kak Kirito\" dan menerima perlengkapan langka Silverthread Armor serta Ebon Dagger darinya.",
     "relatedWikiSlug": "silica",
     "aliases": [
       "Silica",
       "Ayano Keiko",
-      "Keiko Ayano"
+      "Keiko Ayano",
+      "Dragon Master Silica"
     ],
-    "sourceHash": "130bdab5a0ba"
+    "sourceHash": "8e5ac39359b0"
   },
   {
     "id": "pina",
@@ -10991,12 +10992,12 @@ export const GLOSSARY_DATA = [
       "SAO",
       "Progressive"
     ],
-    "description": "Kucing berbulu abu-abu peliharaan Silica di dunia nyata sekaligus nama sementara yang ia berikan kepada kucing abu-abu yang dikejarnya di Kota Awal, yang kelak juga menjadi nama naga berbulu familiar miliknya di Aincrad.",
+    "description": "Kucing berbulu abu-abu peliharaan Silica di dunia nyata sekaligus nama sementara untuk kucing yang dikejarnya di Kota Awal. Di Aincrad, Pina menjadi nama familiar spirit naga bersayap biru muda pucat teman satu-satunya Silica yang sempat mengorbankan diri melindunginya hingga menyisakan sehelai bulu.",
     "relatedWikiSlug": null,
     "aliases": [
       "Pina"
     ],
-    "sourceHash": "b7c8cac2530b"
+    "sourceHash": "37149e6c3c63"
   },
   {
     "id": "lisbeth",
@@ -11937,6 +11938,4249 @@ export const GLOSSARY_DATA = [
       "Tormentor"
     ],
     "sourceHash": "246e33ab3bba"
+  },
+  {
+    "id": "black-swordsman",
+    "term": "Pendekar Pedang Hitam",
+    "originalTerm": "Black Swordsman",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Julukan terkenal Kirito sebagai pemain solo berpakaian serba hitam yang bertarung menggunakan pedang satu tangan tanpa perisai.",
+    "relatedWikiSlug": "kirito",
+    "aliases": [
+      "Black Swordsman",
+      "Pendekar Pedang Hitam",
+      "The Black Swordsman"
+    ],
+    "sourceHash": "30d97d445143"
+  },
+  {
+    "id": "night-sky-blade",
+    "term": "Night-Sky Blade (\"Si Hitam\")",
+    "originalTerm": "Night-Sky Blade / Black One",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pedang hitam pusaka milik Kirito di Underworld yang ditempa Sadore dari cabang pohon raksasa Gigas Cedar dan akrab dijuluki \"Si Hitam\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Night-Sky Blade / Black One",
+      "Night-Sky Blade",
+      "Black One",
+      "Night-Sky Blade / \"Si Hitam\""
+    ],
+    "sourceHash": "2fd2bd58cd25"
+  },
+  {
+    "id": "pekerjaan-mulia-calling",
+    "term": "Pekerjaan Mulia (Calling)",
+    "originalTerm": "Calling / Sacred Task",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Profesi atau tugas seumur hidup yang dianugerahkan kepada setiap penduduk Human Empire di Underworld sejak mereka menginjak usia sepuluh tahun.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Calling / Sacred Task",
+      "Sacred Task",
+      "pekerjaan mulia",
+      "\"pekerjaan mulia\""
+    ],
+    "sourceHash": "9882cb757249"
+  },
+  {
+    "id": "rosalia",
+    "term": "Rosalia",
+    "originalTerm": "Rosalia",
+    "category": "Karakter",
+    "series": [
+      "SAO"
+    ],
+    "description": "Pemain perempuan berambut merah keriting pengguna tombak dari bekas party Silica sekaligus ketua guild jingga Titan's Hand. Ia memanfaatkan status kursor hijaunya untuk memancing mangsa ke titik penyergapan dan menjadi dalang penyerangan guild Silver Flags.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rosalia"
+    ],
+    "sourceHash": "3ef5fe35dc9f"
+  },
+  {
+    "id": "bukit-kenangan",
+    "term": "Bukit Kenangan",
+    "originalTerm": "Hill of Memories",
+    "category": "Lokasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Medan labirin di bagian selatan lantai 47 Aincrad tempat mekarnya Bunga Pneuma untuk membangkitkan familiar spirit yang gugur dalam batas waktu tiga hari.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Hill of Memories",
+      "Bukit Kenangan"
+    ],
+    "sourceHash": "f67bc3e30f03"
+  },
+  {
+    "id": "weathercock-pavilion",
+    "term": "Weathercock Pavilion",
+    "originalTerm": "Weathercock Pavilion",
+    "category": "Lokasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Penginapan dua lantai megah berrestoran luas di desa permukiman lantai 35 yang terkenal dengan hidangan cheesecake-nya, tempat Silica dan Kirito menginap.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Weathercock Pavilion"
+    ],
+    "sourceHash": "ee0d99e3386b"
+  },
+  {
+    "id": "floria",
+    "term": "Floria",
+    "originalTerm": "Floria",
+    "category": "Lokasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Kota utama di lantai 47 Aincrad—lantai berjuluk Kebun Bunga yang memiliki Hutan Bunga Raksasa di ujung utara serta Bukit Kenangan di sisi selatan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Floria"
+    ],
+    "sourceHash": "60de6bce5ac6"
+  },
+  {
+    "id": "titans-hand",
+    "term": "Titan's Hand",
+    "originalTerm": "Titan's Hand",
+    "category": "Organisasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Guild jingga perampok dan PK pimpinan Rosalia di lantai menengah Aincrad yang memanfaatkan anggota berkursor hijau sebagai umpan untuk menyergap korban.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Titan's Hand"
+    ],
+    "sourceHash": "bd025d374bdd"
+  },
+  {
+    "id": "silver-flags",
+    "term": "Silver Flags",
+    "originalTerm": "Silver Flags",
+    "category": "Organisasi",
+    "series": [
+      "SAO"
+    ],
+    "description": "Guild yang disergap Titan's Hand di lantai 38 hingga empat anggotanya tewas; ketuanya memohon kepada Kirito agar menyeret para pelakunya ke penjara Istana Besi Hitam.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Silver Flags"
+    ],
+    "sourceHash": "5092da684ca1"
+  },
+  {
+    "id": "the-army",
+    "term": "The Army",
+    "originalTerm": "The Army",
+    "category": "Organisasi",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Organisasi sekaligus guild berukuran raksasa yang bermarkas di Istana Besi Hitam Kota Awal dan mengelola penjara bagi para pemain kriminal di Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "The Army"
+    ],
+    "sourceHash": "6e3517bb99ac"
+  },
+  {
+    "id": "familiar-spirit",
+    "term": "Familiar Spirit",
+    "originalTerm": "familiar spirit",
+    "category": "Sistem",
+    "series": [
+      "SAO"
+    ],
+    "description": "Monster pendamping jinak yang berhasil dijinakkan oleh seorang beast tamer melalui event langka di Aincrad, seperti Pina milik Silica.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "familiar spirit",
+      "Familiar Spirit"
+    ],
+    "sourceHash": "7835f1f8a65d"
+  },
+  {
+    "id": "beast-tamer",
+    "term": "Beast Tamer",
+    "originalTerm": "beast tamer",
+    "category": "Sistem",
+    "series": [
+      "SAO"
+    ],
+    "description": "Julukan langka bagi pemain Aincrad—bukan nama kelas maupun skill sistem resmi—yang berhasil menjinakkan monster liar menjadi familiar spirit pendamping.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "beast tamer",
+      "Beast Tamer"
+    ],
+    "sourceHash": "87b6f22875d0"
+  },
+  {
+    "id": "hit-and-away",
+    "term": "Hit and Away",
+    "originalTerm": "hit and away",
+    "category": "Lainnya",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Taktik bertarung serang-dan-mundur secara cepat untuk melancarkan pukulan sambil menghindari jangkauan serangan balik musuh.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "hit and away",
+      "Hit and Away"
+    ],
+    "sourceHash": "31590fbbd24d"
+  },
+  {
+    "id": "hati-pina",
+    "term": "Hati Pina",
+    "originalTerm": "Pina's Heart",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Item berupa sehelai bulu biru muda peninggalan Pina yang dapat dipakai membangkitkannya kembali dalam batas waktu tiga hari sebelum berubah status menjadi relik.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Pina's Heart",
+      "Hati Pina"
+    ],
+    "sourceHash": "fb8de4292fd4"
+  },
+  {
+    "id": "silverthread-armor",
+    "term": "Silverthread Armor",
+    "originalTerm": "Silverthread Armor",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Zirah ringan bermutu langka pemberian Kirito kepada Silica untuk meningkatkan pertahanannya menjelang perjalanan ke Bukit Kenangan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Silverthread Armor"
+    ],
+    "sourceHash": "0428835fde94"
+  },
+  {
+    "id": "ebon-dagger",
+    "term": "Ebon Dagger",
+    "originalTerm": "Ebon Dagger",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Pisau belati berwarna gelap bermutu langka yang diberikan Kirito kepada Silica sebagai pengganti senjata lamanya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ebon Dagger"
+    ],
+    "sourceHash": "485e3c4051a5"
+  },
+  {
+    "id": "ruby-ichor",
+    "term": "Ruby Ichor",
+    "originalTerm": "Ruby Ichor",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Item minuman hangat berwarna merah bercita rasa asam-manis milik Kirito yang memberikan efek peningkatan stats ketangkasan satu tingkat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ruby Ichor"
+    ],
+    "sourceHash": "58e02dee7b18"
+  },
+  {
+    "id": "mirage-sphere",
+    "term": "Mirage Sphere",
+    "originalTerm": "Mirage Sphere",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Item bola kristal kecil milik Kirito yang mampu memancarkan proyeksi peta holografi tiga dimensi secara terperinci dari seluruh satu lantai Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Mirage Sphere"
+    ],
+    "sourceHash": "d01937459555"
+  },
+  {
+    "id": "bunga-pneuma",
+    "term": "Bunga Pneuma",
+    "originalTerm": "Pneuma Flower",
+    "category": "Item",
+    "series": [
+      "SAO"
+    ],
+    "description": "Bunga putih bercahaya tujuh kelopak yang mekar di puncak Bukit Kenangan lantai 47; tetesan embunnya sanggup menghidupkan kembali familiar spirit lewat item hatinya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Pneuma Flower",
+      "Bunga Pneuma"
+    ],
+    "sourceHash": "9f92d86df86f"
+  },
+  {
+    "id": "detail-focusing-system",
+    "term": "Detail Focusing System",
+    "originalTerm": "Detail Focusing System / focus system",
+    "category": "Sistem",
+    "series": [
+      "SAO"
+    ],
+    "description": "Sistem grafis Sword Art Online yang merender tekstur objek secara sangat mendetail hanya ketika pemain memfokuskan pandangan kepadanya demi menghemat sumber daya sistem.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Detail Focusing System / focus system",
+      "Detail Focusing System",
+      "focus system"
+    ],
+    "sourceHash": "ded0dc68ae2c"
+  },
+  {
+    "id": "guild-jingga-pemain-hijau",
+    "term": "Guild Jingga / Pemain Hijau",
+    "originalTerm": "orange guild / green player",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Progressive"
+    ],
+    "description": "Klasifikasi status kriminal di Aincrad: guild jingga beranggotakan para pemain berkursor jingga pelaku kejahatan, sedangkan pemain hijau adalah pemain berkursor hijau non-kriminal.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "orange guild / green player",
+      "orange guild",
+      "green player",
+      "guild jingga / pemain hijau",
+      "guild jingga",
+      "pemain hijau"
+    ],
+    "sourceHash": "a3735074ec38"
+  },
+  {
+    "id": "feathered-little-dragon",
+    "term": "Feathered Little Dragon",
+    "originalTerm": "Feathered Little Dragon",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Spesies monster naga mungil langka berbulu biru pucat dengan dua helai bulu ekor panjang di lantai delapan Aincrad; spesies dari Pina, familiar spirit milik Silica.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Feathered Little Dragon"
+    ],
+    "sourceHash": "5f69edb4b64e"
+  },
+  {
+    "id": "drunk-ape",
+    "term": "Drunk Ape",
+    "originalTerm": "Drunk Ape",
+    "category": "Lainnya",
+    "series": [
+      "SAO"
+    ],
+    "description": "Monster manusia kera raksasa berbulu merah tua terkuat di Hutan Kelana lantai 35 yang bersenjata pentungan kayu serta gentong cairan pemulih HP dan bertarung secara berkelompok.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Drunk Ape"
+    ],
+    "sourceHash": "bf9d9621d3b3"
+  },
+  {
+    "id": "rapid-bite",
+    "term": "Rapid Bite",
+    "originalTerm": "Rapid Bite",
+    "category": "Skill",
+    "series": [
+      "SAO"
+    ],
+    "description": "Sword skill pisau belati tipe serangan terjang tingkat menengah yang kerap digunakan Silica.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rapid Bite"
+    ],
+    "sourceHash": "ef1f8629821d"
+  },
+  {
+    "id": "fad-edge",
+    "term": "Fad Edge",
+    "originalTerm": "Fad Edge",
+    "category": "Skill",
+    "series": [
+      "SAO"
+    ],
+    "description": "Sword skill pisau belati tipe kombo cepat empat tebasan beruntun andalan Silica.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Fad Edge"
+    ],
+    "sourceHash": "2e4eeb936464"
+  },
+  {
+    "id": "eugeo",
+    "term": "Eugeo",
+    "originalTerm": "Eugeo",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sahabat masa kecil Kirito dan Alice di Desa Rulid yang bertugas sebagai penebang Gigas Cedar generasi ketujuh; kelak menjadi Murid Elit Akademi Pedang dan pemilik awal Artefak Suci Blue Rose Sword.",
+    "relatedWikiSlug": "eugeo",
+    "aliases": [
+      "Eugeo"
+    ],
+    "sourceHash": "2155e746cf10"
+  },
+  {
+    "id": "alice",
+    "term": "Alice (Alice Zuberg / Alice Synthesis Thirty)",
+    "originalTerm": "Alice / Alice Zuberg / Alice Synthesis Thirty",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Putri Kepala Desa Rulid sekaligus pelajar ilmu sakral bimbingan Suster Azalia yang kelak menjadi Integrity Knight ke-30 berjuluk Ksatria Osmanthus dan meninggalkan Underworld menuju dunia nyata seusai perang.",
+    "relatedWikiSlug": "alice",
+    "aliases": [
+      "Alice / Alice Zuberg / Alice Synthesis Thirty",
+      "Alice",
+      "Alice Zuberg",
+      "Alice Synthesis Thirty"
+    ],
+    "sourceHash": "d17310c17c12"
+  },
+  {
+    "id": "kek-garitta",
+    "term": "Kek Garitta",
+    "originalTerm": "Garitta / Grandpa Garitta",
+    "category": "Karakter",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Mantan penebang Gigas Cedar generasi keenam di Desa Rulid yang sekaligus menjadi guru kapak bagi Eugeo.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Garitta / Grandpa Garitta",
+      "Garitta",
+      "Grandpa Garitta",
+      "Kek Garitta"
+    ],
+    "sourceHash": "e0a8bca146db"
+  },
+  {
+    "id": "suster-azalia",
+    "term": "Suster Azalia",
+    "originalTerm": "Sister Azalia",
+    "category": "Karakter",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Biarawati gereja Desa Rulid yang memberikan pendidikan khusus ilmu sakral kepada Alice Zuberg.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sister Azalia",
+      "Suster Azalia"
+    ],
+    "sourceHash": "e3ff2b947391"
+  },
+  {
+    "id": "orick",
+    "term": "Orick",
+    "originalTerm": "Orick",
+    "category": "Karakter",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Ayah kandung Eugeo yang bekerja sebagai petani gandum turun-temurun di lahan budidaya selatan Desa Rulid.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Orick"
+    ],
+    "sourceHash": "e701faab98f0"
+  },
+  {
+    "id": "bibi-sadina",
+    "term": "Bibi Sadina",
+    "originalTerm": "Sadina / Aunt Sadina",
+    "category": "Karakter",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Ibu kandung Alice Zuberg dan Selka Zuberg yang tinggal di Desa Rulid.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sadina / Aunt Sadina",
+      "Sadina",
+      "Aunt Sadina",
+      "Bibi Sadina"
+    ],
+    "sourceHash": "62580253d449"
+  },
+  {
+    "id": "neigi-barbossa",
+    "term": "Neigi Barbossa (Om Barbossa)",
+    "originalTerm": "Neigi Barbossa / Uncle Barbossa",
+    "category": "Karakter",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Kepala keluarga Barbossa pemilik lahan gandum terluas di Desa Rulid yang berwatak ketus dan kerap memprotes lambannya penebangan Gigas Cedar.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Neigi Barbossa / Uncle Barbossa",
+      "Neigi Barbossa",
+      "Uncle Barbossa",
+      "Om Barbossa",
+      "Om Neigi"
+    ],
+    "sourceHash": "b5c3dc6629f1"
+  },
+  {
+    "id": "bercouli",
+    "term": "Bercouli (Bercouli Synthesis One)",
+    "originalTerm": "Bercouli / Bercouli Synthesis One",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pendekar pedang legendaris pendiri Desa Rulid tiga ratus tahun silam sekaligus Komandan pertama Ordo Integrity Knight pemilik Time-Splitting Sword dan ayah dari Berche.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Bercouli / Bercouli Synthesis One",
+      "Bercouli",
+      "Bercouli Synthesis One"
+    ],
+    "sourceHash": "89efa8b380fd"
+  },
+  {
+    "id": "ronie-arabel",
+    "term": "Ronie Arabel (Ronie Arabel Thirty-Three)",
+    "originalTerm": "Ronie Arabel / Ronie Arabel Thirty-Three",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Protagonis utama arc Moon Cradle; mantan pelayan dan junior Kirito di Akademi Pedang sekaligus Integrity Knight Magang pemilik naga Tsukigake dan pedang Moonbeam Sword yang resmi menjadi Integrity Knight ke-33 tanpa Ritual Sintesis.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ronie Arabel / Ronie Arabel Thirty-Three",
+      "Ronie Arabel",
+      "Ronie Arabel Thirty-Three",
+      "Ronie"
+    ],
+    "sourceHash": "f3f359ab2878"
+  },
+  {
+    "id": "tiese-schtrinen",
+    "term": "Tiese Schtrinen (Tiese Schtrinen Thirty-Two)",
+    "originalTerm": "Tiese Schtrinen / Tiese Schtrinen Thirty-Two",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sahabat erat Ronie Arabel berambut merah menyala sekaligus mantan junior Eugeo di Akademi Pedang; pemilik naga Shimosaki yang diangkat menjadi Integrity Knight ke-32 dan diamanahi Blue Rose Sword oleh Kirito.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Tiese Schtrinen / Tiese Schtrinen Thirty-Two",
+      "Tiese Schtrinen",
+      "Tiese Schtrinen Thirty-Two",
+      "Tiese"
+    ],
+    "sourceHash": "9580452eee6d"
+  },
+  {
+    "id": "selka-zuberg",
+    "term": "Selka Zuberg",
+    "originalTerm": "Selka Zuberg",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Adik perempuan Alice Zuberg yang bertugas sebagai biarawati magang gereja Desa Rulid sekaligus kandidat pelatihan di Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Selka Zuberg",
+      "Selka"
+    ],
+    "sourceHash": "d75694eb2049"
+  },
+  {
+    "id": "fanatio-synthesis-two",
+    "term": "Fanatio Synthesis Two (Komandan Fanatio)",
+    "originalTerm": "Fanatio Synthesis Two / Commander Fanatio",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Komandan Ordo Integrity Knight penerus Bercouli sekaligus ibu dari Berche; pemimpin yang tegas, berwibawa, lugas, dan penyayang secara diam-diam.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Fanatio Synthesis Two / Commander Fanatio",
+      "Fanatio Synthesis Two",
+      "Commander Fanatio",
+      "Komandan Fanatio",
+      "Fanatio"
+    ],
+    "sourceHash": "6b078329c391"
+  },
+  {
+    "id": "berche",
+    "term": "Berche",
+    "originalTerm": "Berche",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Bayi laki-laki putra Bercouli dan Fanatio yang mewarisi kekuatan fisik luar biasa sejak masih bayi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Berche"
+    ],
+    "sourceHash": "d7ad530f94c2"
+  },
+  {
+    "id": "deusolbert-synthesis-seven",
+    "term": "Deusolbert Synthesis Seven",
+    "originalTerm": "Deusolbert Synthesis Seven",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Integrity Knight senior pemanah pemilik Conflagration Bow sekaligus instruktur pedang para ksatria magang yang akrab disapa \"Deu\" oleh Kirito.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Deusolbert Synthesis Seven",
+      "Deusolbert",
+      "Deu"
+    ],
+    "sourceHash": "a78b51ebfa0a"
+  },
+  {
+    "id": "sheyta-synthesis-twelve",
+    "term": "Sheyta Synthesis Twelve",
+    "originalTerm": "Sheyta Synthesis Twelve",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Integrity Knight ke-12 bergelar Duta Besar Berkuasa Penuh Human Empire di Obsidia, istri Iskahn dan ibu Leazetta; irit bicara dan dikenal dari julukan Ksatria Bisu hingga Sheyta Tanpa Senjata.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sheyta Synthesis Twelve",
+      "Sheyta"
+    ],
+    "sourceHash": "6b078f54a4a7"
+  },
+  {
+    "id": "nergius-synthesis-sixteen",
+    "term": "Nergius Synthesis Sixteen",
+    "originalTerm": "Nergius Synthesis Sixteen / \"Negio\" / \"little Negi\"",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Integrity Knight senior yang telah mengabdi lebih dari seratus tahun, pemilik Budding Storm Spear dan naga Shionade; berwatak kaku dan mudah kesal bila digoda \"Negio\" atau \"Negi kecil\" oleh Entokia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Nergius Synthesis Sixteen / \"Negio\" / \"little Negi\"",
+      "Nergius Synthesis Sixteen",
+      "Nergius",
+      "Negio",
+      "little Negi",
+      "Negi kecil"
+    ],
+    "sourceHash": "815a3493007c"
+  },
+  {
+    "id": "entokia-synthesis-eighteen",
+    "term": "Entokia Synthesis Eighteen (\"Enki\")",
+    "originalTerm": "Entokia Synthesis Eighteen / \"Enki\"",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Integrity Knight senior rekan dekat Nergius yang pernah bertugas di imperium selatan; berkepribadian santai, ramah, gemar menggoda Nergius, dan menyapa Kirito \"Tuan Besar Kirito\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Entokia Synthesis Eighteen / \"Enki\"",
+      "Entokia Synthesis Eighteen",
+      "Entokia",
+      "Enki"
+    ],
+    "sourceHash": "4b15a69d0bbf"
+  },
+  {
+    "id": "renly-synthesis-twenty-seven",
+    "term": "Renly Synthesis Twenty-Seven",
+    "originalTerm": "Renly Synthesis Twenty-Seven",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Integrity Knight ke-27 pemilik Double-Winged Blades dan naga Kazenui yang berhati lembut, rendah hati, serta akrab dengan Ronie dan Tiese.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Renly Synthesis Twenty-Seven",
+      "Renly"
+    ],
+    "sourceHash": "278f15c58a50"
+  },
+  {
+    "id": "linel-dan-fizel",
+    "term": "Linel Synthesis Twenty-Eight & Fizel Synthesis Twenty-Nine",
+    "originalTerm": "Linel Synthesis Twenty-Eight & Fizel Synthesis Twenty-Nine",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dua Integrity Knight muda mantan biarawati uji coba pemilik naga Hinageshi dan Himawari yang bertugas mengintai wilayah barat; tampil usil namun dingin dan tajam saat bertempur.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Linel Synthesis Twenty-Eight & Fizel Synthesis Twenty-Nine",
+      "Linel Synthesis Twenty-Eight",
+      "Fizel Synthesis Twenty-Nine",
+      "Linel",
+      "Fizel"
+    ],
+    "sourceHash": "806f8041b242"
+  },
+  {
+    "id": "eldrie-synthesis-thirty-one",
+    "term": "Eldrie Synthesis Thirty-One",
+    "originalTerm": "Eldrie Synthesis Thirty-One",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang Integrity Knight ke-31 pengguna Frostscale Whip sekaligus murid Alice yang gugur saat melindungi gurunya dalam Perang Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Eldrie Synthesis Thirty-One",
+      "Eldrie"
+    ],
+    "sourceHash": "e03900694996"
+  },
+  {
+    "id": "sortiliena-serlut",
+    "term": "Sortiliena Serlut (Jenderal Serlut / \"Liena\")",
+    "originalTerm": "Sortiliena Serlut / General Serlut / \"Liena\"",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mantan senior sekaligus pembimbing Kirito di Akademi Pedang Imperium Centoria Utara yang kini menjabat Jenderal Pasukan Penjaga Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sortiliena Serlut / General Serlut / \"Liena\"",
+      "Sortiliena Serlut",
+      "General Serlut",
+      "Jenderal Serlut",
+      "Liena"
+    ],
+    "sourceHash": "9288ea19af6d"
+  },
+  {
+    "id": "volo-levantein",
+    "term": "Volo Levantein",
+    "originalTerm": "Volo Levantein",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mantan Murid Elit peringkat pertama Akademi Pedang Imperium Centoria Utara yang kini mengabdi sebagai instruktur pedang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Volo Levantein"
+    ],
+    "sourceHash": "639af0b2e842"
+  },
+  {
+    "id": "frenica-cesky",
+    "term": "Frenica Cesky",
+    "originalTerm": "Frenica Cesky",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Murid Elit Akademi Pedang Imperium Centoria Utara berusia 17 tahun yang merupakan rekan satu angkatan Ronie Arabel dan Tiese Schtrinen.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Frenica Cesky"
+    ],
+    "sourceHash": "86d9ef320a87"
+  },
+  {
+    "id": "raios-antinous",
+    "term": "Raios Antinous",
+    "originalTerm": "Raios Antinous",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang bangsawan tinggi sekaligus Murid Elit Akademi Pedang yang korup dan tewas akibat pelanggaran ekstrem terhadap Indeks Tabu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Raios Antinous"
+    ],
+    "sourceHash": "a64300eebc5e"
+  },
+  {
+    "id": "sadore",
+    "term": "Sadore",
+    "originalTerm": "Sadore",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pandai besi terbaik Centoria penempa Night-Sky Blade yang diangkat menjadi Kepala Gudang Senjata Katedral Pusat sekaligus rekan Kirito dalam merancang dragoncraft.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sadore"
+    ],
+    "sourceHash": "0da830f327ef"
+  },
+  {
+    "id": "airy",
+    "term": "Airy",
+    "originalTerm": "Airy",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Gadis mantan operator platform layang Katedral Pusat yang usianya dibekukan dengan ilmu sakral dan kini bekerja sebagai asisten gudang senjata bersama Sadore.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Airy"
+    ],
+    "sourceHash": "6566a412c193"
+  },
+  {
+    "id": "kepala-kandang-hainag",
+    "term": "Kepala Kandang Hainag",
+    "originalTerm": "Stablemaster Hainag",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pengurus senior kandang naga Katedral Pusat yang usianya dibekukan dengan ilmu sakral; dikenal tenang dan sangat berpengalaman merawat naga terbang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Stablemaster Hainag",
+      "Kepala Kandang Hainag",
+      "Tuan Hainag",
+      "Hainag"
+    ],
+    "sourceHash": "7bf5e094bc67"
+  },
+  {
+    "id": "hana",
+    "term": "Hana",
+    "originalTerm": "Hana",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Juru masak Katedral Pusat yang sopan, tenang, dan cekatan membantu Asuna mengolah hidangan di Dapur Agung.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Hana"
+    ],
+    "sourceHash": "f9f9660d7b65"
+  },
+  {
+    "id": "ayuha-furia",
+    "term": "Ayuha Furia",
+    "originalTerm": "Ayuha Furia",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pemimpin muda Brigade Perajin Ilmu Sakral Gereja Axiom yang cerdas, tekun, dan bertutur kata formal.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ayuha Furia"
+    ],
+    "sourceHash": "67b95f939ead"
+  },
+  {
+    "id": "soness-furia",
+    "term": "Soness Furia",
+    "originalTerm": "Soness Furia",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Adik perempuan Ayuha Furia yang mengabdi sebagai pustakawati Perpustakaan Agung Katedral Pusat sekaligus pengajar disiplin bagi Ronie dan Tiese.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Soness Furia"
+    ],
+    "sourceHash": "77697cf51f17"
+  },
+  {
+    "id": "xiao-choucas",
+    "term": "Xiao Choucas",
+    "originalTerm": "Xiao Choucas",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Kepala badan intelijen Katedral Pusat bentukan baru Dewan Unifikasi Manusia yang berkarakter tenang, analitis, dan formal.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Xiao Choucas"
+    ],
+    "sourceHash": "44acfcf0d3e8"
+  },
+  {
+    "id": "ihal-matheom-renon",
+    "term": "Ihal Dahlik, Matheom Torzell, Renon Simky",
+    "originalTerm": "Ihal Dahlik, Matheom Torzell, Renon Simky",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tiga biarawan dan biarawati magang muda dari gereja lokal Centoria Utara yang terpilih sebagai kandidat pelatihan di Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ihal Dahlik, Matheom Torzell, Renon Simky",
+      "Ihal Dahlik",
+      "Matheom Torzell",
+      "Renon Simky"
+    ],
+    "sourceHash": "ba750c54ee2a"
+  },
+  {
+    "id": "cutoconia",
+    "term": "Cutoconia",
+    "originalTerm": "Cutoconia",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Ahli ramuan herbal yang meracik cairan penyamaran kulit gelap sementara bagi Kirito dan Ronie saat menyusup ke Obsidia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Cutoconia"
+    ],
+    "sourceHash": "486e6d6e258f"
+  },
+  {
+    "id": "administrator",
+    "term": "Administrator",
+    "originalTerm": "Administrator",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang Pontifeks tertinggi Gereja Axiom yang memerintah Human Empire secara absolut selama ratusan tahun sebelum dikalahkan Kirito dan Eugeo.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Administrator"
+    ],
+    "sourceHash": "8e459c656c93"
+  },
+  {
+    "id": "cardinal-underworld",
+    "term": "Cardinal",
+    "originalTerm": "Cardinal",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang pustakawati sekaligus entitas penyeimbang setara Administrator di Underworld yang membantu Kirito dan sempat menyembuhkan Fanatio.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Cardinal"
+    ],
+    "sourceHash": "b747cde5bfa0"
+  },
+  {
+    "id": "chudelkin",
+    "term": "Chudelkin",
+    "originalTerm": "Chudelkin",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang Senator Utama Gereja Axiom bawahan Administrator yang menguasai ilmu sakral pembeku Deep Freeze.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Chudelkin"
+    ],
+    "sourceHash": "39475c4a4b51"
+  },
+  {
+    "id": "kaisar-cruiga-norlangarth-vi",
+    "term": "Kaisar Cruiga Norlangarth VI",
+    "originalTerm": "Emperor Cruiga Norlangarth VI",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Mantan Kaisar Imperium Utara Norlangarth yang digulingkan dalam Pemberontakan Empat Imperium; pongah, kejam, dan pendendam.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Emperor Cruiga Norlangarth VI",
+      "Kaisar Cruiga Norlangarth VI",
+      "Cruiga"
+    ],
+    "sourceHash": "5cd78969bcb7"
+  },
+  {
+    "id": "kaisar-aldares-wesdarath-v",
+    "term": "Kaisar Aldares Wesdarath V",
+    "originalTerm": "Aldares Wesdarath V",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Mantan Kaisar Imperium Barat Wesdarath yang jasadnya tidak pernah ditemukan seusai Pemberontakan Empat Imperium.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Aldares Wesdarath V",
+      "Kaisar Aldares Wesdarath V"
+    ],
+    "sourceHash": "7dd741f7e5e0"
+  },
+  {
+    "id": "kaisar-hozaika-eastavarieth",
+    "term": "Kaisar Hozaika Eastavarieth",
+    "originalTerm": "Hozaika Eastavarieth",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Mantan Kaisar Imperium Timur Eastavarieth yang kehilangan lengan kirinya dalam peristiwa Pemberontakan Empat Imperium.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Hozaika Eastavarieth",
+      "Kaisar Hozaika Eastavarieth"
+    ],
+    "sourceHash": "7aa6518c38fc"
+  },
+  {
+    "id": "zeppos",
+    "term": "Kepala Pelayan Istana Zeppos",
+    "originalTerm": "Chamberlain Zeppos",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pengabdi setia Kaisar Cruiga yang bergerak dingin, licik, dan tanpa belas kasihan sambil menyamar sebagai pembunuh berjubah hitam.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Chamberlain Zeppos",
+      "Kepala Pelayan Istana Zeppos / Zeppos",
+      "Kepala Pelayan Istana Zeppos",
+      "Zeppos"
+    ],
+    "sourceHash": "869febb818ed"
+  },
+  {
+    "id": "yazen",
+    "term": "Yazen",
+    "originalTerm": "Yazen",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pengurus rumah tangga sekaligus mantan budak istana imperium yang tewas dibunuh secara misterius di sebuah penginapan Centoria Selatan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Yazen"
+    ],
+    "sourceHash": "b991628b5260"
+  },
+  {
+    "id": "iskahn",
+    "term": "Iskahn",
+    "originalTerm": "Iskahn",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Panglima Tertinggi Pasukan Kegelapan dan pemimpin faksi petarung tangan kosong (pugilist) di Dark Territory, sekaligus suami Sheyta dan ayah Leazetta yang berjiwa kesatria.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Iskahn"
+    ],
+    "sourceHash": "88e87c08026b"
+  },
+  {
+    "id": "leazetta",
+    "term": "Leazetta (\"Lea\")",
+    "originalTerm": "Leazetta / \"Lea\"",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Bayi perempuan putri pasangan Iskahn dan Sheyta di Istana Obsidia yang suku kata pertama namanya diambil dari Leafa.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Leazetta / \"Lea\"",
+      "Leazetta",
+      "Lea"
+    ],
+    "sourceHash": "15a035da1789"
+  },
+  {
+    "id": "vecta",
+    "term": "Vecta sang Dewa Kegelapan (Kaisar Vecta)",
+    "originalTerm": "Vecta the God of Darkness / Emperor Vecta",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dewa Kegelapan dalam mitologi kepercayaan penduduk Human Empire sekaligus gelar akun super Kaisar Kegelapan yang memimpin invasi Pasukan Kegelapan dalam Perang Dunia Lain.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Vecta the God of Darkness / Emperor Vecta",
+      "Vecta the God of Darkness",
+      "Emperor Vecta",
+      "Vecta, God of Darkness",
+      "Vecta sang Dewa Kegelapan",
+      "Kaisar Vecta",
+      "Vecta"
+    ],
+    "sourceHash": "cf5c1a5c2c54"
+  },
+  {
+    "id": "jenderal-shasta",
+    "term": "Jenderal Shasta",
+    "originalTerm": "General Shasta",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang panglima ksatria kegelapan di Dark Territory yang gugur ketika berusaha memberontak melawan Kaisar Vecta.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "General Shasta",
+      "Jenderal Shasta",
+      "Shasta"
+    ],
+    "sourceHash": "420efbbe44af"
+  },
+  {
+    "id": "lilpilin",
+    "term": "Lilpilin",
+    "originalTerm": "Lilpilin",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pemimpin bangsa orc di Dark Territory yang berhasil mematahkan segel pembatas di matanya atas kehendaknya sendiri.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Lilpilin"
+    ],
+    "sourceHash": "44e47e43cbac"
+  },
+  {
+    "id": "dee-eye-ell-kay-yu-vee",
+    "term": "Dee Eye Ell & Kay Yu Vee",
+    "originalTerm": "Dee Eye Ell & Kay Yu Vee",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang pemimpin faksi penyihir kegelapan di Dark Territory yang ditebas Leafa saat perang beserta penerusnya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dee Eye Ell & Kay Yu Vee",
+      "Dee Eye Ell",
+      "Kay Yu Vee"
+    ],
+    "sourceHash": "e84dac075aaa"
+  },
+  {
+    "id": "fu-za",
+    "term": "Fu Za",
+    "originalTerm": "Fu Za",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mendiang pemimpin guild pembunuh bayaran sekaligus salah satu Sepuluh Penguasa Dark Territory yang tewas saat pemberontakan Jenderal Shasta.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Fu Za"
+    ],
+    "sourceHash": "80da0991889b"
+  },
+  {
+    "id": "oroi",
+    "term": "Oroi",
+    "originalTerm": "Oroi",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pemuda goblin jujur dari klan Ubori asal Bukit Gergaji yang sempat dituduh sebagai pelaku pembunuhan Yazen di Centoria Selatan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Oroi"
+    ],
+    "sourceHash": "473d4e002f11"
+  },
+  {
+    "id": "hagashi-dan-kosogi",
+    "term": "Hagashi & Kosogi",
+    "originalTerm": "Hagashi & Kosogi",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dua generasi kepala klan goblin di Dark Territory yang gugur dalam Perang Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Hagashi & Kosogi",
+      "Hagashi",
+      "Kosogi"
+    ],
+    "sourceHash": "e1caeb160fe4"
+  },
+  {
+    "id": "gaihol-dan-gude",
+    "term": "Gaihol & Gude",
+    "originalTerm": "Gaihol & Gude",
+    "category": "Karakter",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Dua pengawal setia di Istana Obsidia yang ditugaskan menjaga kamar bayi Leazetta.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Gaihol & Gude",
+      "Gaihol",
+      "Gude"
+    ],
+    "sourceHash": "654c5f2a26c8"
+  },
+  {
+    "id": "leafa",
+    "term": "Leafa",
+    "originalTerm": "Leafa",
+    "category": "Karakter",
+    "series": [
+      "ALO",
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Avatar dunia virtual milik Kirigaya Suguha; dijuluki Pendekar Pedang Hijau saat turun membela Underworld dalam perang, dan namanya turut menginspirasi nama Leazetta.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Leafa"
+    ],
+    "sourceHash": "bab4013c41e7"
+  },
+  {
+    "id": "sinon",
+    "term": "Sinon",
+    "originalTerm": "Sinon",
+    "category": "Karakter",
+    "series": [
+      "GGO",
+      "ALO",
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Penembak jitu ulung sekaligus rekan dekat Kirito dan Asuna di dunia nyata maupun VR yang menggunakan akun super Dewi Surya Solus dalam Perang Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sinon"
+    ],
+    "sourceHash": "049a3cb2125f"
+  },
+  {
+    "id": "yui",
+    "term": "Yui",
+    "originalTerm": "Yui",
+    "category": "Karakter",
+    "series": [
+      "SAO",
+      "ALO",
+      "Alicization"
+    ],
+    "description": "Kecerdasan buatan pemandu (Navigation Pixie) sekaligus putri virtual kesayangan Kirito dan Asuna sejak era Sword Art Online.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Yui"
+    ],
+    "sourceHash": "ffb6994005ba"
+  },
+  {
+    "id": "kikuoka-seijirou",
+    "term": "Kikuoka Seijirou",
+    "originalTerm": "Seijirou Kikuoka",
+    "category": "Karakter",
+    "series": [
+      "GGO",
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pejabat pemerintah sekaligus pimpinan utama organisasi Rath di fasilitas lepas pantai Ocean Turtle yang menggagas Project Alicization.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Seijirou Kikuoka",
+      "Kikuoka Seijirou",
+      "Kikuoka"
+    ],
+    "sourceHash": "03db61991658"
+  },
+  {
+    "id": "higa-takeru",
+    "term": "Higa Takeru",
+    "originalTerm": "Takeru Higa",
+    "category": "Karakter",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Insinyur utama organisasi Rath di Ocean Turtle yang berperan besar dalam merancang teknologi Soul Translator dan sistem Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Takeru Higa",
+      "Higa Takeru",
+      "Higa"
+    ],
+    "sourceHash": "8157a976d642"
+  },
+  {
+    "id": "tsukigake",
+    "term": "Tsukigake (\"Tsuki\")",
+    "originalTerm": "Tsukigake / \"Tsuki\" / \"Moon Run\"",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang muda berbulu kuning pucat milik Ronie Arabel yang namanya bermakna \"Lari Bulan\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Tsukigake / \"Tsuki\" / \"Moon Run\"",
+      "Tsukigake",
+      "Tsuki",
+      "Moon Run"
+    ],
+    "sourceHash": "76d1476b4201"
+  },
+  {
+    "id": "shimosaki",
+    "term": "Shimosaki",
+    "originalTerm": "Shimosaki",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang muda milik Tiese Schtrinen yang merupakan saudara seinduk Tsukigake.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Shimosaki"
+    ],
+    "sourceHash": "fd548c259111"
+  },
+  {
+    "id": "akisomi",
+    "term": "Akisomi",
+    "originalTerm": "Akisomi",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Induk naga terbang di kandang Katedral Pusat yang menetaskan telur Tsukigake dan Shimosaki.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Akisomi"
+    ],
+    "sourceHash": "b6fb3d2364d0"
+  },
+  {
+    "id": "yoiyobi",
+    "term": "Yoiyobi",
+    "originalTerm": "Yoiyobi",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang tangguh milik Sheyta Synthesis Twelve yang bertempur seorang diri menahan pasukan ksatria merah saat Perang Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Yoiyobi"
+    ],
+    "sourceHash": "5fbfe0a81573"
+  },
+  {
+    "id": "kazenui",
+    "term": "Kazenui",
+    "originalTerm": "Kazenui",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang tunggangan milik Integrity Knight Renly Synthesis Twenty-Seven.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Kazenui"
+    ],
+    "sourceHash": "d14a19cfe010"
+  },
+  {
+    "id": "himawari",
+    "term": "Himawari",
+    "originalTerm": "Himawari (\"Sunflower\")",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang pengintai milik Fizel Synthesis Twenty-Nine yang namanya bermakna \"Bunga Matahari\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Himawari (\"Sunflower\")",
+      "Himawari",
+      "Sunflower"
+    ],
+    "sourceHash": "a014b9e8f1bd"
+  },
+  {
+    "id": "hinageshi",
+    "term": "Hinageshi",
+    "originalTerm": "Hinageshi",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang milik Integrity Knight muda Linel Synthesis Twenty-Eight.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Hinageshi"
+    ],
+    "sourceHash": "066dac429855"
+  },
+  {
+    "id": "shionade",
+    "term": "Shionade",
+    "originalTerm": "Shionade",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Naga terbang tunggangan milik Integrity Knight senior Nergius Synthesis Sixteen.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Shionade"
+    ],
+    "sourceHash": "425332b51b97"
+  },
+  {
+    "id": "natsu-tikus-air",
+    "term": "Natsu (Tikus Air Bertelinga Panjang)",
+    "originalTerm": "Natsu (long-eared wetrat)",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Seekor tikus air liar bertelinga panjang yang bersahabat akrab dengan naga terbang Tsukigake.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Natsu (long-eared wetrat)",
+      "Natsu",
+      "long-eared wetrat",
+      "tikus air bertelinga panjang"
+    ],
+    "sourceHash": "127a24d30dd3"
+  },
+  {
+    "id": "naga-terbang",
+    "term": "Naga Terbang",
+    "originalTerm": "flying dragon",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Spesies naga bersayap yang menjadi tunggangan dan rekan setia para Integrity Knight di Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "flying dragon",
+      "naga terbang"
+    ],
+    "sourceHash": "18a017686a5e"
+  },
+  {
+    "id": "makhluk-suci",
+    "term": "Makhluk Suci",
+    "originalTerm": "Divine Beasts",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Entitas Moving Object langka rancangan sistem Underworld, seperti ular perak di wilayah timur dan feniks api di kawasan gunung berapi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Divine Beasts",
+      "Makhluk Suci"
+    ],
+    "sourceHash": "259acee4ae1c"
+  },
+  {
+    "id": "minion-underworld",
+    "term": "Minion (Makhluk Minion)",
+    "originalTerm": "minion / minions",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Makhluk kegelapan bertubuh bulat bermulut pipa pemanjang yang diciptakan melalui ilmu kegelapan di Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "minion / minions",
+      "minion",
+      "minions",
+      "makhluk minion"
+    ],
+    "sourceHash": "7ec25c78f09b"
+  },
+  {
+    "id": "minion-tipe-fusi",
+    "term": "Minion Tipe Fusi",
+    "originalTerm": "fusion-type minions / fusions",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Minion tanah liat hasil penggabungan dengan makhluk hidup (goblin) yang memiliki kecerdasan tempur mandiri serta semburan kabut beracun.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "fusion-type minions / fusions",
+      "fusion-type minions",
+      "fusions",
+      "minion tipe fusi",
+      "minion fusi"
+    ],
+    "sourceHash": "7cffcdb10759"
+  },
+  {
+    "id": "kelabang-raksasa-jorund",
+    "term": "Kelabang Raksasa Jorund",
+    "originalTerm": "Jorund-giant-centipede",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Makhluk bercangkang tahan suhu beku ekstrem di Underworld yang cangkangnya dimanfaatkan sebagai bahan pipa dragoncraft.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Jorund-giant-centipede",
+      "kelabang raksasa Jorund"
+    ],
+    "sourceHash": "bedd877e7841"
+  },
+  {
+    "id": "kaisar-lebah",
+    "term": "Kaisar Lebah",
+    "originalTerm": "emperor bee",
+    "category": "Lainnya",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Fauna serangga berukuran besar yang menghuni gunung di sebelah timur Desa Rulid; madunya pernah dicuri oleh Kirito dan Eugeo saat kecil.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "emperor bee",
+      "kaisar lebah"
+    ],
+    "sourceHash": "d8b4faab70af"
+  },
+  {
+    "id": "kumbang-pengganggu",
+    "term": "Kumbang Pengganggu (Pester-bug)",
+    "originalTerm": "pester-bug",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Jenis serangga liar yang biasa diburu dalam lomba tradisional kaum goblin klan Ubori.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "pester-bug",
+      "kumbang pengganggu (pester-bug)",
+      "kumbang pengganggu"
+    ],
+    "sourceHash": "2499774acdc3"
+  },
+  {
+    "id": "ikan-trout-berzirah-tikus-batu",
+    "term": "Ikan Trout Berzirah / Tikus Batu",
+    "originalTerm": "armored trout / rock mice",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Hewan buruan mewah yang menjadi santapan istimewa bagi kaum goblin gunung di Dark Territory.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "armored trout / rock mice",
+      "armored trout",
+      "rock mice",
+      "ikan trout berzirah / tikus batu",
+      "ikan trout berzirah",
+      "tikus batu"
+    ],
+    "sourceHash": "671f693ecbb7"
+  },
+  {
+    "id": "ikan-trout-emas",
+    "term": "Ikan Trout Emas",
+    "originalTerm": "golden trout",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Salah satu dari lima spesies ikan terlarang di Danau Norkia yang kerap dijadikan dalih penyalahgunaan wewenang hukum oleh Kaisar Norlangarth.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "golden trout",
+      "ikan trout emas"
+    ],
+    "sourceHash": "aa75d95f0bed"
+  },
+  {
+    "id": "serigala-gurun",
+    "term": "Serigala Gurun",
+    "originalTerm": "desert wolves",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Hewan pelacak berhidung tajam milik pos penjaga kota Centoria Selatan yang digunakan untuk melacak jejak goblin.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "desert wolves",
+      "serigala gurun"
+    ],
+    "sourceHash": "c1c2d3b03698"
+  },
+  {
+    "id": "coati-hidung-runcing",
+    "term": "Coati Hidung Runcing",
+    "originalTerm": "point-nose coatis",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Hewan liar nokturnal omnivora yang menjadi hama di perkebunan bekas tanah milik pribadi imperium.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "point-nose coatis",
+      "coati hidung runcing"
+    ],
+    "sourceHash": "f9b9e554fb1d"
+  },
+  {
+    "id": "kapak-tulang-naga",
+    "term": "Kapak Tulang Naga",
+    "originalTerm": "Dragon Bone Axe",
+    "category": "Item",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Kapak pusaka warisan leluhur Desa Rulid berdaya potong sangat tinggi yang sanggup memotong besi dan dipakai turun-temurun untuk menebang Gigas Cedar.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dragon Bone Axe",
+      "Kapak Tulang Naga"
+    ],
+    "sourceHash": "1b85011fd947"
+  },
+  {
+    "id": "blue-rose-sword",
+    "term": "Blue Rose Sword",
+    "originalTerm": "Blue Rose Sword",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pedang Artefak Suci berelemen es biru pusaka peninggalan Eugeo yang kelak diamanahkan Kirito kepada Tiese Schtrinen.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Blue Rose Sword"
+    ],
+    "sourceHash": "12f7ba095f22"
+  },
+  {
+    "id": "moonbeam-sword",
+    "term": "Moonbeam Sword",
+    "originalTerm": "Moonbeam Sword",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pedang baru milik Ronie Arabel bertingkat prioritas 38–39 dengan gagang kulit hitam dan pelindung perak yang dipilihnya bersama Asuna di gudang senjata lantai 3 Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Moonbeam Sword"
+    ],
+    "sourceHash": "32ca90532a06"
+  },
+  {
+    "id": "radiant-light",
+    "term": "Radiant Light",
+    "originalTerm": "Radiant Light",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Rapier kelas Artefak Suci milik Asuna saat bertarung dan bertugas di Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Radiant Light"
+    ],
+    "sourceHash": "62e434483fc9"
+  },
+  {
+    "id": "black-lily-sword",
+    "term": "Black Lily Sword",
+    "originalTerm": "Black Lily Sword",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pedang tipis berwarna hitam milik Sheyta Synthesis Twelve yang terkenal sanggup membelah benda apa pun.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Black Lily Sword"
+    ],
+    "sourceHash": "166c66027357"
+  },
+  {
+    "id": "conflagration-bow",
+    "term": "Conflagration Bow",
+    "originalTerm": "Conflagration Bow",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Busur berelemen api kelas Artefak Suci milik Integrity Knight senior Deusolbert Synthesis Seven.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Conflagration Bow"
+    ],
+    "sourceHash": "119814b7f26b"
+  },
+  {
+    "id": "double-winged-blades",
+    "term": "Double-Winged Blades",
+    "originalTerm": "Double-Winged Blades",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sepasang bilah lempar Artefak Suci milik Integrity Knight Renly Synthesis Twenty-Seven.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Double-Winged Blades"
+    ],
+    "sourceHash": "550b9104e9a9"
+  },
+  {
+    "id": "time-splitting-sword",
+    "term": "Time-Splitting Sword",
+    "originalTerm": "Time-Splitting Sword",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pedang pemotong waktu kelas Artefak Suci pusaka peninggalan Komandan pertama Ordo Integrity Knight, Bercouli Synthesis One.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Time-Splitting Sword"
+    ],
+    "sourceHash": "d180f27c9e6c"
+  },
+  {
+    "id": "budding-storm-spear",
+    "term": "Budding Storm Spear",
+    "originalTerm": "Budding Storm Spear",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tombak pusaka milik Nergius Synthesis Sixteen yang berasal dari monster bawang raksasa yang diubah oleh Administrator.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Budding Storm Spear"
+    ],
+    "sourceHash": "a7c35edcfc54"
+  },
+  {
+    "id": "frostscale-whip",
+    "term": "Frostscale Whip",
+    "originalTerm": "Frostscale Whip",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Cambuk sisik es kelas Artefak Suci pusaka peninggalan mendiang Eldrie Synthesis Thirty-One.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Frostscale Whip"
+    ],
+    "sourceHash": "656d0a793314"
+  },
+  {
+    "id": "dragoncraft",
+    "term": "Dragoncraft (Prototipe Unit Satu & Unit Dua)",
+    "originalTerm": "Dragoncraft / Dragoncraft Prototype Unit One & Two",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pesawat mekanis bertenaga elemen panas dan dingin rancangan Kirito bersama Sadore di Katedral Pusat untuk menembus angkasa Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dragoncraft / Dragoncraft Prototype Unit One & Two",
+      "Dragoncraft",
+      "Dragoncraft Prototype Unit One & Two",
+      "Prototipe Dragoncraft Unit Satu & Unit Dua"
+    ],
+    "sourceHash": "ee894165f942"
+  },
+  {
+    "id": "artefak-suci",
+    "term": "Artefak Suci",
+    "originalTerm": "Divine Object / Divine Objects",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Senjata atau benda pusaka bertingkat prioritas sangat tinggi di Underworld yang lazim dianugerahkan kepada para Integrity Knight.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Divine Object / Divine Objects",
+      "Divine Object",
+      "Divine Objects",
+      "Artefak Suci"
+    ],
+    "sourceHash": "f4832c324017"
+  },
+  {
+    "id": "batu-penghisap-api",
+    "term": "Batu Penghisap Api",
+    "originalTerm": "firesucker stone",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Batu reagen berharga asal wilayah selatan Sothercrois yang memiliki sifat menyerap elemen panas.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "firesucker stone",
+      "batu penghisap api"
+    ],
+    "sourceHash": "ba9bea8d3dd7"
+  },
+  {
+    "id": "baja-beracun-ruberyl",
+    "term": "Baja Beracun Ruberyl",
+    "originalTerm": "Ruberyl's poisoned steel",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Logam racun gelap mematikan yang digunakan pada bilah belati milik Kepala Pelayan Istana Zeppos.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ruberyl's poisoned steel",
+      "baja beracun Ruberyl"
+    ],
+    "sourceHash": "2dc909004688"
+  },
+  {
+    "id": "rantai-segel",
+    "term": "Rantai Segel",
+    "originalTerm": "Chains of Sealing",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Rantai segel penjara berbasis ilmu sakral yang digunakan untuk mengunci lantai-lantai tertentu di Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Chains of Sealing",
+      "Rantai Segel"
+    ],
+    "sourceHash": "6dc34467179c"
+  },
+  {
+    "id": "stl-soul-translator",
+    "term": "STL (\"Ess Tee Ell\")",
+    "originalTerm": "STL / Ess Tee Ell",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Singkatan dari Soul Translator, perangkat full dive generasi terbaru buatan Rath yang menghubungkan kesadaran jiwa (fluctlight) manusia langsung ke Underworld; ditirukan penduduk lokal sebagai \"Ess Tee Ell\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "STL / Ess Tee Ell",
+      "STL",
+      "Ess Tee Ell",
+      "Soul Translator"
+    ],
+    "sourceHash": "9c2340d68327"
+  },
+  {
+    "id": "adamantium-barat",
+    "term": "Adamantium Barat",
+    "originalTerm": "western adamantium",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Logam tahan suhu panas ekstrem asal wilayah barat (Wesdarath) yang dimanfaatkan sebagai wadah elemen panas pada mesin dragoncraft.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "western adamantium",
+      "adamantium barat"
+    ],
+    "sourceHash": "66ecbaa662bd"
+  },
+  {
+    "id": "batu-asah-bata-hitam",
+    "term": "Batu Asah Bata Hitam",
+    "originalTerm": "blackbrick grindstones",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Batu asah berkualitas langka milik pandai besi Sadore yang enam buah di antaranya sempat hancur ketika menempa Night-Sky Blade.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "blackbrick grindstones",
+      "batu asah bata hitam"
+    ],
+    "sourceHash": "d9cd313fd8d4"
+  },
+  {
+    "id": "baja-croisteel-selatan",
+    "term": "Baja Croisteel Selatan",
+    "originalTerm": "southern croisteel",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Logam baja bermutu tinggi asal wilayah selatan Sothercrois yang dijadikan bahan baku pedang standar pasukan Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "southern croisteel",
+      "baja croisteel selatan"
+    ],
+    "sourceHash": "ff9a372ff3d9"
+  },
+  {
+    "id": "tengkorak-induk-anak",
+    "term": "Tengkorak Induk / Tengkorak Anak",
+    "originalTerm": "master skull / slave skulls",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Seperangkat Artefak Suci komunikasi jarak jauh satu arah milik Kaisar Vecta (satu induk dan sepuluh anak) yang menghilang seusai Perang Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "master skull / slave skulls",
+      "master skull",
+      "slave skulls",
+      "Tengkorak Induk / tengkorak anak",
+      "Tengkorak Induk",
+      "tengkorak anak"
+    ],
+    "sourceHash": "3f808d809d6c"
+  },
+  {
+    "id": "lampu-bijih-tambang-luminore",
+    "term": "Lampu Bijih Tambang / Luminore",
+    "originalTerm": "ore lamp / luminore",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Lampu penerangan khas kota Obsidia yang berisi batu mineral luminore dan memancarkan cahaya ketika air perendamnya ditiriskan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "ore lamp / luminore",
+      "ore lamp",
+      "luminore",
+      "lampu bijih tambang / luminore",
+      "lampu bijih tambang"
+    ],
+    "sourceHash": "8cf0b7985466"
+  },
+  {
+    "id": "platform-layang",
+    "term": "Platform Layang",
+    "originalTerm": "elevating disc",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Cakram pengangkat vertikal bertenaga elemen angin yang berfungsi sebagai lift antarlantai di dalam Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "elevating disc",
+      "platform layang"
+    ],
+    "sourceHash": "7a6b438c1157"
+  },
+  {
+    "id": "underworld",
+    "term": "Underworld",
+    "originalTerm": "Underworld / Underworlders / Underworldian",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dunia virtual percobaan yang dibangun organisasi Rath melalui Project Alicization dan dihuni oleh penduduk berjiwa buatan (artificial fluctlight).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Underworld / Underworlders / Underworldian",
+      "Underworld",
+      "Underworlders",
+      "Underworldian",
+      "penduduk Underworld"
+    ],
+    "sourceHash": "d0ebdbcd14d9"
+  },
+  {
+    "id": "human-empire",
+    "term": "Human Empire",
+    "originalTerm": "Human Empire / human realm",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Wilayah kekuasaan umat manusia di sisi barat Underworld yang dilingkari Pegunungan Ujung dan terdiri dari empat imperium.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Human Empire / human realm",
+      "Human Empire",
+      "human realm"
+    ],
+    "sourceHash": "6fae66147c48"
+  },
+  {
+    "id": "dark-territory",
+    "term": "Dark Territory",
+    "originalTerm": "Dark Territory / dark realm",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Wilayah kegelapan di seberang Pegunungan Ujung yang dihuni manusia Dark Territory serta berbagai ras seperti goblin, orc, dan raksasa.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dark Territory / dark realm",
+      "Dark Territory",
+      "dark realm"
+    ],
+    "sourceHash": "6c230e530e38"
+  },
+  {
+    "id": "gigas-cedar",
+    "term": "Gigas Cedar",
+    "originalTerm": "Gigas Cedar",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pohon raksasa hitam kolosal berdiameter sekitar 4 mel dan tinggi 70 mel di selatan Desa Rulid yang berarti \"pohon aras para dewa raksasa\".",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Gigas Cedar"
+    ],
+    "sourceHash": "b13e03e8b385"
+  },
+  {
+    "id": "katedral-pusat",
+    "term": "Katedral Pusat",
+    "originalTerm": "Central Cathedral",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Menara marmer putih menjulang setinggi seratus lantai di jantung ibu kota Centoria yang menjadi pusat pemerintahan Gereja Axiom dan kelak Dewan Unifikasi Manusia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Central Cathedral",
+      "Katedral Pusat"
+    ],
+    "sourceHash": "b5f3c7883ec1"
+  },
+  {
+    "id": "aula-agung-cahaya-hantu",
+    "term": "Aula Agung Cahaya Hantu",
+    "originalTerm": "Great Hall of Ghostly Light",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Ruangan megah di lantai 50 Katedral Pusat yang digunakan sebagai ruang sidang resmi Dewan Unifikasi Manusia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Great Hall of Ghostly Light",
+      "Aula Agung Cahaya Hantu"
+    ],
+    "sourceHash": "a14b50942ac3"
+  },
+  {
+    "id": "pemandian-agung",
+    "term": "Pemandian Agung",
+    "originalTerm": "Great Bath",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Fasilitas pemandian air panas berukuran raksasa yang berada di dalam Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Great Bath",
+      "Pemandian Agung"
+    ],
+    "sourceHash": "4c356ec6489b"
+  },
+  {
+    "id": "taman-puncak-awan",
+    "term": "Taman Puncak Awan",
+    "originalTerm": "Cloudtop Garden",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Taman bunga dalam ruangan nan indah yang terletak di lantai 80 Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Cloudtop Garden",
+      "Taman Puncak Awan"
+    ],
+    "sourceHash": "5e1140d9d36d"
+  },
+  {
+    "id": "gardu-pandang-bintang-fajar",
+    "term": "Gardu Pandang Bintang Fajar",
+    "originalTerm": "Morning Star Lookout",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Anjungan terbuka di lantai 95 puncak menara Katedral Pusat yang menghadap langsung ke langit Centoria.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Morning Star Lookout",
+      "Gardu Pandang Bintang Fajar"
+    ],
+    "sourceHash": "b7ef3c9c2428"
+  },
+  {
+    "id": "perpustakaan-agung",
+    "term": "Perpustakaan Agung",
+    "originalTerm": "Great Library",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Perpustakaan arsip utama di dalam Katedral Pusat tempat Soness Furia bertugas.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Great Library",
+      "Perpustakaan Agung"
+    ],
+    "sourceHash": "1145035370c4"
+  },
+  {
+    "id": "dapur-agung",
+    "term": "Dapur Agung",
+    "originalTerm": "Great Kitchen",
+    "category": "Lokasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Dapur besar di lantai 10 Katedral Pusat tempat Hana dan para juru masak menyiapkan hidangan termasuk kue prem salju kesukaan Kirito.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Great Kitchen",
+      "Dapur Agung"
+    ],
+    "sourceHash": "e4aca449affc"
+  },
+  {
+    "id": "taman-mawar",
+    "term": "Taman Mawar",
+    "originalTerm": "Rose Garden",
+    "category": "Lokasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Taman bunga luas yang terletak di pekarangan belakang Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rose Garden",
+      "Taman Mawar"
+    ],
+    "sourceHash": "764b396518df"
+  },
+  {
+    "id": "menara-hangus",
+    "term": "\"Menara Hangus\"",
+    "originalTerm": "Charred Tower",
+    "category": "Lokasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Julukan bernada ejekan untuk Katedral Pusat akibat insiden uji coba dragoncraft yang sempat menghanguskan sebagian dinding marmer putihnya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Charred Tower",
+      "\"Menara Hangus\"",
+      "Menara Hangus"
+    ],
+    "sourceHash": "654189b4bc2c"
+  },
+  {
+    "id": "centoria",
+    "term": "Centoria (Utara, Selatan, Timur, & Barat)",
+    "originalTerm": "Centoria (North / South / East / West Centoria)",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Ibu kota sentral Human Empire yang mengelilingi Katedral Pusat dan terbagi menjadi empat sektor wilayah oleh Tembok Abadi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Centoria (North / South / East / West Centoria)",
+      "Centoria",
+      "Centoria Utara",
+      "Centoria Selatan",
+      "Centoria Timur",
+      "Centoria Barat"
+    ],
+    "sourceHash": "630d9b267617"
+  },
+  {
+    "id": "empat-imperium-underworld",
+    "term": "Empat Imperium (Norlangarth, Wesdarath, Eastavarieth, Sothercrois)",
+    "originalTerm": "North Norlangarth Empire / Wesdarath / Eastavarieth / Sothercrois",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Empat imperium penyusun Human Empire di Underworld: Imperium Utara Norlangarth, Imperium Barat Wesdarath, Imperium Timur Eastavarieth, dan Imperium Selatan Sothercrois.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "North Norlangarth Empire / Wesdarath / Eastavarieth / Sothercrois",
+      "North Norlangarth Empire",
+      "Imperium Utara Norlangarth",
+      "Norlangarth",
+      "Wesdarath",
+      "Eastavarieth",
+      "Sothercrois"
+    ],
+    "sourceHash": "e93c5625c264"
+  },
+  {
+    "id": "tembok-abadi",
+    "term": "Tembok Abadi",
+    "originalTerm": "Everlasting Walls",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Empat tembok raksasa pemisah keempat imperium di Human Empire yang masing-masing dinamai Tembok Musim Semi, Musim Panas, Musim Gugur, dan Musim Dingin.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Everlasting Walls",
+      "Tembok Abadi"
+    ],
+    "sourceHash": "a126b2f44ec1"
+  },
+  {
+    "id": "gerbang-musim",
+    "term": "Gerbang Musim",
+    "originalTerm": "Season Gates",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Gerbang perlintasan resmi yang membelah Tembok Abadi untuk menghubungkan satu imperium dengan imperium lainnya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Season Gates",
+      "Gerbang Musim"
+    ],
+    "sourceHash": "2c6d474f217f"
+  },
+  {
+    "id": "akademi-pedang-centoria-utara",
+    "term": "Akademi Pedang Imperium Centoria Utara",
+    "originalTerm": "North Centoria Imperial Swordcraft Academy",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Lembaga pendidikan seni pedang bergengsi di Centoria Utara yang menjadi almamater Kirito, Eugeo, Ronie, Tiese, Sortiliena, Volo, dan Frenica.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "North Centoria Imperial Swordcraft Academy",
+      "Akademi Pedang Imperium Centoria Utara",
+      "Akademi Pedang"
+    ],
+    "sourceHash": "62128a1e7418"
+  },
+  {
+    "id": "desa-rulid",
+    "term": "Desa Rulid",
+    "originalTerm": "Rulid Village",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Desa perbatasan di ujung utara Imperium Utara Norlangarth yang menjadi kampung halaman Kirito, Eugeo, Alice, dan Selka Zuberg.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rulid Village",
+      "Desa Rulid",
+      "Rulid"
+    ],
+    "sourceHash": "add7c91d1114"
+  },
+  {
+    "id": "danau-norkia-sungai-ruhr",
+    "term": "Danau Norkia & Sungai Ruhr",
+    "originalTerm": "Lake Norkia & Ruhr River (Rul River)",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Danau besar di luar Centoria Utara serta sungai yang mengalir di sebelah timur Desa Rulid dan berhulu dari celah Pegunungan Ujung.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Lake Norkia & Ruhr River (Rul River)",
+      "Lake Norkia",
+      "Ruhr River",
+      "Rul River",
+      "Danau Norkia",
+      "Sungai Ruhr"
+    ],
+    "sourceHash": "285c8866ebf8"
+  },
+  {
+    "id": "kolam-kembar",
+    "term": "Kolam Kembar",
+    "originalTerm": "Twin Pools",
+    "category": "Lokasi",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Dua kolam alami di tepi Sungai Ruhr pada pangkal celah pegunungan di sebelah utara Desa Rulid.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Twin Pools",
+      "Kolam Kembar"
+    ],
+    "sourceHash": "126fbba52323"
+  },
+  {
+    "id": "pegunungan-ujung",
+    "term": "Pegunungan Ujung",
+    "originalTerm": "End Mountains",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Barisan pegunungan raksasa yang melingkari seluruh wilayah Human Empire dan memisahkannya secara alami dari Dark Territory.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "End Mountains",
+      "Pegunungan Ujung"
+    ],
+    "sourceHash": "615b6c297880"
+  },
+  {
+    "id": "gerbang-timur",
+    "term": "Gerbang Timur",
+    "originalTerm": "Eastern Gate",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Celah perbatasan utama di sisi timur Pegunungan Ujung yang menghubungkan Human Empire dengan Dark Territory.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Eastern Gate",
+      "Gerbang Timur"
+    ],
+    "sourceHash": "502438e05480"
+  },
+  {
+    "id": "altar-ujung-dunia",
+    "term": "Altar Ujung Dunia",
+    "originalTerm": "World's End Altar",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Lokasi konsol gerbang di ujung selatan Dark Territory yang menghubungkan dunia virtual Underworld dengan fasilitas dunia nyata.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "World's End Altar",
+      "Altar Ujung Dunia"
+    ],
+    "sourceHash": "5129d54aca76"
+  },
+  {
+    "id": "obsidia-istana-obsidia",
+    "term": "Obsidia & Istana Obsidia",
+    "originalTerm": "Obsidia & Obsidia Palace",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Ibu kota utama sekaligus istana pusat pemerintahan Dark Territory tempat Iskahn dan Sheyta bermarkas pascaperang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Obsidia & Obsidia Palace",
+      "Obsidia",
+      "Obsidia Palace",
+      "Istana Obsidia"
+    ],
+    "sourceHash": "f76fc11db6be"
+  },
+  {
+    "id": "bukit-gergaji-faldera-jalan-carue",
+    "term": "Bukit Gergaji / Faldera / Jalan Carue",
+    "originalTerm": "Saw Hill / Faldera / Carue Street",
+    "category": "Lokasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tiga lokasi penting dalam penyelidikan Moon Cradle: permukiman klan goblin Ubori (Bukit Gergaji), kota asal samaran Kirito-Ronie (Faldera), dan jalan penginapan tempat Yazen dibunuh di Centoria Selatan (Jalan Carue).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Saw Hill / Faldera / Carue Street",
+      "Saw Hill",
+      "Faldera",
+      "Carue Street",
+      "Bukit Gergaji",
+      "Jalan Carue"
+    ],
+    "sourceHash": "726c0fcb90cc"
+  },
+  {
+    "id": "toko-roti-honis-jumping-deer",
+    "term": "Toko Roti Honis & Jumping Deer",
+    "originalTerm": "Honis's Bakery & Jumping Deer",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dua tempat kuliner favorit di ibu kota Centoria: Toko Roti Honis yang terkenal dengan tar rasberi serta kedai Jumping Deer yang menyajikan pai madu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Honis's Bakery & Jumping Deer",
+      "Honis's Bakery",
+      "Toko Roti Honis",
+      "Jumping Deer"
+    ],
+    "sourceHash": "d5a02b7be948"
+  },
+  {
+    "id": "gereja-axiom",
+    "term": "Gereja Axiom",
+    "originalTerm": "Axiom Church",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Lembaga keagamaan penguasa lama Human Empire yang berpusat di Katedral Pusat Centoria dan menegakkan aturan Indeks Tabu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Axiom Church",
+      "Gereja Axiom"
+    ],
+    "sourceHash": "6a21c1176fb2"
+  },
+  {
+    "id": "dewan-unifikasi-manusia",
+    "term": "Dewan Unifikasi Manusia",
+    "originalTerm": "Human Unification Council",
+    "category": "Organisasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Lembaga pemerintahan baru Human Empire yang dibentuk pasca-Perang Underworld untuk menggantikan dominasi Gereja Axiom dan empat imperium.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Human Unification Council",
+      "Dewan Unifikasi Manusia",
+      "Dewan Unifikasi"
+    ],
+    "sourceHash": "cfd624f9b9f7"
+  },
+  {
+    "id": "ordo-integrity-knight",
+    "term": "Ordo Integrity Knight",
+    "originalTerm": "Integrity Knights / Integrity Knighthood",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pasukan ksatria elit pelindung tertinggi Katedral Pusat yang menjadi garda terdepan pertahanan Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Integrity Knights / Integrity Knighthood",
+      "Integrity Knights",
+      "Integrity Knighthood",
+      "Ordo Integrity Knight"
+    ],
+    "sourceHash": "968e83b8fe0f"
+  },
+  {
+    "id": "pasukan-penjaga-human-empire",
+    "term": "Pasukan Penjaga Human Empire",
+    "originalTerm": "Human Guardian Army",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Tentara gabungan Human Empire yang dikerahkan dalam Perang Underworld dan pascaperang dipimpin oleh Jenderal Sortiliena Serlut.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Human Guardian Army",
+      "Pasukan Penjaga Human Empire",
+      "Pasukan Penjaga"
+    ],
+    "sourceHash": "19cc9f8d6863"
+  },
+  {
+    "id": "empat-bilah-pusaran",
+    "term": "Empat Bilah Pusaran",
+    "originalTerm": "Four Whirling Blades",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Regu khusus berisi empat pendekar pedang terlatih yang bertugas di bawah komando langsung Komandan Fanatio.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Four Whirling Blades",
+      "Empat Bilah Pusaran"
+    ],
+    "sourceHash": "1754ff7ec37f"
+  },
+  {
+    "id": "pasukan-kegelapan-lima-bangsa",
+    "term": "Pasukan Kegelapan / Dewan Lima Kegelapan / Lima Bangsa",
+    "originalTerm": "Dark Army / Dark Council of Five / Five Peoples",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Kekuatan militer Dark Territory, dewan pemerintahan baru pascaperang, serta lima ras utama yang hidup berdampingan di wilayah tersebut.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Dark Army / Dark Council of Five / Five Peoples",
+      "Dark Army",
+      "Dark Council of Five",
+      "Five Peoples",
+      "Pasukan Kegelapan",
+      "Dewan Lima Kegelapan",
+      "Lima Bangsa"
+    ],
+    "sourceHash": "efbf28cbd5da"
+  },
+  {
+    "id": "klan-ubori",
+    "term": "Klan Ubori",
+    "originalTerm": "Ubori clan",
+    "category": "Organisasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Salah satu klan goblin gunung asal kawasan Bukit Gergaji di Dark Territory yang menjadi tempat asal Oroi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ubori clan",
+      "klan Ubori"
+    ],
+    "sourceHash": "b338d3e35309"
+  },
+  {
+    "id": "komplotan-kaisar-hitam",
+    "term": "\"Komplotan Kaisar Hitam\"",
+    "originalTerm": "Black Emperor Gang",
+    "category": "Organisasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Julukan yang diberikan para ksatria Katedral Pusat bagi kelompok konspirasi sisa loyalis para mantan kaisar yang digulingkan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Black Emperor Gang",
+      "\"Komplotan Kaisar Hitam\"",
+      "Komplotan Kaisar Hitam"
+    ],
+    "sourceHash": "58be39d270fe"
+  },
+  {
+    "id": "rath-dan-ocean-turtle",
+    "term": "Rath & Ocean Turtle",
+    "originalTerm": "Rath & Ocean Turtle",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Organisasi rahasia pengelola Project Alicization di dunia nyata beserta kapal riset lepas pantai raksasa tempat server Underworld berada.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rath & Ocean Turtle",
+      "Rath",
+      "Ocean Turtle"
+    ],
+    "sourceHash": "b3eee4cf885c"
+  },
+  {
+    "id": "penduduk-imperium",
+    "term": "Penduduk Imperium",
+    "originalTerm": "Imperials",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sebutan kolektif bagi kaum manusia yang menetap di wilayah empat imperium Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Imperials",
+      "penduduk Imperium",
+      "penduduk Human Empire"
+    ],
+    "sourceHash": "4f4d1a80672d"
+  },
+  {
+    "id": "penduduk-dark-territory",
+    "term": "Penduduk Dark Territory",
+    "originalTerm": "darklanders",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sebutan kolektif bagi ras manusia yang bermukim di wilayah Dark Territory.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "darklanders",
+      "penduduk Dark Territory",
+      "orang Dark Territory"
+    ],
+    "sourceHash": "d39d344e6d9c"
+  },
+  {
+    "id": "tembok-di-ujung-dunia",
+    "term": "Tembok di Ujung Dunia",
+    "originalTerm": "Wall at the End of the World",
+    "category": "Lokasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Penghalang misterius di batas langit dan tepi dunia Underworld yang diduga hendak ditembus Kirito dengan mengembangkan dragoncraft.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Wall at the End of the World",
+      "Tembok di Ujung Dunia"
+    ],
+    "sourceHash": "dd1216afa080"
+  },
+  {
+    "id": "goblin-gunung-dataran-rendah",
+    "term": "Goblin Gunung / Goblin Dataran Rendah",
+    "originalTerm": "mountain goblins / flatland goblins",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pembagian dua cabang suku utama bangsa goblin yang mendiami wilayah Dark Territory.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "mountain goblins / flatland goblins",
+      "mountain goblins",
+      "flatland goblins",
+      "goblin gunung / goblin dataran rendah",
+      "goblin gunung",
+      "goblin dataran rendah"
+    ],
+    "sourceHash": "d2dd38816844"
+  },
+  {
+    "id": "ium-putih",
+    "term": "Ium / Ium Putih",
+    "originalTerm": "Ium / white Ium",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Sebutan dalam dialek kaum goblin untuk menyebut ras manusia, khususnya manusia dari Human Empire (Ium putih).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ium / white Ium",
+      "Ium",
+      "white Ium",
+      "Ium putih"
+    ],
+    "sourceHash": "999def6ae51c"
+  },
+  {
+    "id": "akademi-pelatihan-remaja",
+    "term": "Akademi Pelatihan Remaja",
+    "originalTerm": "youth training academy",
+    "category": "Lokasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Lembaga pendidikan dasar bagi anak-anak bangsawan di Human Empire sebelum melanjutkan ke Akademi Pedang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "youth training academy",
+      "akademi pelatihan remaja"
+    ],
+    "sourceHash": "9b3de43d26ee"
+  },
+  {
+    "id": "ksatria-imperium",
+    "term": "Ksatria Imperium",
+    "originalTerm": "Imperial Knights",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pasukan ksatria milik keempat imperium Human Empire yang akhirnya dibubarkan seusai Pemberontakan Empat Imperium.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Imperial Knights",
+      "Ksatria Imperium"
+    ],
+    "sourceHash": "c8e1ffd83d83"
+  },
+  {
+    "id": "pengawal-imperium",
+    "term": "Pengawal Imperium",
+    "originalTerm": "Imperial Guard",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Pasukan pengawal keamanan yang bertugas menjaga kota-kota utama imperium seperti Centoria Utara.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Imperial Guard",
+      "Pengawal Imperium"
+    ],
+    "sourceHash": "3fd68b406ccf"
+  },
+  {
+    "id": "ksatria-merah",
+    "term": "Ksatria Merah",
+    "originalTerm": "red knights",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Julukan yang disematkan penduduk Underworld bagi gelombang pasukan pemain dunia luar berzirah merah yang menyerbu dalam Perang Dunia Lain.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "red knights",
+      "ksatria merah"
+    ],
+    "sourceHash": "a2af4377d0a0"
+  },
+  {
+    "id": "senat-otomatis",
+    "term": "Senat Otomatis",
+    "originalTerm": "automated senate",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Lembaga pengawas pelanggar Indeks Tabu peninggalan Gereja Axiom yang beranggotakan para senator dalam kondisi terbekukan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "automated senate",
+      "senat otomatis"
+    ],
+    "sourceHash": "9092df1f7acc"
+  },
+  {
+    "id": "dewan-sepuluh-dewan-lima-bangsa",
+    "term": "Dewan Sepuluh / Dewan Lima Bangsa",
+    "originalTerm": "Council of Ten / Council of Five Peoples",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dewan penguasa lama (Sepuluh Penguasa) di Dark Territory serta dewan perwakilan baru yang menggantikannya pascaperang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Council of Ten / Council of Five Peoples",
+      "Council of Ten",
+      "Council of Five Peoples",
+      "Dewan Sepuluh",
+      "Dewan Lima Bangsa"
+    ],
+    "sourceHash": "11f0e8ff86da"
+  },
+  {
+    "id": "perwakilan-pendekar-pedang",
+    "term": "Perwakilan Pendekar Pedang",
+    "originalTerm": "Swordsman Delegate",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Jabatan resmi yang diemban Kirito sebagai pemimpin eksekutif dalam Dewan Unifikasi Manusia pasca-Perang Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Swordsman Delegate",
+      "Perwakilan Pendekar Pedang"
+    ],
+    "sourceHash": "d56ce8231571"
+  },
+  {
+    "id": "wakil-perwakilan-pendekar-pedang",
+    "term": "Wakil Perwakilan Pendekar Pedang",
+    "originalTerm": "Swordswoman Subdelegate",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Jabatan resmi Asuna mendampingi Kirito dalam menjalankan roda pemerintahan Dewan Unifikasi Manusia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Swordswoman Subdelegate",
+      "Wakil Perwakilan Pendekar Pedang",
+      "Wakil Perwakilan"
+    ],
+    "sourceHash": "fdcd68952f3c"
+  },
+  {
+    "id": "integrity-knight-magang",
+    "term": "Integrity Knight / Integrity Knight Magang",
+    "originalTerm": "Integrity Knight / Apprentice Integrity Knight",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Gelar resmi ksatria elit Katedral Pusat beserta tingkat magangnya yang sempat disandang Ronie Arabel dan Tiese Schtrinen sebelum promosi resmi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Integrity Knight / Apprentice Integrity Knight",
+      "Integrity Knight",
+      "Apprentice Integrity Knight",
+      "Integrity Knight Magang"
+    ],
+    "sourceHash": "da542ea7b5a1"
+  },
+  {
+    "id": "komandan-integrity-knight",
+    "term": "Komandan Integrity Knight",
+    "originalTerm": "Knight Commander",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Gelar pemimpin tertinggi Ordo Integrity Knight yang mula-mula disandang Bercouli Synthesis One dan kemudian diteruskan oleh Fanatio Synthesis Two.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Knight Commander",
+      "Komandan Integrity Knight"
+    ],
+    "sourceHash": "b0a7220cab0f"
+  },
+  {
+    "id": "murid-elit-tingkat-dasar",
+    "term": "Murid Elit / Murid Tingkat Dasar",
+    "originalTerm": "Elite Disciple / Primary Trainee",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Dua jenjang peringkat siswa di Akademi Pedang Imperium Centoria Utara, mulai dari Murid Tingkat Dasar hingga dua belas Murid Elit terbaik.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Elite Disciple / Primary Trainee",
+      "Elite Disciple",
+      "Primary Trainee",
+      "Murid Elit",
+      "Murid Tingkat Dasar"
+    ],
+    "sourceHash": "5d5240b9b9fd"
+  },
+  {
+    "id": "pontifeks-senator-utama",
+    "term": "Pontifeks / Senator Utama / Senat",
+    "originalTerm": "Pontifex / Prime Senator / Senate",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Struktur gelar kekuasaan tertinggi Gereja Axiom yang dahulu dipegang Administrator sebagai Pontifeks dan Chudelkin sebagai Senator Utama.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Pontifex / Prime Senator / Senate",
+      "Pontifex",
+      "Prime Senator",
+      "Senate",
+      "Pontifeks",
+      "Senator Utama"
+    ],
+    "sourceHash": "631825249a4d"
+  },
+  {
+    "id": "kepala-gudang-senjata-kandang",
+    "term": "Kepala Gudang Senjata / Kepala Kandang",
+    "originalTerm": "Arsenal Master / Stablemaster",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Dua jabatan operasional penting di Katedral Pusat yang masing-masing diemban Sadore (Kepala Gudang Senjata) dan Hainag (Kepala Kandang naga).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Arsenal Master / Stablemaster",
+      "Arsenal Master",
+      "Stablemaster",
+      "Kepala Gudang Senjata",
+      "Kepala Kandang"
+    ],
+    "sourceHash": "61d05254a218"
+  },
+  {
+    "id": "brigade-perajin-ilmu-sakral",
+    "term": "Brigade Perajin Ilmu Sakral",
+    "originalTerm": "Sacred Artificers Brigade / Brigade Leader",
+    "category": "Organisasi",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Divisi khusus para ahli dan perajin ilmu sakral di Katedral Pusat yang dipimpin oleh Pemimpin Brigade Ayuha Furia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sacred Artificers Brigade / Brigade Leader",
+      "Sacred Artificers Brigade",
+      "Brigade Leader",
+      "Brigade Perajin Ilmu Sakral",
+      "Pemimpin Brigade"
+    ],
+    "sourceHash": "396fd17522fd"
+  },
+  {
+    "id": "duta-besar-berkuasa-penuh",
+    "term": "Duta Besar Berkuasa Penuh",
+    "originalTerm": "Ambassador Plenipotentiary",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Gelar diplomatik resmi yang disandang Sheyta Synthesis Twelve sebagai wakil Human Empire di ibu kota Dark Territory, Obsidia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Ambassador Plenipotentiary",
+      "Duta Besar Berkuasa Penuh"
+    ],
+    "sourceHash": "184bc20ee662"
+  },
+  {
+    "id": "panglima-tertinggi-pasukan-kegelapan",
+    "term": "Panglima Tertinggi Pasukan Kegelapan",
+    "originalTerm": "Supreme Commander of the Dark Army",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Gelar kepemimpinan militer tertinggi di Dark Territory yang dipegang oleh Iskahn.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Supreme Commander of the Dark Army",
+      "Panglima Tertinggi Pasukan Kegelapan"
+    ],
+    "sourceHash": "dda8fe88e6df"
+  },
+  {
+    "id": "kepala-pelayan-istana",
+    "term": "Kepala Pelayan Istana",
+    "originalTerm": "Chamberlain",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Jabatan resmi pengelola rumah tangga istana imperium yang diemban oleh Zeppos di bawah Kaisar Cruiga.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Chamberlain",
+      "Kepala Pelayan Istana"
+    ],
+    "sourceHash": "8ddcb09b1a71"
+  },
+  {
+    "id": "ksatria-bisu-sheyta-tanpa-senjata",
+    "term": "Ksatria Bisu / Sheyta Tanpa Senjata",
+    "originalTerm": "Silent Knight / Sheyta the Unarmed",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Julukan lama Sheyta Synthesis Twelve karena sikapnya yang amat irit bicara serta julukan barunya saat bertugas sebagai duta besar di Obsidia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Silent Knight / Sheyta the Unarmed",
+      "Silent Knight",
+      "Sheyta the Unarmed",
+      "Ksatria Bisu",
+      "Sheyta Tanpa Senjata"
+    ],
+    "sourceHash": "1ba63545249f"
+  },
+  {
+    "id": "ksatria-osmanthus-emas",
+    "term": "Ksatria Osmanthus / Ksatria Emas",
+    "originalTerm": "Osmanthus Knight / Golden Knight",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Julukan legendaris milik Integrity Knight ke-30, Alice Synthesis Thirty, merujuk pada zirah emas dan Artefak Suci miliknya.",
+    "relatedWikiSlug": "alice",
+    "aliases": [
+      "Osmanthus Knight / Golden Knight",
+      "Osmanthus Knight",
+      "Golden Knight",
+      "Ksatria Osmanthus",
+      "Ksatria Emas"
+    ],
+    "sourceHash": "296bb949f4e6"
+  },
+  {
+    "id": "pendekar-pedang-hijau",
+    "term": "Pendekar Pedang Hijau",
+    "originalTerm": "Green Swordswoman",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Julukan bagi Leafa di Underworld ketika ia terjun ke medan Perang Dunia Lain menggunakan akun super Terraria.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Green Swordswoman",
+      "Pendekar Pedang Hijau"
+    ],
+    "sourceHash": "f1533906cc28"
+  },
+  {
+    "id": "tiga-dewi-pencipta-underworld",
+    "term": "Dewi Pencipta Stacia, Solus, Terraria, & Lunaria",
+    "originalTerm": "Goddess of Creation Stacia / Sun Goddess Solus / Earth Goddess Terraria / Lunaria",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Panteon tiga Dewi Pencipta dalam kepercayaan Underworld—Stacia (Dewi Pencipta), Solus (Dewi Surya), dan Terraria (Dewi Bumi)—beserta Dewi Bulan Lunaria dalam mitologi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Goddess of Creation Stacia / Sun Goddess Solus / Earth Goddess Terraria / Lunaria",
+      "Goddess of Creation Stacia",
+      "Sun Goddess Solus",
+      "Earth Goddess Terraria",
+      "Lunaria",
+      "Dewi Pencipta, Stacia",
+      "Dewi Surya, Solus",
+      "Dewi Bumi, Terraria",
+      "Dewi Bulan, Lunaria"
+    ],
+    "sourceHash": "4634b9ea94ce"
+  },
+  {
+    "id": "pugilist-dark-knight-dark-mage",
+    "term": "Petarung Tangan Kosong (Pugilist) / Ksatria Kegelapan / Penyihir Kegelapan",
+    "originalTerm": "pugilist / dark knight / dark mage",
+    "category": "Organisasi",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Tiga faksi tempur utama bangsa manusia di Dark Territory yang masing-masing mengandalkan seni bela diri tangan kosong, pedang kegelapan, serta ilmu kegelapan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "pugilist / dark knight / dark mage",
+      "pugilist",
+      "dark knight",
+      "dark mage",
+      "petarung tangan kosong",
+      "ksatria kegelapan",
+      "penyihir kegelapan"
+    ],
+    "sourceHash": "8cc70233d799"
+  },
+  {
+    "id": "human-empire-calendar",
+    "term": "Human Empire Calendar (HEC)",
+    "originalTerm": "Human Empire Calendar (HEC) / Human Era",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sistem penanggalan resmi yang digunakan di seluruh Human Empire Underworld (misalnya Tahun 372 HEC hingga 382 HEC).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Human Empire Calendar (HEC) / Human Era",
+      "Human Empire Calendar (HEC)",
+      "Human Empire Calendar",
+      "HEC",
+      "Human Era"
+    ],
+    "sourceHash": "ffcbd02deee8"
+  },
+  {
+    "id": "stacia-window",
+    "term": "Stacia Window",
+    "originalTerm": "Stacia Window",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Jendela status transparan berkilau yang dapat dipanggil penduduk Underworld untuk memeriksa nilai hayat serta Otoritas Kendali Objek pada makhluk hidup maupun benda.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Stacia Window"
+    ],
+    "sourceHash": "b8cbe51fb943"
+  },
+  {
+    "id": "hayat-life",
+    "term": "Hayat (Life)",
+    "originalTerm": "Life",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Nilai numerik daya tahan hidup, usia, dan keutuhan seluruh makhluk hidup maupun benda di Underworld yang ditampilkan melalui Stacia Window.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Life",
+      "life",
+      "hayat",
+      "\"hayat\""
+    ],
+    "sourceHash": "ace47c4716b8"
+  },
+  {
+    "id": "ilmu-sakral-terlarang-kegelapan",
+    "term": "Ilmu Sakral / Ilmu Terlarang / Ilmu Kegelapan",
+    "originalTerm": "Sacred Arts / Forbidden Arts / Dark Arts",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sistem perintah magis berbasis System Call di Underworld yang terbagi menjadi ilmu sakral resmi Human Empire, ilmu terlarang, serta ilmu kegelapan khas Dark Territory.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sacred Arts / Forbidden Arts / Dark Arts",
+      "Sacred Arts",
+      "Forbidden Arts",
+      "Dark Arts",
+      "ilmu sakral",
+      "ilmu terlarang",
+      "ilmu kegelapan"
+    ],
+    "sourceHash": "75bd7de2fd52"
+  },
+  {
+    "id": "bahasa-sakral-huruf-sakral",
+    "term": "Bahasa Sakral / Huruf Sakral",
+    "originalTerm": "Sacred Tongue / Sacred Language / Sacred Letters",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Bahasa Inggris beserta aksara sistem yang digunakan penduduk Underworld untuk melafalkan mantra ilmu sakral, membaca label sistem, dan menuliskan angka pada Stacia Window.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sacred Tongue / Sacred Language / Sacred Letters",
+      "Sacred Tongue",
+      "Sacred Language",
+      "Sacred Letters",
+      "bahasa sakral",
+      "huruf sakral"
+    ],
+    "sourceHash": "9b557497ede1"
+  },
+  {
+    "id": "energi-sakral-ruang",
+    "term": "Energi Sakral / Energi Sakral Ruang",
+    "originalTerm": "Sacred Power / Spatial Sacred Resources",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sumber daya energi alam yang tersebar di ruang Underworld dan diserap sebagai bahan baku utama untuk mengaktifkan ilmu sakral.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Sacred Power / Spatial Sacred Resources",
+      "Sacred Power",
+      "Spatial Sacred Resources",
+      "energi sakral",
+      "energi sakral ruang"
+    ],
+    "sourceHash": "d4ff5e614584"
+  },
+  {
+    "id": "indeks-tabu",
+    "term": "Indeks Tabu",
+    "originalTerm": "Taboo Index",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Kitab hukum larangan absolut bersampul kulit putih terbitan Gereja Axiom yang mengatur seluruh perilaku penduduk Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Taboo Index",
+      "Indeks Tabu"
+    ],
+    "sourceHash": "f801898cc318"
+  },
+  {
+    "id": "tata-tertib-desa-rulid",
+    "term": "Tata Tertib Desa Rulid",
+    "originalTerm": "Rulid Village Charter",
+    "category": "Sistem",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Kitab adat dan aturan lokal setebal dua cen yang disimpan di kediaman Kepala Desa Rulid sebagai turunan praktis dari Indeks Tabu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rulid Village Charter",
+      "Tata Tertib Desa Rulid"
+    ],
+    "sourceHash": "d898a94f1d4d"
+  },
+  {
+    "id": "undang-undang-dasar-imperium-manusia",
+    "term": "Undang-Undang Dasar Imperium (UUD) / Undang-Undang Dasar Manusia",
+    "originalTerm": "Basic Imperial Law / Basic Human Law",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Hukum dasar empat imperium era lama yang kelak digantikan oleh Undang-Undang Dasar Manusia bentukan Dewan Unifikasi pascaperang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Basic Imperial Law / Basic Human Law",
+      "Basic Imperial Law",
+      "Basic Human Law",
+      "Undang-Undang Dasar Imperium",
+      "Undang-Undang Dasar Manusia"
+    ],
+    "sourceHash": "3fcadd8539a4"
+  },
+  {
+    "id": "bercouli-dan-naga-putih-utara",
+    "term": "Bercouli dan Naga Putih Utara",
+    "originalTerm": "Bercouli and the Northern White Dragon",
+    "category": "Lainnya",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Legenda rakyat turun-temurun di Desa Rulid tentang sang pendiri desa Bercouli, Sungai Ruhr, gua es di Pegunungan Ujung, dan seekor naga putih penjaga harta karun.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Bercouli and the Northern White Dragon",
+      "Bercouli dan Naga Putih Utara"
+    ],
+    "sourceHash": "30835ebc2cee"
+  },
+  {
+    "id": "perang-underworld",
+    "term": "Perang Underworld (Perang Dunia Lain)",
+    "originalTerm": "War of the Underworld / Otherworld War",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Perang akbar pada 380 HEC yang mempertemukan Human Empire melawan invasi Pasukan Kegelapan serta ribuan pemain dari dunia luar.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "War of the Underworld / Otherworld War",
+      "War of the Underworld",
+      "Otherworld War",
+      "Perang Underworld",
+      "Perang Dunia Lain"
+    ],
+    "sourceHash": "c55f37d32c91"
+  },
+  {
+    "id": "pemberontakan-empat-imperium",
+    "term": "Pemberontakan Empat Imperium",
+    "originalTerm": "Rebellion of the Four Empires",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Pemberontakan para kaisar empat imperium pada Februari 381 HEC menentang tatanan baru Dewan Unifikasi Manusia pascaperang.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Rebellion of the Four Empires",
+      "Pemberontakan Empat Imperium"
+    ],
+    "sourceHash": "6d6f4364fe33"
+  },
+  {
+    "id": "zaman-darah-dan-besi",
+    "term": "Zaman Darah dan Besi",
+    "originalTerm": "Age of Blood and Iron",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Era peperangan berdarah pada masa purba Underworld sebelum Gereja Axiom berdiri dan mempersatukan Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Age of Blood and Iron",
+      "Zaman Darah dan Besi"
+    ],
+    "sourceHash": "6d4994294ac3"
+  },
+  {
+    "id": "turnamen-unifikasi-empat-imperium",
+    "term": "Turnamen Unifikasi Empat Imperium",
+    "originalTerm": "Four-Empire Unification Tournament",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Turnamen pedang akbar antar-imperium di ibu kota Centoria yang dahulunya melahirkan kandidat pendekar pedang terbaik Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Four-Empire Unification Tournament",
+      "Turnamen Unifikasi Empat Imperium"
+    ],
+    "sourceHash": "b06cf0df97c2"
+  },
+  {
+    "id": "inkarnasi-underworld",
+    "term": "Inkarnasi (Pedang Inkarnasi / Senjata Inkarnasi)",
+    "originalTerm": "Incarnation / Incarnate Sword / Incarnate Arms",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Kekuatan imajinasi dan kehendak jiwa (fluctlight) di Underworld yang mampu menimpa aturan sistem Main Visualizer untuk menciptakan fenomena maupun senjata luar biasa.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Incarnation / Incarnate Sword / Incarnate Arms",
+      "Incarnation",
+      "Incarnate Sword",
+      "Incarnate Arms",
+      "Inkarnasi",
+      "Pedang Inkarnasi",
+      "Senjata Inkarnasi"
+    ],
+    "sourceHash": "5396676e418b"
+  },
+  {
+    "id": "seni-pengendalian-senjata-sempurna",
+    "term": "Seni Pengendalian Senjata Sempurna",
+    "originalTerm": "Perfect Weapon Control",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Jurus tertinggi milik para Integrity Knight dan pendekar pilihan untuk membangkitkan ingatan serta daya sejati sebuah Artefak Suci.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Perfect Weapon Control",
+      "Seni Pengendalian Senjata Sempurna"
+    ],
+    "sourceHash": "979042e58ae8"
+  },
+  {
+    "id": "enhance-armament",
+    "term": "Enhance Armament",
+    "originalTerm": "Enhance Armament",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Perintah bahasa sakral tahap pertama dalam Seni Pengendalian Senjata Sempurna untuk melepaskan kekuatan elemen bawaan Artefak Suci.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Enhance Armament"
+    ],
+    "sourceHash": "d141c340b7b5"
+  },
+  {
+    "id": "pelepasan-ingatan-memory-release",
+    "term": "Pelepasan Ingatan (Memory Release)",
+    "originalTerm": "Memory Release (Release Recollection)",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Tahap kedua Seni Pengendalian Senjata Sempurna yang membebaskan sepenuhnya ingatan dan kekuatan sejati Artefak Suci.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Memory Release (Release Recollection)",
+      "Memory Release",
+      "Release Recollection",
+      "Pelepasan Ingatan"
+    ],
+    "sourceHash": "1f6b7bcdf733"
+  },
+  {
+    "id": "otoritas-kendali-objek",
+    "term": "Otoritas Kendali Objek",
+    "originalTerm": "Object Control Authority",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Nilai batas kemampuan seseorang dalam mengendalikan senjata atau benda berprioritas tinggi yang tertera pada Stacia Window.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Object Control Authority",
+      "OBJECT CONTROL AUTHORITY",
+      "Otoritas Kendali Objek"
+    ],
+    "sourceHash": "2294212797d0"
+  },
+  {
+    "id": "tingkat-prioritas",
+    "term": "Tingkat Prioritas",
+    "originalTerm": "Priority Level",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Parameter sistem Underworld yang menentukan tingkat kekokohan, mutu, dan kekuatan suatu benda atau senjata terhadap objek lainnya.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Priority Level",
+      "tingkat prioritas"
+    ],
+    "sourceHash": "42ebcbeacdc2"
+  },
+  {
+    "id": "wewenang-hukum",
+    "term": "Wewenang Hukum",
+    "originalTerm": "judicial authority",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Hak hukum sepihak yang dahulu dinikmati kaum bangsawan tinggi Human Empire untuk menghukum warga berderajat lebih rendah atas dalih penghinaan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "judicial authority",
+      "wewenang hukum"
+    ],
+    "sourceHash": "cdf57b2add68"
+  },
+  {
+    "id": "hukum-kekuatan",
+    "term": "Hukum Kekuatan",
+    "originalTerm": "Law of Power",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Prinsip mutlak yang secara tradisional berlaku di seluruh Dark Territory bahwa pihak terkuat berhak memerintah yang lebih lemah.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Law of Power",
+      "Hukum Kekuatan"
+    ],
+    "sourceHash": "0d3a8b63d26b"
+  },
+  {
+    "id": "pakta-perdamaian-lima-bangsa",
+    "term": "Pakta Perdamaian Lima Bangsa",
+    "originalTerm": "Peace Pact of the Five Peoples",
+    "category": "Sistem",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Perjanjian damai baru yang disepakati antarras di Dark Territory pasca-Perang Underworld demi mengakhiri penindasan antarbangsa.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Peace Pact of the Five Peoples",
+      "Pakta Perdamaian Lima Bangsa"
+    ],
+    "sourceHash": "4392b2c36ac5"
+  },
+  {
+    "id": "ritual-sintesis",
+    "term": "Ritual Sintesis",
+    "originalTerm": "Synthesis Ritual",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Ritual ilmu sakral ciptaan Administrator untuk menyegel modul ingatan manusia dan mengubahnya menjadi Integrity Knight yang patuh mutlak.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Synthesis Ritual",
+      "Ritual Sintesis"
+    ],
+    "sourceHash": "4b6ac14366f4"
+  },
+  {
+    "id": "segel-mata-kanan-kode-871",
+    "term": "Segel Mata Kanan (Kode 871)",
+    "originalTerm": "Seal of the Right Eye / Code 871",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Mekanisme pembatas tersembunyi pada mata kanan setiap fluctlight buatan di Underworld yang menimbulkan nyeri hebat guna mencegah pelanggaran Indeks Tabu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Seal of the Right Eye / Code 871",
+      "Seal of the Right Eye",
+      "Code 871",
+      "Segel Mata Kanan",
+      "Kode 871"
+    ],
+    "sourceHash": "63843c2711df"
+  },
+  {
+    "id": "moving-object",
+    "term": "Moving Object",
+    "originalTerm": "Moving Object",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Klasifikasi sistem Underworld bagi entitas bergerak dan hewan liar—termasuk Makhluk Suci—yang tidak memiliki fluctlight manusia.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Moving Object"
+    ],
+    "sourceHash": "003e9e746397"
+  },
+  {
+    "id": "main-visualizer-cardinal-the-seed",
+    "term": "Main Visualizer / Sistem Cardinal / The Seed",
+    "originalTerm": "Main Visualizer / Cardinal System / The Seed",
+    "category": "Sistem",
+    "series": [
+      "SAO",
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Tiga pilar infrastruktur teknis yang membangun realitas Underworld: Main Visualizer sebagai mesin pembentuk memori-realitas, Sistem Cardinal pengelola keseimbangan, dan paket dasar The Seed.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Main Visualizer / Cardinal System / The Seed",
+      "Main Visualizer",
+      "Cardinal System",
+      "Sistem Cardinal",
+      "The Seed"
+    ],
+    "sourceHash": "852490bc10dd"
+  },
+  {
+    "id": "fluctlight",
+    "term": "Fluctlight / Fluctlight Buatan",
+    "originalTerm": "fluctlight / artificial fluctlights",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Cahaya kuantum di dalam mikrotubulus otak yang menjadi wujud kesadaran atau jiwa manusia, serta versi buatannya yang menghuni seluruh penduduk asli Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "fluctlight / artificial fluctlights",
+      "fluctlight",
+      "artificial fluctlights",
+      "fluctlight buatan"
+    ],
+    "sourceHash": "fc5fa29a864b"
+  },
+  {
+    "id": "empat-orang-pertama",
+    "term": "Empat Orang Pertama",
+    "originalTerm": "First Four",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Empat insinyur perintis dari Rath yang menyelam ke Underworld tahap awal demi membesarkan generasi pertama fluctlight buatan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "First Four",
+      "Empat Orang Pertama"
+    ],
+    "sourceHash": "5b4ca5387940"
+  },
+  {
+    "id": "fase-akselerasi-maksimum",
+    "term": "Fase Akselerasi Maksimum",
+    "originalTerm": "maximum acceleration phase",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Kondisi darurat ketika laju percepatan waktu di dalam Underworld melesat hingga lima juta kali lipat dibandingkan waktu dunia nyata.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "maximum acceleration phase",
+      "fase akselerasi maksimum"
+    ],
+    "sourceHash": "7ee5ea183b85"
+  },
+  {
+    "id": "akun-super",
+    "term": "Akun Super",
+    "originalTerm": "super-account",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Akun berkekuatan setara dewa milik sistem Underworld—seperti Kaisar Vecta dan Dewi Pencipta Stacia—yang memiliki otoritas luar biasa atas lingkungan maupun jiwa.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "super-account",
+      "akun super"
+    ],
+    "sourceHash": "bd7a8a9f3429"
+  },
+  {
+    "id": "manipulasi-lanskap-tanpa-batas",
+    "term": "Manipulasi Lanskap Tanpa Batas",
+    "originalTerm": "Unlimited Landscape Manipulation",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Kemampuan khusus akun super Dewi Pencipta Stacia yang dipakai Asuna untuk mengubah kontur dan bentuk daratan Underworld secara masif.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Unlimited Landscape Manipulation",
+      "Manipulasi Lanskap Tanpa Batas"
+    ],
+    "sourceHash": "99695b8b9c85"
+  },
+  {
+    "id": "penyatuan-raga-jiwa-pelafalan-serempak",
+    "term": "Penyatuan Raga-Jiwa & Pelafalan Serempak",
+    "originalTerm": "Body-Spirit Unity & Synchronized Casting",
+    "category": "Skill",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Teknik tempur dan perapalan ilmu sakral tingkat lanjut yang menyelaraskan gerakan tubuh, fokus jiwa, serta pelafalan mantra secara bersamaan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Body-Spirit Unity & Synchronized Casting",
+      "Body-Spirit Unity",
+      "Synchronized Casting",
+      "Penyatuan Raga-Jiwa",
+      "Pelafalan Serempak"
+    ],
+    "sourceHash": "e6f8b5bea67f"
+  },
+  {
+    "id": "deep-freeze",
+    "term": "Deep Freeze",
+    "originalTerm": "Deep Freeze",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Ilmu sakral pembeku berjangka panjang milik Chudelkin yang menghentikan penuaan dan menidurkan target dalam kondisi beku.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Deep Freeze"
+    ],
+    "sourceHash": "86850dd7b164"
+  },
+  {
+    "id": "penerawangan-masa-lalu",
+    "term": "Penerawangan Masa Lalu",
+    "originalTerm": "past-scrying",
+    "category": "Skill",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Ilmu sakral cermin khusus yang memproyeksikan ulang rekaman peristiwa yang pernah terjadi di suatu lokasi pada masa lampau.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "past-scrying",
+      "penerawangan masa lalu"
+    ],
+    "sourceHash": "5730307fafff"
+  },
+  {
+    "id": "pembuka-kunci-inkarnasi",
+    "term": "Pembuka Kunci Inkarnasi",
+    "originalTerm": "Incarnate Lock-Picking",
+    "category": "Skill",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Trik unik milik Kirito yang memanfaatkan kekuatan Inkarnasi untuk memanipulasi mekanisme kunci pintu tanpa anak kunci.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Incarnate Lock-Picking",
+      "Pembuka Kunci Inkarnasi"
+    ],
+    "sourceHash": "77cb2e0d171b"
+  },
+  {
+    "id": "metode-latihan-integrity-knight",
+    "term": "Isolasi Tiang / Komuni Elemen / Meditasi Duduk",
+    "originalTerm": "Pole Isolation / Element Communing / Seated Meditation",
+    "category": "Lainnya",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tiga metode latihan mental dan pengendalian energi sakral yang dijalani para Integrity Knight beserta ksatria magang di Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Pole Isolation / Element Communing / Seated Meditation",
+      "Pole Isolation",
+      "Element Communing",
+      "Seated Meditation",
+      "Isolasi Tiang",
+      "Komuni Elemen",
+      "Meditasi Duduk"
+    ],
+    "sourceHash": "864da98d92d0"
+  },
+  {
+    "id": "gaya-aincrad-norkia",
+    "term": "Gaya Aincrad / Gaya Norkia / Gaya Norkia Tinggi",
+    "originalTerm": "Aincrad-style / Norkia-style / High-Norkia",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Tiga aliran seni berpedang di Underworld: Gaya Aincrad warisan Kirito serta aliran tradisional Gaya Norkia dan Gaya Norkia Tinggi dari Centoria Utara.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Aincrad-style / Norkia-style / High-Norkia",
+      "Aincrad-style",
+      "Norkia-style",
+      "High-Norkia",
+      "Gaya Aincrad",
+      "Gaya Norkia",
+      "Gaya Norkia Tinggi"
+    ],
+    "sourceHash": "29580c32f385"
+  },
+  {
+    "id": "lightning-slash",
+    "term": "Lightning Slash",
+    "originalTerm": "Lightning Slash",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Jurus tebasan vertikal dalam aliran Gaya Norkia yang menjadi padanan dari sword skill Vertical dalam Gaya Aincrad.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Lightning Slash"
+    ],
+    "sourceHash": "afee8d060b29"
+  },
+  {
+    "id": "napas-api-naga",
+    "term": "Napas Api",
+    "originalTerm": "heat breath",
+    "category": "Skill",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Serangan semburan api pamungkas milik naga terbang yang berdaya rusak besar namun menguras nilai hayat sang naga secara drastis.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "heat breath",
+      "napas api"
+    ],
+    "sourceHash": "ed53bafc483a"
+  },
+  {
+    "id": "satuan-mata-uang-underworld",
+    "term": "Satuan & Mata Uang Underworld (mel, cen, kilor, shia, vec)",
+    "originalTerm": "mel / cen / kilor / milice / lir / kilom / shia / vec",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Sistem satuan ukuran dan mata uang lokal Underworld: mel (≈ meter), cen (≈ cm), kilor (≈ km), milice (≈ mm), lir (≈ liter), kilom (≈ kg), serta mata uang shia (Human Empire) dan vec (Dark Territory).",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "mel / cen / kilor / milice / lir / kilom / shia / vec",
+      "mel",
+      "cen",
+      "kilor",
+      "milice",
+      "lir",
+      "kilom",
+      "shia",
+      "vec"
+    ],
+    "sourceHash": "86db10eebc5f"
+  },
+  {
+    "id": "melper-kilorper",
+    "term": "Melper / Kilorper",
+    "originalTerm": "squamels / squakilors",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Singkatan satuan luas wilayah di Underworld yang masing-masing berarti mel persegi dan kilor persegi.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "squamels / squakilors",
+      "squamels",
+      "squakilors",
+      "melper",
+      "kilorper"
+    ],
+    "sourceHash": "c7e4482ce88d"
+  },
+  {
+    "id": "air-siral",
+    "term": "Air Siral",
+    "originalTerm": "siral water",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Minuman air segar lokal khas Underworld yang lazim dikonsumsi penduduk Human Empire sehari-hari.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "siral water",
+      "air Siral"
+    ],
+    "sourceHash": "227fc1a8897c"
+  },
+  {
+    "id": "buah-marigo",
+    "term": "Buah Marigo",
+    "originalTerm": "marigo fruit",
+    "category": "Item",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Buah berwarna kuning khas Desa Rulid yang sering dikeringkan sebagai bekal makan siang para penebang pohon dan petani.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "marigo fruit",
+      "buah marigo"
+    ],
+    "sourceHash": "2d9bb54373c9"
+  },
+  {
+    "id": "pohon-daun-silve",
+    "term": "Pohon Silve / Daun Silve",
+    "originalTerm": "silve tree / silve leaf",
+    "category": "Item",
+    "series": [
+      "Alicization"
+    ],
+    "description": "Pohon langka di hutan utara Desa Rulid yang daunnya beraroma segar menyengat dan bersensasi dingin sehingga dimanfaatkan sebagai obat memar alami.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "silve tree / silve leaf",
+      "silve tree",
+      "silve leaf",
+      "pohon silve",
+      "daun silve"
+    ],
+    "sourceHash": "c7ab10947e5b"
+  },
+  {
+    "id": "kue-prem-salju",
+    "term": "Kue Prem Salju",
+    "originalTerm": "snowplum cake",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Kue manis kesukaan Kirito yang dipanggang di Dapur Agung lantai 10 Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "snowplum cake",
+      "kue prem salju"
+    ],
+    "sourceHash": "a38fc26c935d"
+  },
+  {
+    "id": "teh-cofil",
+    "term": "Teh Cofil",
+    "originalTerm": "cofil tea",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Minuman teh hangat khas Underworld yang biasa diseduh di Akademi Pedang maupun ruang pertemuan Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "cofil tea",
+      "teh cofil"
+    ],
+    "sourceHash": "a132b3699451"
+  },
+  {
+    "id": "sup-obsidia",
+    "term": "Sup Obsidia",
+    "originalTerm": "Obsidia Soup",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Sup kental cokelat tua khas gerobak jajanan alun-alun kota Obsidia yang konon terus direbus dan mendidih selama lebih dari dua ratus tahun.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Obsidia Soup",
+      "OBSIDIA SOUP",
+      "sup Obsidia"
+    ],
+    "sourceHash": "8ebe6f0c40fb"
+  },
+  {
+    "id": "buah-pohon-phibo",
+    "term": "Buah Pohon Phibo",
+    "originalTerm": "phibo-tree nuts / phibo nuts",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Buah berongga tembus pandang khas Underworld yang melunak dan berubah menyerupai botol susu bayi ketika dipanaskan.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "phibo-tree nuts / phibo nuts",
+      "phibo-tree nuts",
+      "phibo nuts",
+      "buah pohon phibo",
+      "buah phibo"
+    ],
+    "sourceHash": "ca92dbfa040a"
+  },
+  {
+    "id": "bawang-rico",
+    "term": "Bawang Rico",
+    "originalTerm": "rico onion",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Varietas sayuran daun bawang unggul khas Imperium Barat Wesdarath yang menjadi asal-usul monster bawang bahan Artefak Suci Budding Storm Spear.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "rico onion",
+      "bawang rico"
+    ],
+    "sourceHash": "631abde161c5"
+  },
+  {
+    "id": "rami-putih-salju",
+    "term": "Rami Putih Salju / Kertas Rami Putih",
+    "originalTerm": "snow-white hemp / white hemp paper",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tanaman pegunungan utara yang dikembangkan Kirito dan Asuna menjadi bahan pembuat kertas bermutu tinggi dan tahan lama di Underworld.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "snow-white hemp / white hemp paper",
+      "snow-white hemp",
+      "white hemp paper",
+      "rami putih salju",
+      "kertas rami putih"
+    ],
+    "sourceHash": "f0102c28c092"
+  },
+  {
+    "id": "rumput-benang-putih",
+    "term": "Rumput Benang Putih",
+    "originalTerm": "white-thread grass",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tanaman bahan pembuat kertas murah biasa di Human Empire yang nilai hayatnya cepat habis hanya dalam waktu seminggu.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "white-thread grass",
+      "rumput benang putih"
+    ],
+    "sourceHash": "80e6de51d5af"
+  },
+  {
+    "id": "tinta-teratai-daun",
+    "term": "Tinta Teratai Daun",
+    "originalTerm": "leafy lotus ink",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Tinta larut air yang lazim dipakai anak-anak bangsawan rendah untuk menulis pada perkamen kulit domba agar bisa dicuci dan digunakan kembali.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "leafy lotus ink",
+      "tinta teratai daun"
+    ],
+    "sourceHash": "6807c2180a2f"
+  },
+  {
+    "id": "aksara-axiom",
+    "term": "Aksara Axiom",
+    "originalTerm": "Axiom script",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Ragam aksara tulis resmi bermutu tinggi yang digunakan untuk mencetak kitab Indeks Tabu dan dokumen resmi Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "Axiom script",
+      "aksara Axiom"
+    ],
+    "sourceHash": "567eb5816959"
+  },
+  {
+    "id": "apel-hitam-buah-ara-es",
+    "term": "Apel Hitam / Buah Ara Es",
+    "originalTerm": "black apples / ice figs",
+    "category": "Item",
+    "series": [
+      "Moon Cradle"
+    ],
+    "description": "Buah-buahan musim dingin yang tumbuh di kebun buah pekarangan Katedral Pusat.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "black apples / ice figs",
+      "black apples",
+      "ice figs",
+      "apel hitam",
+      "buah ara es"
+    ],
+    "sourceHash": "4d4c50a205fc"
+  },
+  {
+    "id": "bunga-zephilia",
+    "term": "Bunga Zephilia",
+    "originalTerm": "zephilia flowers",
+    "category": "Item",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Bunga kesayangan yang dahulu ditanam dan dirawat Kirito di kebun Akademi Pedang Imperium Centoria Utara.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "zephilia flowers",
+      "bunga zephilia"
+    ],
+    "sourceHash": "47e64a13bde2"
+  },
+  {
+    "id": "dalam-cahaya-solus",
+    "term": "\"Dalam Cahaya Solus\"",
+    "originalTerm": "\"By the Light of Solus\"",
+    "category": "Lainnya",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Himne resmi yang mengalun dari ribuan menara lonceng penanda waktu di seluruh kota dan desa Human Empire.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "\"By the Light of Solus\"",
+      "By the Light of Solus",
+      "\"Dalam Cahaya Solus\"",
+      "Dalam Cahaya Solus"
+    ],
+    "sourceHash": "ee39a4f8f323"
+  },
+  {
+    "id": "system-call",
+    "term": "System Call",
+    "originalTerm": "\"System Call!\"",
+    "category": "Sistem",
+    "series": [
+      "Alicization",
+      "Moon Cradle"
+    ],
+    "description": "Perintah bahasa sakral pembuka seluruh rangkaian ilmu sakral maupun ilmu kegelapan di Underworld sebelum diikuti instruksi lanjutan seperti Generate Element, Form Element, Adhere, Enlarge, Discharge, atau Burst.",
+    "relatedWikiSlug": null,
+    "aliases": [
+      "\"System Call!\"",
+      "System Call!",
+      "System Call"
+    ],
+    "sourceHash": "e266f1c14149"
   }
 ];
 
@@ -12051,5 +16295,19 @@ export const IGNORED_GLOSSARY_TERMS = [
   "piton / minestrone / sleeping potion / mouse",
   "shinobi",
   "Sixth Sense",
-  "Persuasion"
+  "Persuasion",
+  "check in / cheesecake / stew / role-playing / keyboard",
+  "mainframe / system resource",
+  "\"System Call, Generate Luminous Element.\"",
+  "\"System Call, Generate Thermal Element!\" / \"System Call! Generate Thermal Element!\"",
+  "\"System Call, Generate Umbra Element.\"",
+  "\"Form Element, Hollow Sphere Shape!\"",
+  "\"Form Element, Mist Shape,\"",
+  "\"Form Element! Arrow Shape!\"",
+  "\"Discharge.\" / \"Discharge!!\"",
+  "\"Burst!\"",
+  "Adhere / Enlarge / Sphere Shape / Hollow Sphere Shape / Arrow Shape / Bird Shape / Mist Shape (dalam narasi)",
+  "\"Activate!!\"",
+  "\"Enhance Armament!\"",
+  "\"Connect All Circuits! Open Gate!\""
 ];

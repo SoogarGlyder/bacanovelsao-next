@@ -1,11 +1,17 @@
-import React from 'react';
-import Link from 'next/link';
-import { TIMELINE_DATA } from '@/data/timelineData';
+import React, { Suspense } from 'react';
+import {
+  DEFAULT_TIMELINE_ARC,
+  TIMELINE_ALL_TAB,
+  TIMELINE_ARCS,
+  TIMELINE_DATA,
+} from '@/data/timelineData';
 import styles from './Timeline.module.css';
+import TimelineClient from './TimelineClient';
 
 export const metadata = {
-  title: 'Timeline Kronologis | linkstart.id',
-  description: 'Panduan lengkap timeline kronologis urutan membaca novel Sword Art Online (Main Series dan Progressive) berdasarkan waktu kejadian di dunia Aincrad.',
+  title: 'Timeline Kronologis SAO | linkstart.id',
+  description:
+    'Panduan lengkap timeline kronologis urutan membaca novel Sword Art Online lintas arc: Aincrad (Main Series & Progressive), ALfheim, GGO, Underworld, hingga Unital Ring.',
   alternates: {
     canonical: '/timeline',
   },
@@ -19,54 +25,19 @@ export default function TimelinePage() {
           Timeline <span className={styles.highlight}>Kronologis</span>
         </h1>
         <p className={styles.subtitle}>
-          Daftar kejadian Aincrad secara berurutan (Main Series + Progressive).
+          Urutan kejadian kanon Sword Art Online per arc maupun keseluruhan dari
+          Aincrad hingga Unital Ring.
         </p>
       </header>
-      
-      {TIMELINE_DATA.map((block) => (
-        <section key={block.id} className={styles.section}>
-          <div className={styles.sectionHeader}>
-            <h3 className={styles.dateTitle}>{block.date}</h3>
-            <span className={styles.eventDescription}>{block.event}</span>
-          </div>
-          <div className={styles.chapterList}>
-            {block.items.map((item, index) => {
-              const hasValidUrl = Boolean(item.url && item.url !== '#');
-              if (!hasValidUrl) {
-                return (
-                  <div key={index} className={styles.chapterItem}>
-                    <div className={styles.itemContent}>
-                      <span className={styles.serieLabel}>{item.serie}</span>
-                      <span className={styles.chapterTitle}>{item.title}</span>
-                    </div>
-                  </div>
-                );
-              }
-              return (
-                <Link 
-                  key={index} 
-                  href={item.url} 
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={styles.chapterItem}
-                >
-                  <div className={styles.itemContent}>
-                    <span className={styles.serieLabel}>{item.serie}</span>
-                    <span className={styles.chapterTitle}>{item.title}</span>
-                  </div>
-                  <div className={styles.arrow}>›</div>
-                </Link>
-              );
-            })}
-          </div>
 
-        </section>
-      ))}
-
-      <p style={{textAlign: 'center', marginTop: '3rem', opacity: 0.5, fontStyle: 'italic'}}>
-        To be continued...
-      </p>
-
+      <Suspense fallback={null}>
+        <TimelineClient
+          blocks={TIMELINE_DATA}
+          arcs={TIMELINE_ARCS}
+          allTab={TIMELINE_ALL_TAB}
+          defaultArc={DEFAULT_TIMELINE_ARC}
+        />
+      </Suspense>
     </div>
   );
 }

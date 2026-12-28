@@ -1,7 +1,6 @@
-# SOP Auto-Detect — Update Timeline Kronologis (`linkstart.id`)
+# SOP Auto-Detect — Update Timeline Kronologis Multi-Arc (`linkstart.id`)
 
-Panduan ini adalah SOP standar untuk memperbarui halaman `/timeline` secara otomatis setiap kali ada chapter Aincrad baru di database MongoDB.
-Dengan setup auto-diff ini, pengguna cukup mengetik perintah singkat seperti **`"update timeline"`**, **`"update timeline progressive-i"`**, atau **`"cek timeline"`** tanpa perlu menyebutkan daftar chapter secara manual.
+Panduan ini adalah SOP standar untuk memperbarui halaman `/timeline` secara otomatis setiap kali ada chapter kanon baru di database MongoDB pada salah satu dari 5 arc utama: **`aincrad`**, **`alfheim`**, **`ggo`**, **`underworld`**, dan **`unital-ring`** (yang otomatis tergabung pula ke tab **`Keseluruhan`**).
 
 ---
 
@@ -9,62 +8,68 @@ Dengan setup auto-diff ini, pengguna cukup mengetik perintah singkat seperti **`
 
 | Perintah di Chat | Perilaku Agent |
 | :--- | :--- |
-| `update timeline` | Mendeteksi seluruh chapter Aincrad di MongoDB yang belum masuk ke `src/data/timelineData.js`, lalu langsung menambahkannya pada posisi kronologis yang tepat. |
-| `update timeline progressive-i` | Sama seperti di atas, namun difilter khusus untuk novel `progressive-i` (`--novel=progressive-i`). |
-| `cek timeline` | Menjalankan deteksi read-only terlebih dahulu untuk melaporkan daftar chapter yang belum masuk timeline. |
+| `update timeline` | Mendeteksi seluruh chapter kanon di MongoDB yang belum masuk ke `src/data/timeline/*.js` lintas semua arc, lalu menambahkannya di posisi kronologis yang tepat. |
+| `update timeline <arc>` | Difilter khusus untuk satu arc (`--arc=aincrad`, `alfheim`, `ggo`, `underworld`, atau `unital-ring`). |
+| `update timeline <novel_slug>` | Difilter khusus untuk satu novel tertentu (mis. `--novel=moon-cradle-i` atau `--novel=progressive-i`). |
+| `cek timeline` | Menjalankan deteksi read-only (`--summary`) untuk melaporkan jumlah dan daftar chapter yang belum masuk timeline per arc tanpa mengubah file. |
 
 ---
 
-## 2. SOP Eksekusi Agent (Mode Auto-Detect)
+## 2. Arsitektur Data Modular (`src/data/timeline/`)
+- `src/data/timeline/arcs.js`: *Single Source of Truth* metadata 5 arc (`id`, `label`, `period`, `accentColor`, `novelSlugs`).
+- `src/data/timeline/aincrad.js` (`AINCRAD_TIMELINE`) — default tab `/timeline`, termasuk Epilog *Hopeful Chant* di posisi pasca-Aincrad (`chronologyOrder: 20260501`).
+- `src/data/timeline/alfheim.js` (`ALFHEIM_TIMELINE`) — *Fairy Dance*, *Calibur*, *Mother's Rosario*, & cerita kanon ALO (*Kiss and Fly*).
+- `src/data/timeline/ggo.js` (`GGO_TIMELINE`) — *Phantom Bullet* (Vol. 5–6).
+- `src/data/timeline/underworld.js` (`UNDERWORLD_TIMELINE`) — *Alicization* (Vol. 9–18) & *Moon Cradle* (Vol. 19–20), memakai **penanggalan ganda** (`date`: kalender HEC, `subDate`: waktu Dunia Nyata Juni–Juli 2026).
+- `src/data/timeline/unitalRing.js` (`UNITAL_RING_TIMELINE`) — *Unital Ring* (Vol. 21, 23–28+).
+- `src/data/timelineData.js`: Aggregator yang menggabungkan dan mengurutkan seluruh blok berdasarkan `chronologyOrder` ke `TIMELINE_DATA` (untuk tab `Keseluruhan`) serta mengekspor `IGNORED_TIMELINE_URLS`.
+
+---
+
+## 3. SOP Eksekusi Agent (Mode Auto-Detect)
 
 ### Langkah 1 — Jalankan Auto-Diff Read-Only ke MongoDB
-Jalankan script deteksi berikut untuk mencari chapter yang belum ada di `TIMELINE_DATA` maupun `IGNORED_TIMELINE_URLS`:
-
 ```bash
-# Cek seluruh novel lingkup Aincrad:
+# Cek seluruh arc kanon:
 node --env-file=.env.local scripts/check-missing-timeline.mjs
 
-# Atau filter satu novel tertentu jika pengguna menyebut slug novelnya:
-node --env-file=.env.local scripts/check-missing-timeline.mjs --novel=<novel_slug>
+# Ringkasan cepat lintas arc (cocok untuk "cek timeline"):
+node --env-file=.env.local scripts/check-missing-timeline.mjs --summary
+
+# Filter satu arc tertentu:
+node --env-file=.env.local scripts/check-missing-timeline.mjs --arc=underworld
+
+# Filter satu novel tertentu:
+node --env-file=.env.local scripts/check-missing-timeline.mjs --novel=moon-cradle-i
 ```
 
 **Aturan Keamanan:**
 - **DILARANG** membaca, menyalin, atau menampilkan isi `.env.local` maupun secret produksi.
-- Script bersifat **100% read-only**; jangan pernah mengubah dokumen di database MongoDB.
-- Jika `missing_count === 0`, **hentikan proses** dan langsung laporkan kepada pengguna bahwa data `/timeline` sudah **sinkron 100%** dengan database.
+- Script bersifat **100% read-only**; jangan pernah mengubah dokumen di MongoDB.
+- Jika `missing_count === 0`, **hentikan proses** dan laporkan bahwa timeline target sudah **100% sinkron**.
 
-### Langkah 2 — Filter Volume Campuran & Bab Non-Aincrad
-Sebelum menyisipkan hasil `missing_chapters` ke `TIMELINE_DATA`, wajib terapkan aturan filter untuk volume campuran berikut:
+### Langkah 2 — Filter Volume Campuran & Bab Non-Kronologis
+- **`early-late` (SAO Vol. 8):** *Hari Pertama* & *Kasus Pembunuhan di dalam Area* masuk ke `aincrad.js`; *Calibur* masuk ke `alfheim.js`.
+- **`kiss-fly` (SAO Vol. 22):** *The Day Before* masuk ke `aincrad.js`; *The Day After*, *Rainbow Bridge*, & *Sisters' Prayer* masuk ke `alfheim.js`.
+- **Spin-off non-kanon/paralel** (*Alternative GGO*, *Clover's Regret*, *Gourmet Seekers*, *Mystery Labyrinth*, *Anthology IF*) saat ini sengaja belum dimasukkan (fokus seri kanon utama terlebih dahulu).
+- Bab non-cerita (mis. *Afterword* / *Kata Penutup* / galeri ilustrasi tanpa alur) masukkan URL-nya ke `IGNORED_TIMELINE_URLS` di `src/data/timelineData.js`.
 
-- **`early-late` (SAO Vol. 8: *Early and Late*):**
-  - **MASUKKAN ke `TIMELINE_DATA`:** hanya cerita berlatar Aincrad, yaitu *Hari Pertama* (*The First Day*) dan *Kasus Pembunuhan di dalam Area* (*A Murder Case in the Area*).
-  - **KECUALIKAN ke `IGNORED_TIMELINE_URLS`:** bab non-Aincrad seperti *Calibur* (dan kata penutup/ilustrasi bila bukan bagian kronologi Aincrad) agar tidak terus muncul sebagai missing.
-- **`kiss-fly` (SAO Vol. 22: *Kiss and Fly*):**
-  - **MASUKKAN ke `TIMELINE_DATA`:** hanya *The Day Before*.
-  - **KECUALIKAN ke `IGNORED_TIMELINE_URLS`:** bab non-Aincrad seperti *The Day After*, *Rainbow Bridge*, dan *Sisters' Prayer* agar tidak terus muncul sebagai missing.
-- **Volume Aincrad / Progressive lainnya:**
-  - Jika ada bab non-cerita/non-kronologi (misalnya *Afterword* / *Kata Penutup*, *Prolog/Ilustrasi* tanpa alur kronologis, atau bab di luar arc Aincrad), masukkan URL-nya ke `IGNORED_TIMELINE_URLS` di `src/data/timelineData.js` disertai komentar singkat.
-
-### Langkah 3 — Rujuk Kronologi Kanon & Sisipkan di Posisi yang Tepat
-1. Baca referensi kronologi resmi di `docs/AINCRAD_CHRONOLOGY.md` dan data existing di `src/data/timelineData.js`.
-2. Gunakan `excerpt_start` dan `excerpt_end` dari output script untuk memahami isi aktual tiap chapter (antisipasi perbedaan pemotongan bagian di web).
-3. Pastikan setiap `url` yang dimasukkan **100% identik** dengan field `url` dari output script (jangan pernah mengarang slug) dan **tidak ada duplikasi `url`** di seluruh `TIMELINE_DATA`.
-4. Sisipkan item/blok baru pada **posisi urutan kronologis yang tepat** (gabungkan ke blok tanggal existing jika terjadi pada hari yang sama, atau buat blok tanggal baru bila harinya berbeda).
-5. Rapikan ulang nomor `id` seluruh blok secara berurutan (`1, 2, 3, ...`) dari atas ke bawah.
+### Langkah 3 — Rujuk Kronologi Kanon & Sisipkan di File Arc yang Tepat
+1. Rujuk `docs/AINCRAD_CHRONOLOGY.md` (untuk Aincrad) dan data existing di `src/data/timeline/<arc>.js`.
+2. Gunakan `excerpt_start` & `excerpt_end` dari output script untuk memahami isi aktual tiap chapter.
+3. Pastikan setiap `url` **100% identik** dengan output script dan tidak ada duplikasi `url`.
+4. Isi properti wajib tiap blok:
+   - `id`: unik per arc (mis. `'aincrad-43'`, `'underworld-1'`, `'unital-ring-1'`).
+   - `arc`: `'aincrad' | 'alfheim' | 'ggo' | 'underworld' | 'unital-ring'`.
+   - `chronologyOrder`: angka urutan global `YYYYMMDD` (atau `YYYYMMDD.xx` untuk urutan di hari/periode yang sama), agar tab **Keseluruhan** otomatis tersusun presisi dari Nov 2022 sampai Sep 2026+.
+   - `date` (dan opsional `subDate` untuk Underworld/Pasca-Aincrad, mis. `date: "Tahun 382 HEC"`, `subDate: "Juli 2026 · Dunia Nyata"`).
+   - `event` & `items`.
 
 ### Langkah 4 — Jaga Konsistensi Format & Gaya Bahasa
-- Ikuti struktur objek `TIMELINE_DATA` di `src/data/timelineData.js` tanpa merusak atau menghapus blok lama.
-- **`serie`:** ikuti pola existing, misalnya `"Sword Art Online Progressive 001 | Rondo untuk Pedang yang Rapuh - Bagian 1"` (sertakan nama arc bila dalam satu volume terdapat beberapa arc).
 - **`title` (WAJIB RINGKAS — Maksimal 13–14 Kata):**
-  - **Panjang wajib:** **maksimal 13–14 kata** (target ideal **8–13 kata**, **DILARANG** melebihi 14 kata) agar tampilan kartu `/timeline` tetap rapi dan cepat dipindai pembaca.
-  - **Gaya bahasa:** 1 kalimat ringkas (atau maksimal 2 kalimat pendek) dalam bahasa Indonesia yang natural, konkret, akurat sesuai cuplikan chapter, setara gaya bahasa blok `id: 1–3`, dan hindari spoiler akhir berlebihan bila arc belum tuntas.
-  - **Contoh standar:**
-    - `"Kirito menunjukkan kepada Klein dasar-dasar gim SAO."` *(7 kata)*
-    - `"Pengenalan 'fitur' tidak bisa log out oleh Kayaba Akihiko. Lalu, Kirito berpisah dengan Klein."` *(14 kata)*
-    - `"Di hari ketujuh, Kirito mulai merasakan tekanan batin yang membuatnya tidak bisa tidur."` *(13 kata)*
-  - Setelah mengedit `src/data/timelineData.js`, verifikasi bahwa **0 item** melebihi batas 14 kata.
-- **Cakupan `AINCRAD_NOVEL_SLUGS`:** Jika ada novel/side story baru berlatar Aincrad di database MongoDB yang belum terdaftar di `AINCRAD_NOVEL_SLUGS` pada `scripts/check-missing-timeline.mjs`, tambahkan slug-nya agar otomatis ikut terdeteksi ke depannya.
-- **Ruang Lingkup File:** hanya ubah `src/data/timelineData.js` (serta `scripts/check-missing-timeline.mjs` bila perlu mendaftarkan slug novel Aincrad baru). Dilarang menyentuh JSX `src/app/timeline/page.jsx`, komponen, atau halaman lain saat update konten timeline rutin.
+  - Target ideal **8–13 kata**, **DILARANG** melebihi 14 kata.
+  - 1 kalimat ringkas (atau maksimal 2 kalimat pendek) dalam bahasa Indonesia natural, konkret, akurat sesuai cuplikan chapter, dan hindari spoiler akhir berlebihan.
+- **Ruang Lingkup File:** saat update konten rutin, hanya ubah file arc terkait di `src/data/timeline/*.js` (dan `src/data/timelineData.js` / `src/data/timeline/arcs.js` bila perlu menambah `IGNORED_TIMELINE_URLS` atau slug novel baru).
 
 ### Langkah 5 — Verifikasi Wajib (Tanpa Auto-Commit)
 1. Jalankan dan pastikan keduanya lulus tanpa error:
@@ -73,17 +78,4 @@ Sebelum menyisipkan hasil `missing_chapters` ke `TIMELINE_DATA`, wajib terapkan 
    npm run build
    ```
 2. **DILARANG** menjalankan `git commit` atau `git push` otomatis kecuali diminta eksplisit oleh pengguna.
-3. Sajikan laporan akhir berisi:
-   - Tabel ringkas item yang baru ditambahkan (Tanggal, `serie`, `url`, dan ringkasan `title`) serta daftar URL yang dimasukkan ke `IGNORED_TIMELINE_URLS` (jika ada).
-   - Ringkasan hasil `npm run lint` dan `npm run build`.
-
----
-
-## 3. Checklist Verifikasi Manual Setelah Update
-- [ ] Buka `http://localhost:3000/timeline` dan pastikan urutan tanggal serta blok kejadian sudah kronologis.
-- [ ] Klik 2–3 tautan chapter yang baru ditambahkan untuk memastikan tidak ada `404`.
-- [ ] Jika sudah sesuai, commit manual:
-  ```bash
-  git add src/data/timelineData.js
-  git commit -m "content(timeline): update kronologi Aincrad"
-  ```
+3. Sajikan laporan akhir berisi tabel item baru (Arc, Tanggal, `serie`, `url`, `title`), hasil `lint` & `build`, dan checklist uji manual browser.

@@ -85,8 +85,8 @@
 | Keita | Keita | Aku / Kau (awal: Kami / Anda) | Ketua guild Moonlit Black Cats (pengguna tongkat dua tangan, teman satu klub komputer SMP di dunia nyata); ramah, idealis; bunuh diri melompat dari tepi Aincrad setelah seluruh anggotanya tewas di ruang perangkap |
 | Tetsuo | Tetsuo | Aku / Kita | Anggota Moonlit Black Cats pengguna gada dan perisai (satu-satunya penyerang depan sebelum Kirito bergabung); tewas di ruang perangkap antikristal |
 | Sachi | Sachi | Aku / Kau (awal: Aku / Anda) | Satu-satunya anggota perempuan Moonlit Black Cats berambut hitam sebahu (pengguna tombak panjang dua tangan); pendiam, penakut, amat takut mati; gugur di ruang perangkap antikristal |
-| Silica | Silica | Aku / Kau | Narator `prog-audio-drama/silica-edition`; gadis berusia 12 tahun pengguna belati yang memenangkan NerveGear dari undian *online*; sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal |
-| Pina | Pina | — | Kucing berbulu abu-abu peliharaan Silica di dunia nyata (sekaligus nama sementara yang diberikan Silica kepada kucing abu-abu yang dikejarnya di Kota Awal) |
+| Silica | Silica | Aku / Kau (Kak Kirito) | Narator `prog-audio-drama/silica-edition`; gadis pengguna belati yang memenangkan NerveGear dari undian *online* dan sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal; di `vol-02` kini berusia 13 tahun (level 44), ayahnya seorang reporter di dunia nyata, dijuluki "Dragon Master Silica", dikenal sebagai *beast tamer* langka yang menjinakkan Pina (Feathered Little Dragon) di lantai 8 dekat Frieven; menyapa Kirito `"Kak Kirito"` & menerima perlengkapan langka Silverthread Armor serta Ebon Dagger |
+| Pina | Pina | — | Kucing berbulu abu-abu peliharaan Silica di dunia nyata (sekaligus nama sementara yang diberikan Silica kepada kucing abu-abu yang dikejarnya di Kota Awal); di Aincrad (`vol-02`) menjadi nama *familiar spirit* bersayap biru muda pucat teman satu-satunya Silica yang sempat mengorbankan diri melindunginya hingga menyisakan sehelai bulu |
 | Lisbeth / Shinozaki Rika | Lisbeth / Shinozaki Rika | Aku / Kau | Narator `prog-audio-drama/lisbeth-edition`; gadis pengguna gada yang sempat terpuruk tiga minggu setelah SAO dimulai sebelum tergerak kembali oleh tekad Asuna di tengah hujan; urutan nama Jepang Shinozaki Rika |
 | Mito / Misumi Tozawa | Mito / Tozawa Misumi | Aku / Kau | Teman sekelas Asuna di Akademi Putri Aeterna, mantan *beta tester* pengguna sabit besar yang mengajarkan dasar bertarung SAO kepada Asuna sebelum terpisah akibat insiden Little Nepenthe berbuah di Hutan Horunka; urutan nama Jepang Tozawa Misumi |
 | Yuna / "Yu-chan" / "Utachan" ("Uta-chan") / Shigemura Yuuna | Yuna / "Yu-chan" / "Utachan" ("Uta-chan") / Shigemura Yuuna | Aku / Kau | Nama asli Shigemura Yuuna (urutan Jepang), putri semata wayang Profesor Shigemura; gadis *bard* pemain kecapi sebaya Mito, berambut cokelat muda teh susu hasil pewarna langka, mengenakan jubah bertudung putih saat melatih **Chant** larut malam lalu tampil penuh dengan topi putih berhias bulu buatan Ashley dan gaun biru, selalu membawa botol permen pelega tenggorokan rasa buah; dijuluki para penggemarnya **"Utachan"** / **"Uta-chan"** (singkatan *"Uta Enchanter"* — Penyihir Lagu); menyukai anime "Nanana dan Hacchi", menulis lirik orisinal untuk musik latar, ramah, ceria, tulus; menguasai *skill* **Daggers** serta **Extra Skill** **Chant**; memanggil Ashley `"Ley"`, dan teman masa kecilnya `"Nau"` (atau keceplosan `"Ei"` dari nama aslinya) |
@@ -100,6 +100,7 @@
 | Daizen | Daizen | — | Pengurus guild Knights of the Blood berwatak periang yang mengelola seluruh sumber daya guild seorang diri sehingga jarang bertarung di garis terdepan |
 | Professor Shigemura Tetsuhiro / Professor Shigemura | Profesor Shigemura Tetsuhiro / Profesor Shigemura | — | Nama lengkap ayah kandung Shigemura Yuuna (urutan Jepang) sekaligus profesor pembimbing Kayaba Akihiko semasa kuliah; peneliti elektrofisiologi & teknologi *Brain-Machine Interface* yang membantu memperoleh dua paket SAO bagi Eiji dan Yuuna, serta pencipta perangkat **Augma** dan AI **YUNA** yang merancang "rencana" mengumpulkan serpihan ingatan para penyintas SAO demi membangkitkan kembali Yuuna; berwatak tegas dan hanya mengizinkan Yuuna mempelajari musik klasik |
 | YUNA | **YUNA** / YUNA | Aku / Kau | AI idola AR sekaligus *data crawler* ciptaan Profesor Shigemura Tetsuhiro yang wujudnya direproduksi menyerupai Shigemura Yuuna (bergaun hitam-ungu futuristik, rambut putih lurus amat panjang, *tights* hitam, mata merah); mendekap botol kaca virtual berisi serpihan ingatan para penyintas SAO dalam rupa permen berkilau |
+| Rosalia | Rosalia | Aku / Kau | Pemain perempuan berambut merah keriting berlebihan pengguna tombak dari bekas *party* Silica sekaligus ketua guild jingga **Titan's Hand** (berkursor hijau sebagai pemancing mangsa); bersikap sinis, merendahkan, gemar menyindir, & dalang penyerangan Silver Flags sebelum dilempar Kirito ke koridor menuju penjara Istana Besi Hitam |
 
 ## Dunia, Tempat, & Organisasi
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -215,6 +216,12 @@
 | Giltstein | **Giltstein** / Giltstein | Kota metropolitan utama lantai dua puluh lima Aincrad; lokasi lama markas guild Knights of the Blood sebelum pindah ke Nolfret |
 | Jaileum | **Jaileum** / Jaileum | Kota utama lantai empat puluh Aincrad bertema penjara raksasa yang dikelilingi tembok batu setinggi ≥20 meter; temaram dan penuh gerbang jeruji besi |
 | Divine Division | **Divine Division** / Divine Division | Guild penaklukan terbesar kedua di garis terdepan Aincrad pada periode lantai empat puluh (berbeda dari **Divine Dragons Alliance**) |
+| Hill of Memories | **Bukit Kenangan** / Bukit Kenangan | Medan labirin di bagian selatan lantai 47 Aincrad tempat mekarnya bunga pembangkit *familiar spirit* (harus didatangi *beast tamer* pemiliknya dalam batas 3 hari) |
+| Weathercock Pavilion | **Weathercock Pavilion** / Weathercock Pavilion | Penginapan dua lantai megah berrestoran luas (terkenal dengan *cheesecake*-nya) di desa permukiman lantai 35 tempat Silica dan Kirito menginap |
+| Floria | **Floria** / Floria | Kota utama lantai 47 Aincrad (lantai berjuluk **Kebun Bunga**, lokasi **Hutan Bunga Raksasa** di ujung utara & Bukit Kenangan di selatan) |
+| Titan's Hand | **Titan's Hand** / Titan's Hand | Guild jingga (*PK*/perampok) pimpinan Rosalia yang memanfaatkan anggota berkursor hijau untuk memancing mangsa ke titik penyergapan |
+| Silver Flags | **Silver Flags** / Silver Flags | Guild yang diserang Titan's Hand di lantai 38 hingga 4 anggotanya tewas; ketuanya meminta Kirito menjebloskan pelakunya ke penjara Istana Besi Hitam |
+| The Army | **The Army** / The Army | Organisasi/guild besar bermarkas di "Istana Besi Hitam" yang mengelola penjara pemain kriminal di Aincrad |
 
 ## Perangkat Keras & Teknologi VR
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -627,6 +634,20 @@
 | speedrun / level up / oolong / knickerbockers | *speedrun* / *level up* / *oolong* / *knickerbockers* | Istilah gim (laju cepat & efek kenaikan level; `level` tunggal tetap tegak biasa), jenis teh asing (selaras dengan *rooibos* & *muscat*), & celana menggembung sebatas mata kaki (cetak miring) |
 | piton / minestrone / sleeping potion / mouse | *piton* / *minestrone* / *sleeping potion* / *mouse* | Pasak panjat tebing (dimiringkan agar tidak rancu dengan ular piton), sup sayuran Italia, ramuan tidur, & tetikus komputer (cetak miring) |
 | shinobi | *shinobi* | Istilah ninja tradisional Jepang non-KBBI (cetak miring; dibedakan dari `ninja`/`katana`/`shuriken`/`shogun`/`tatami`/`manga` yang tegak biasa) |
+| familiar spirit | *familiar spirit* | Monster pendamping jinak milik penjinak monster seperti Pina milik Silica (cetak miring) |
+| beast tamer | *beast tamer* | Julukan pemain (bukan kelas/nama *skill* sistem) yang berhasil menjinakkan monster menjadi *familiar spirit* lewat *event* langka (cetak miring) |
+| hit and away | *hit and away* | Taktik serang-mundur cepat untuk menghindari serangan balik musuh (cetak miring) |
+| Pina's Heart | **Hati Pina** / Hati Pina | Nama *item* sehelai bulu biru muda peninggalan Pina untuk menghidupkannya kembali dalam batas 3 hari sebelum berubah status dari `'hati'` menjadi `'relik'` |
+| Silverthread Armor | **Silverthread Armor** / Silverthread Armor | Zirah langka pemberian Kirito untuk Silica |
+| Ebon Dagger | **Ebon Dagger** / Ebon Dagger | Pisau belati langka pemberian Kirito untuk Silica |
+| Ruby Ichor | **Ruby Ichor** / Ruby Ichor | *Item* minuman hangat berwarna merah asam-manis milik Kirito; menaikkan *stats* ketangkasan satu tingkat |
+| Mirage Sphere | **Mirage Sphere** / Mirage Sphere | *Item* bola kristal kecil milik Kirito yang memancarkan peta holografi 3D detail seluruh satu lantai Aincrad |
+| check in / cheesecake / stew / role-playing / keyboard | *check in* / *cheesecake* / *stew* / *role-playing* / *keyboard* | Istilah asing, kuliner, & perangkat UI (cetak miring; selaras dengan *check out*, *roleplay*, & *holo-keyboard*) |
+| Pneuma Flower | **Bunga Pneuma** / Bunga Pneuma | Bunga putih bercahaya tujuh kelopak di puncak Bukit Kenangan (lantai 47); tetesan airnya menghidupkan kembali *familiar spirit* lewat *item* hati dalam batas 3 hari |
+| Detail Focusing System / focus system | **Detail Focusing System** / *focus system* | Sistem grafis SAO yang merender objek secara sangat mendetail saat pemain memfokuskan pandangan kepadanya demi menghemat *system resource* *mainframe* |
+| mainframe / system resource | *mainframe* / *system resource* | Istilah teknis server & sumber daya sistem SAO (cetak miring) |
+| Black Swordsman | **Pendekar Pedang Hitam** / Pendekar Pedang Hitam | Julukan terkenal Kirito sebagai *solo player* berpakaian serba hitam bersenjata pedang satu tangan tanpa perisai (`<strong>` saat perkenalan dramatis) |
+| orange guild / green player | guild jingga / pemain hijau | Guild beranggotakan pemain jingga & status pemain berkursor hijau non-kriminal (melengkapi `pemain merah / pemain jingga`) |
 
 ## Nama Monster, Bos, & Skill
 *(Gunakan `<strong>` hanya pada kemunculan pertama / perkenalan di bab terkait, selanjutnya tulis biasa.)*
@@ -845,3 +866,276 @@
 | Sixth Sense | **Sixth Sense** | *Extra Skill* khayalan yang disebut Morte secara bercanda di lantai tiga (selaras dengan **Psychokinesis** & **Water Gun**) |
 | UNKNOWN MARAUDER | "UNKNOWN MARAUDER" | Label kursor NPC penyergap bertopeng kaum Fallen Elf di lantai tiga (selaras dengan `"UNKNOWN BURGLAR"`) |
 | Persuasion | **Persuasion** | *Skill* persuasi khayalan yang disebut secara bercanda di lantai lima (selaras dengan **Psychokinesis**, **Water Gun**, & **Sixth Sense**) |
+| Feathered Little Dragon | **Feathered Little Dragon** | Spesies monster naga kecil berbulu biru pucat langka dengan dua helai bulu ekor panjang (spesies Pina, *familiar spirit* Silica) |
+| Drunk Ape | **Drunk Ape** | Monster manusia kera raksasa berbulu merah tua terkuat di Hutan Kelana (lantai 35); bersenjata pentungan kayu & gentong cairan pemulih HP, bertarung berkelompok secara bergantian |
+| Rapid Bite | **Rapid Bite** | *Sword skill* pisau belati tipe terjang level menengah milik Silica |
+| Fad Edge | **Fad Edge** | *Sword skill* pisau belati tipe serangan beruntun empat tebasan milik Silica |
+
+---
+
+# Glosarium Arc Underworld (`vol-09` & *Moon Cradle* `vol-19`–`vol-20`)
+*(Mengacu patokan `vol-09/translated-id/prolog-01.md` dengan standar tipografi `vol-01`: nama tokoh non-tebal, monolog batin tanpa `<em>`, Unicode `…`/`—`, *single enter*, bebas kata lisan di narasi. Urutan nama penduduk asli Underworld tetap `Nama Depan + Marga`; tokoh Jepang tetap `Marga + Nama Depan`.)*
+
+## Underworld — Tokoh & Marga
+| Nama (EN) | Nama (ID) | Sapaan | Catatan Karakter |
+| :--- | :--- | :--- | :--- |
+| Eugeo | Eugeo | Aku / Kau (Kirito, Alice) | Penebang Gigas Cedar generasi ketujuh di Desa Rulid (putra ketiga petani Orick, suara kalbu di trio masa kecil); kelak Murid Elit Akademi Pedang & pemilik awal Blue Rose Sword yang gugur melawan Administrator |
+| Alice / Alice Zuberg / Alice Synthesis Thirty | Alice / Alice Zuberg / Alice Synthesis Thirty | Aku / Kau (Eugeo, Kirito) | Putri Kepala Desa Rulid & pelajar ilmu sakral bimbingan Suster Azalia (teladan di luar namun diam-diam provokator kenakalan trio); kelak Integrity Knight ke-30 (*Ksatria Osmanthus* / *Ksatria Emas*) yang meninggalkan Underworld menuju dunia nyata seusai Perang Underworld |
+| Garitta / Grandpa Garitta | Kek Garitta | — | Mantan penebang Gigas Cedar generasi keenam di Desa Rulid sekaligus guru kapak Eugeo |
+| Sister Azalia | Suster Azalia | — | Biarawati gereja Desa Rulid yang memberikan pendidikan khusus ilmu sakral kepada Alice Zuberg |
+| Orick | Orick | — | Ayah Eugeo, petani gandum turun-temurun di lahan budidaya selatan Desa Rulid |
+| Sadina / Aunt Sadina | Bibi Sadina | — | Ibu kandung Alice Zuberg di Desa Rulid |
+| Neigi Barbossa / Uncle Barbossa | Neigi Barbossa / Om Barbossa / Om Neigi | — | Kepala keluarga Barbossa (~50 tahun), pemilik lahan gandum terluas di Desa Rulid; ketus dan kerap memprotes lambannya penebangan Gigas Cedar |
+| Bercouli / Bercouli Synthesis One | Bercouli / Bercouli Synthesis One | — | Pendekar pedang legendaris pendiri Desa Rulid & ketua pertama penjaga desa 300 tahun silam (tokoh legenda *Bercouli dan Naga Putih Utara*); kelak Komandan pertama Integrity Knight pemilik Time-Splitting Sword, ayah Berche, gugur melawan Kaisar Vecta |
+| Ronie Arabel / Ronie Arabel Thirty-Three | Ronie Arabel / Ronie Arabel Thirty-Three | Aku / Senior Kirito (Senior); Aku / Kau (Tiese); Saya / Anda (atasan, Asuna, bangsawan) | Protagonis utama *Moon Cradle*, Integrity Knight Magang berambut cokelat gelap (mantan pelayan/junior Kirito di Akademi Pedang, pemilik naga Tsukigake & pedang Moonbeam Sword; resmi dipromosikan menjadi Integrity Knight ke-33 `Ronie Arabel Thirty-Three` tanpa `Synthesis` pada akhir Vol. 20); tekun, sopan, setia, memendam perasaan pada Kirito (melepas sapaan `"Senior"` saat menyamar sebagai kakak-adik di Obsidia; menyapa `"Perwakilan Pendekar Pedang"` di forum resmi) |
+| Tiese Schtrinen / Tiese Schtrinen Thirty-Two | Tiese Schtrinen / Tiese Schtrinen Thirty-Two | Aku / Kau (Ronie); Aku / Senior Kirito (Kirito); Saya / Anda (atasan) | Sahabat Ronie, Integrity Knight Magang berambut merah menyala (mantan junior Eugeo, pemilik naga Shimosaki; resmi dipromosikan menjadi Integrity Knight ke-32 `Tiese Schtrinen Thirty-Two` tanpa `Synthesis` & diamanahi Blue Rose Sword oleh Kirito pada akhir Vol. 20); ceria, ekspresif, masih berduka atas gugurnya Eugeo |
+| Selka Zuberg | Selka Zuberg | — | Adik perempuan Alice, biarawati magang gereja Desa Rulid (usia 15 tahun), kandidat pelatihan Katedral |
+| Fanatio Synthesis Two / Commander Fanatio | Fanatio Synthesis Two / Komandan Fanatio | Aku / Kau / Kalian | Komandan Integrity Knight penerus Bercouli, ibu dari Berche; tegas, berwibawa, lugas, penyayang secara diam-diam |
+| Berche | Berche | — | Bayi laki-laki putra Bercouli dan Fanatio; memiliki tenaga fisik amat kuat sejak bayi |
+| Deusolbert Synthesis Seven | Deusolbert Synthesis Seven | Aku / Kau / Kalian | Integrity Knight senior pemanah (*Conflagration Bow*), instruktur pedang para ksatria magang (dipanggil akrab `"Deu"` oleh Kirito); tegas, disiplin, protektif |
+| Sheyta Synthesis Twelve | Sheyta Synthesis Twelve | Aku / Kau | Integrity Knight ke-12 (eks *Ksatria Bisu*, kini *Sheyta Tanpa Senjata*), Duta Besar Berkuasa Penuh Human Empire di Obsidia, istri Iskahn & ibu Leazetta; sangat irit bicara, tenang-datar, lugas |
+| Nergius Synthesis Sixteen / "Negio" / "little Negi" | Nergius Synthesis Sixteen / "Negio" / "Negi kecil" | Aku / Kau | Integrity Knight senior (abdi >100 tahun), pemilik Budding Storm Spear & naga Shionade; kaku-serius dan mudah kesal diejek daun bawang (`negi`) oleh Entokia |
+| Entokia Synthesis Eighteen / "Enki" | Entokia Synthesis Eighteen / "Enki" | Aku / Kau | Integrity Knight senior rekan Nergius yang sempat ditugaskan ke imperium selatan; santai, ramah, gemar menggoda Nergius, menyapa Kirito `"Tuan Besar Kirito"` (*Master Kirito*) |
+| Renly Synthesis Twenty-Seven | Renly Synthesis Twenty-Seven | Aku / Kau | Integrity Knight ke-27 pemilik Double-Winged Blades & naga Kazenui; lembut, rendah hati, akrab dengan Ronie & Tiese |
+| Linel Synthesis Twenty-Eight & Fizel Synthesis Twenty-Nine | Linel Synthesis Twenty-Eight & Fizel Synthesis Twenty-Nine | Aku / Kau | Dua Integrity Knight muda (eks biarawati uji coba, pemilik naga Hinageshi & Himawari) yang bertugas mengintai wilayah barat; lincah-usil namun dingin dan tajam saat bertugas |
+| Eldrie Synthesis Thirty-One | Eldrie Synthesis Thirty-One | — | Mendiang Integrity Knight ke-31 (*Cambuk Sisik Es*), murid Alice yang gugur melindungi Alice dalam perang |
+| Sortiliena Serlut / General Serlut / "Liena" | Sortiliena Serlut / Jenderal Serlut / "Liena" | Aku / Kau | Mantan senior Kirito di Akademi Pedang, kini Jenderal Pasukan Penjaga Human Empire |
+| Volo Levantein | Volo Levantein | — | Mantan Murid Elit peringkat pertama Akademi Pedang, kini instruktur pedang |
+| Frenica Cesky | Frenica Cesky | — | Murid Elit Akademi Pedang Imperium Centoria Utara (usia 17 tahun), rekan angkatan Ronie & Tiese |
+| Raios Antinous | Raios Antinous | — | Mendiang bangsawan tinggi/Murid Elit korup yang tewas akibat pelanggaran ekstrem Indeks Tabu |
+| Sadore | Sadore | Aku / Kau | Pandai besi terbaik Centoria yang diangkat menjadi Kepala Gudang Senjata Katedral Pusat, pengembang *dragoncraft* bersama Kirito; tegas, antusias, perfeksionis |
+| Airy | Airy | Saya / Anda | Gadis mantan operator platform layang Katedral yang usianya dibekukan dengan ilmu sakral; kini asisten gudang senjata bersama Sadore |
+| Stablemaster Hainag | Kepala Kandang Hainag / Tuan Hainag | Saya / Anda | Pengurus kandang naga Katedral Pusat yang usianya dibekukan dengan ilmu sakral; tenang, berpengalaman |
+| Hana | Hana | Saya / Nyonya | Juru masak Katedral Pusat yang membantu Asuna di dapur; sopan, tenang, cekatan |
+| Ayuha Furia | Ayuha Furia | Saya / Anda | Pemimpin muda Brigade Perajin Ilmu Sakral Gereja Axiom; cerdas, tekun, formal |
+| Soness Furia | Soness Furia | Saya / Kalian | Adik perempuan Ayuha, pustakawati Perpustakaan Agung sekaligus guru kelas Ronie & Tiese yang amat ketat |
+| Xiao Choucas | Xiao Choucas | Saya / Anda | Kepala badan intelijen Katedral Pusat bentukan baru Dewan Unifikasi Manusia; tenang, analitis, formal |
+| Ihal Dahlik, Matheom Torzell, Renon Simky | Ihal Dahlik, Matheom Torzell, Renon Simky | — | Para biarawan/biarawati magang muda gereja lokal Centoria Utara kandidat pelatihan Katedral |
+| Cutoconia | Cutoconia | — | Ahli ramuan (*herbalist*) yang membuat cairan penyamaran kulit gelap sementara bagi Kirito dan Ronie |
+| Administrator | **Administrator** / Administrator | — | Mendiang Pontifeks tertinggi Gereja Axiom yang memerintah ratusan tahun sebelum dikalahkan Kirito & Eugeo |
+| Cardinal | **Cardinal** / Cardinal | — | Mendiang pustakawati/entitas setara Administrator yang sempat menyembuhkan Fanatio |
+| Chudelkin | Chudelkin | — | Mendiang Senator Utama Gereja Axiom pengguna ilmu sakral *Deep Freeze* |
+| Emperor Cruiga Norlangarth VI | Kaisar Cruiga Norlangarth VI | Aku / Kalian / Kau | Mantan Kaisar Imperium Utara Norlangarth yang digulingkan dalam Pemberontakan Empat Imperium; pongah, kejam, pendendam, ningrat-angkuh tanpa partikel santai |
+| Aldares Wesdarath V | Kaisar Aldares Wesdarath V | — | Mantan Kaisar Imperium Barat Wesdarath yang jasadnya tak pernah ditemukan seusai Pemberontakan Empat Imperium |
+| Hozaika Eastavarieth | Kaisar Hozaika Eastavarieth | — | Mantan Kaisar Imperium Timur Eastavarieth yang lengan kirinya ditebas dalam Pemberontakan Empat Imperium |
+| Chamberlain Zeppos | Kepala Pelayan Istana Zeppos / Zeppos | Saya / Yang Mulia (ke Cruiga); Aku / Kalian | Pengabdi setia Kaisar Cruiga yang menyamar sebagai pembunuh berjubah hitam; dingin, licik, tanpa belas kasihan |
+| Yazen | Yazen | — | Pengurus rumah tangga/mantan budak istana imperium yang dibunuh secara misterius di sebuah penginapan Centoria Selatan |
+| Iskahn | Iskahn | Aku / Kau | Panglima Tertinggi Pasukan Kegelapan, pemimpin faksi petarung tangan kosong (*pugilist*), suami Sheyta & ayah Leazetta; blak-blakan, kasar-maskulin namun jujur & berjiwa kesatria |
+| Leazetta / "Lea" | Leazetta / "Lea" | — | Bayi perempuan putri Iskahn dan Sheyta (suku kata pertama diambil dari nama Leafa) |
+| Vecta the God of Darkness / Emperor Vecta | Vecta sang Dewa Kegelapan / Kaisar Vecta | — | Dewa kegelapan dalam mitologi Underworld yang kelak memimpin invasi Pasukan Kegelapan dalam Perang Dunia Lain |
+| General Shasta | Jenderal Shasta | — | Mendiang panglima ksatria kegelapan (*dark knight*) yang gugur saat mencoba memberontak melawan Vecta |
+| Lilpilin | Lilpilin | — | Pemimpin bangsa *orc* di Dark Territory yang mematahkan segelnya atas kehendak sendiri |
+| Dee Eye Ell & Kay Yu Vee | Dee Eye Ell & Kay Yu Vee | — | Mendiang pemimpin penyihir kegelapan (*dark mage*) yang ditebas Leafa, serta penerusnya |
+| Fu Za | Fu Za | — | Mendiang pemimpin guild pembunuh bayaran (salah satu Sepuluh Penguasa Dark Territory) yang tewas saat pemberontakan Shasta |
+| Oroi | Oroi | Aku / Kau | Pemuda *goblin* dari klan Ubori (Bukit Gergaji) yang dituduh membunuh Yazen di Centoria Selatan; polos, ketakutan, jujur |
+| Hagashi & Kosogi | Hagashi & Kosogi | — | Dua generasi kepala klan *goblin* yang gugur dalam Perang Underworld |
+| Gaihol & Gude | Gaihol & Gude | Saya / Panglima / Duta Besar | Dua pengawal di Istana Obsidia yang menjaga kamar bayi Leazetta |
+| Leafa | Leafa | — | Avatar Suguha di dunia VR (*Pendekar Pedang Hijau* yang turun ke Underworld saat perang; namanya menginspirasi nama Leazetta) |
+| Sinon | Sinon | — | Rekan dekat Kirito & Asuna di dunia nyata/VR (identitas dewi pemanah Solus saat perang) |
+| Yui | Yui | — | AI pemandu/putri virtual Kirito dan Asuna dari SAO |
+| Seijirou Kikuoka | Kikuoka Seijirou | — | Pejabat utama Rath di Ocean Turtle (urutan nama Jepang) |
+| Takeru Higa | Higa Takeru | — | Insinyur utama Rath pengembang Underworld (urutan nama Jepang) |
+
+## Underworld — Naga & Makhluk
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Tsukigake / "Tsuki" / "Moon Run" | **Tsukigake** / Tsukigake / "Tsuki" | Naga terbang muda berbulu kuning pucat milik Ronie (bermakna *"Lari Bulan"*) |
+| Shimosaki | **Shimosaki** / Shimosaki | Naga terbang muda milik Tiese (saudara seinduk Tsukigake) |
+| Akisomi | Akisomi | Induk naga terbang yang menetaskan telur Tsukigake dan Shimosaki |
+| Yoiyobi | **Yoiyobi** / Yoiyobi | Naga terbang legendaris milik Sheyta yang bertempur seorang diri melawan pasukan ksatria merah dalam perang |
+| Kazenui | **Kazenui** / Kazenui | Naga terbang milik Renly Synthesis Twenty-Seven |
+| Himawari ("Sunflower") | **Himawari** / Himawari | Naga terbang pengintai milik Fizel Synthesis Twenty-Nine (bermakna *"Bunga Matahari"*) |
+| Hinageshi | **Hinageshi** / Hinageshi | Naga terbang milik Linel Synthesis Twenty-Eight |
+| Shionade | **Shionade** / Shionade | Naga terbang milik Nergius Synthesis Sixteen |
+| Natsu (long-eared wetrat) | **Natsu** (tikus air bertelinga panjang) | Tikus air liar bertelinga panjang yang berteman dengan Tsukigake |
+| flying dragon | naga terbang | Spesies naga tunggangan para Integrity Knight |
+| Divine Beasts | **Makhluk Suci** / Makhluk Suci | *Moving Object* langka rancangan sistem (ular perak di timur, feniks api di gunung berapi, dsb.) |
+| minion / minions | *minion* / makhluk *minion* | Makhluk kegelapan bertubuh bulat bermulut pipa pemanjang hasil ciptaan ilmu kegelapan |
+| fusion-type minions / fusions | *minion* tipe fusi / *minion* fusi | *Minion* tanah liat hasil fusi dengan makhluk hidup (*goblin*) yang memiliki kecerdasan tempur mandiri dan semburan kabut beracun |
+| Jorund-giant-centipede | kelabang raksasa Jorund | Makhluk bercangkang tahan beku ekstrem yang dijadikan bahan pipa *dragoncraft* |
+| emperor bee | kaisar lebah | Fauna serangga di gunung timur Desa Rulid (madunya pernah dicuri Kirito & Eugeo) |
+| pester-bug | kumbang pengganggu (*pester-bug*) | Serangga yang ditangkap dalam lomba klan Ubori |
+| armored trout / rock mice | ikan *trout* berzirah / tikus batu | Hewan buruan mewah santapan kaum *goblin* gunung di Dark Territory |
+| golden trout | ikan *trout* emas | Jenis ikan terlarang di Danau Norkia (1 dari 5 spesies) yang dijadikan dalih wewenang hukum oleh Kaisar Norlangarth |
+| desert wolves | serigala gurun | Hewan pelacak berhidung tajam milik pos penjaga kota Centoria Selatan untuk melacak *goblin* |
+| point-nose coatis | *coati* hidung runcing | Hewan liar nokturnal omnivora hama perkebunan bekas tanah milik pribadi imperium |
+
+## Underworld — Senjata, Artefak, & Objek Khas
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Dragon Bone Axe | **Kapak Tulang Naga** / Kapak Tulang Naga | Kapak pusaka warisan leluhur Desa Rulid yang sanggup memotong besi, dipakai untuk menebang Gigas Cedar |
+| Night-Sky Blade / Black One | **Night-Sky Blade** / Night-Sky Blade / "Si Hitam" | Pedang hitam pusaka Kirito berbahan cabang Gigas Cedar |
+| Blue Rose Sword | **Blue Rose Sword** / Blue Rose Sword | Pedang es biru pusaka peninggalan Eugeo |
+| Moonbeam Sword | **Moonbeam Sword** / Moonbeam Sword | Pedang baru Ronie (tingkat prioritas 38–39, bergagang kulit hitam & berpelindung perak) yang dipilihnya bersama Asuna dari gudang senjata lantai 3 Katedral Pusat dan dinamai Ronie pada akhir Vol. 19 |
+| Radiant Light | **Radiant Light** / Radiant Light | *Rapier* kelas Artefak Suci milik Asuna |
+| Black Lily Sword | **Black Lily Sword** / Black Lily Sword | Pedang tipis hitam milik Sheyta yang mampu membelah benda apa pun |
+| Conflagration Bow | **Conflagration Bow** / Conflagration Bow | Busur api pusaka milik Deusolbert Synthesis Seven |
+| Double-Winged Blades | **Double-Winged Blades** / Double-Winged Blades | Sepasang bilah lempar pusaka milik Renly Synthesis Twenty-Seven |
+| Time-Splitting Sword | **Time-Splitting Sword** / Time-Splitting Sword | Pedang pemotong waktu pusaka peninggalan Komandan Bercouli |
+| Budding Storm Spear | **Budding Storm Spear** / Budding Storm Spear | Tombak pusaka milik Nergius Synthesis Sixteen (berasal dari monster bawang raksasa yang diubah Administrator) |
+| Frostscale Whip | **Frostscale Whip** / Frostscale Whip | Cambuk sisik es pusaka milik mendiang Eldrie Synthesis Thirty-One |
+| Dragoncraft / Dragoncraft Prototype Unit One & Two | **Dragoncraft** / *dragoncraft* / Prototipe Dragoncraft Unit Satu & Unit Dua | Pesawat mekanis bertenaga elemen panas & dingin rancangan Kirito dan Sadore (`<strong>Dragoncraft</strong>` saat perkenalan, `*dragoncraft*` untuk benda umum, `Dragoncraft Unit Satu/Dua` tegak biasa) |
+| Divine Object / Divine Objects | **Artefak Suci** / Artefak Suci | Senjata atau pusaka berprioritas tinggi anugerah Gereja Axiom / dunia Underworld |
+| firesucker stone | batu penghisap api | Batu reagen berharga asal Sothercrois yang menyerap elemen panas |
+| Ruberyl's poisoned steel | baja beracun Ruberyl | Logam racun gelap yang digunakan pada belati Chamberlain Zeppos |
+| Chains of Sealing | **Rantai Segel** / Rantai Segel | Segel penjara ilmu sakral yang mengunci lantai tertentu Katedral Pusat |
+| STL / Ess Tee Ell | **STL** / *"Ess Tee Ell"* | *Soul Translator*, perangkat *full dive* penghubung jiwa ke Underworld (`STL` tegak biasa seperti `VR`/`AI`; `"Ess Tee Ell"` saat ditirukan penduduk Underworld) |
+| western adamantium | *adamantium* barat | Logam tahan panas tinggi asal wilayah barat yang digunakan sebagai wadah elemen panas *dragoncraft* |
+| blackbrick grindstones | batu asah bata hitam | Batu asah langka milik Sadore yang sempat hancur enam buah saat menempa Night-Sky Blade |
+| southern croisteel | baja *croisteel* selatan | Logam baja bermutu baik asal wilayah selatan (Sothercrois) bahan pedang standar pasukan |
+| master skull / slave skulls | **Tengkorak Induk** / tengkorak anak | Artefak Suci komunikasi jarak jauh satu arah milik Kaisar Vecta (satu induk & sepuluh anak) yang hilang seusai perang |
+| ore lamp / luminore | lampu bijih tambang / *luminore* | Lampu khas Obsidia berisi batu mineral *luminore* yang menyala saat airnya ditiriskan |
+| elevating disc | platform layang | Cakram pengangkat vertikal bertenaga elemen angin di dalam Katedral Pusat |
+
+## Underworld — Lokasi, Geografi, & Faksi
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Underworld / Underworlders / Underworldian | **Underworld** / Underworld / penduduk Underworld | Dunia virtual percobaan Rath (`<strong>` saat perkenalan) |
+| Human Empire / human realm | **Human Empire** / Human Empire | Bahasa Sakral (tetap Inggris) untuk wilayah barat Underworld tempat umat manusia tinggal |
+| Dark Territory / dark realm | **Dark Territory** / Dark Territory | Bahasa Sakral (tetap Inggris) untuk negeri kegelapan di seberang Pegunungan Ujung |
+| Gigas Cedar | **Gigas Cedar** / Gigas Cedar | Bahasa Sakral (tetap Inggris) untuk pohon kolosal berdiameter ±4 mel & tinggi ±70 mel di selatan Desa Rulid; berarti *"pohon aras para dewa raksasa"* |
+| Central Cathedral | **Katedral Pusat** / Katedral Pusat | Menara marmer putih 100 lantai pusat pemerintahan Gereja Axiom & Dewan Unifikasi |
+| Great Hall of Ghostly Light | **Aula Agung Cahaya Hantu** / Aula Agung Cahaya Hantu | Lantai 50 Katedral Pusat, ruang sidang Dewan Unifikasi Manusia |
+| Great Bath | **Pemandian Agung** / Pemandian Agung | Fasilitas pemandian raksasa Katedral Pusat |
+| Cloudtop Garden | **Taman Puncak Awan** / Taman Puncak Awan | Lantai 80 Katedral Pusat, taman bunga dalam ruangan |
+| Morning Star Lookout | **Gardu Pandang Bintang Fajar** / Gardu Pandang Bintang Fajar | Lantai 95 Katedral Pusat, anjungan terbuka di puncak menara |
+| Great Library | **Perpustakaan Agung** / Perpustakaan Agung | Perpustakaan besar Katedral Pusat tempat Soness Furia bertugas |
+| Great Kitchen | **Dapur Agung** / Dapur Agung | Dapur besar lantai 10 Katedral Pusat |
+| Rose Garden | **Taman Mawar** / Taman Mawar | Taman di belakang Katedral Pusat |
+| Charred Tower | "Menara Hangus" | Ejekan akibat uji coba *dragoncraft* yang sempat menghanguskan dinding Katedral |
+| Centoria (North / South / East / West Centoria) | **Centoria** / Centoria Utara, Selatan, Timur, & Barat | Ibu kota sentral yang terbagi 4 sektor oleh Tembok Abadi |
+| North Norlangarth Empire / Wesdarath / Eastavarieth / Sothercrois | **Imperium Utara Norlangarth** / Imperium **Norlangarth**, **Wesdarath** (Barat), **Eastavarieth** (Timur), & **Sothercrois** (Selatan) | Empat imperium penyusun Human Empire |
+| Everlasting Walls | **Tembok Abadi** / Tembok Abadi | Empat tembok raksasa pemisah keempat imperium (Tembok Musim Semi, Musim Panas, Musim Gugur, & Musim Dingin) |
+| Season Gates | **Gerbang Musim** / Gerbang Musim | Gerbang perlintasan resmi di Tembok Abadi |
+| North Centoria Imperial Swordcraft Academy | **Akademi Pedang Imperium Centoria Utara** / Akademi Pedang | Almamater Kirito, Eugeo, Ronie, Tiese, Sortiliena, Volo, dan Frenica |
+| Rulid Village | **Desa Rulid** / Desa Rulid / Rulid | Desa asal Kirito, Eugeo, Alice, dan Selka di perbatasan utara Imperium Utara Norlangarth |
+| Lake Norkia & Ruhr River (Rul River) | **Danau Norkia** & **Sungai Ruhr** | Danau di luar Centoria Utara & sungai di sebelah timur Desa Rulid yang berhulu di Pegunungan Ujung |
+| Twin Pools | **Kolam Kembar** / Kolam Kembar | Kolam di tepi Sungai Ruhr pada awal celah gunung utara Desa Rulid |
+| End Mountains | **Pegunungan Ujung** / Pegunungan Ujung | Pegunungan raksasa yang melingkari Human Empire dan memisahkannya dari Dark Territory |
+| Eastern Gate | **Gerbang Timur** / Gerbang Timur | Celah perbatasan utama Human Empire ↔ Dark Territory |
+| World's End Altar | **Altar Ujung Dunia** / Altar Ujung Dunia | Lokasi konsol gerbang penghubung Underworld dengan dunia nyata |
+| Obsidia & Obsidia Palace | **Obsidia** & **Istana Obsidia** | Ibu kota & istana pusat Dark Territory |
+| Saw Hill / Faldera / Carue Street | **Bukit Gergaji** / **Faldera** / **Jalan Carue** | Permukiman klan Ubori / kota samaran Kirito-Ronie / jalan lokasi penginapan pembunuhan Yazen di Centoria Selatan |
+| Honis's Bakery & Jumping Deer | **Toko Roti Honis** & **Jumping Deer** | Toko tar rasberi & kedai pai madu favorit di Centoria |
+| Axiom Church | **Gereja Axiom** / Gereja Axiom | Lembaga keagamaan penguasa lama Human Empire di ibu kota Centoria |
+| Human Unification Council | **Dewan Unifikasi Manusia** / Dewan Unifikasi | Pemerintahan baru Human Empire pasca-Perang Underworld |
+| Integrity Knights / Integrity Knighthood | **Integrity Knight** / Ordo **Integrity Knight** | Bahasa Sakral (tetap Inggris) untuk pasukan ksatria pelindung tertinggi Gereja Axiom / Katedral Pusat |
+| Human Guardian Army | **Pasukan Penjaga Human Empire** / Pasukan Penjaga | Tentara gabungan Human Empire (kini dipimpin Jenderal Sortiliena Serlut) |
+| Four Whirling Blades | **Empat Bilah Pusaran** / Empat Bilah Pusaran | Empat pendekar bawahan langsung Komandan Fanatio |
+| Dark Army / Dark Council of Five / Five Peoples | **Pasukan Kegelapan** / **Dewan Lima Kegelapan** / **Lima Bangsa** | Kekuatan militer, dewan penguasa baru, & lima ras utama Dark Territory |
+| Ubori clan | klan **Ubori** | Klan *goblin* dari Bukit Gergaji asal Oroi |
+| Black Emperor Gang | **"Komplotan Kaisar Hitam"** / Komplotan Kaisar Hitam | Julukan para ksatria untuk komplotan sisa loyalis mantan kaisar |
+| Rath & Ocean Turtle | **Rath** & **Ocean Turtle** | Organisasi pengelola proyek Alicization & kapal riset lepas pantai di dunia nyata |
+| Imperials | penduduk Imperium / penduduk Human Empire | Sebutan bagi manusia penduduk Human Empire |
+| darklanders | penduduk Dark Territory / orang Dark Territory | Sebutan bagi ras manusia penduduk Dark Territory |
+| Wall at the End of the World | **Tembok di Ujung Dunia** / Tembok di Ujung Dunia | Penghalang batas langit/dunia Underworld yang diduga hendak dilampaui Kirito memakai *dragoncraft* |
+| mountain goblins / flatland goblins | *goblin* gunung / *goblin* dataran rendah | Pembagian suku *goblin* di Dark Territory |
+| Ium / white Ium | *Ium* / *Ium* putih | Sebutan dialek kaum *goblin* untuk manusia (khususnya manusia Human Empire) |
+| youth training academy | akademi pelatihan remaja | Lembaga pendidikan dasar bangsawan sebelum masuk Akademi Pedang |
+| Imperial Knights | Ksatria Imperium | Pasukan ksatria milik keempat imperium (dibubarkan seusai Pemberontakan Empat Imperium) |
+| Imperial Guard | Pengawal Imperium | Pasukan pengawal imperium (mis. Pengawal Imperium Centoria Utara) |
+| red knights | ksatria merah | Julukan penduduk Underworld untuk pasukan pemain dunia luar dalam Perang Dunia Lain |
+| automated senate | senat otomatis | Lembaga pengawas pelanggar Indeks Tabu peninggalan Gereja Axiom yang berisi para senator terbekukan |
+| Council of Ten / Council of Five Peoples | Dewan Sepuluh / Dewan Lima Bangsa | Dewan penguasa lama (Sepuluh Penguasa) dan baru di Dark Territory |
+
+## Underworld — Jabatan, Gelar, & Panteon
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Swordsman Delegate | **Perwakilan Pendekar Pedang** / Perwakilan Pendekar Pedang | Jabatan resmi Kirito di Dewan Unifikasi Manusia |
+| Swordswoman Subdelegate | **Wakil Perwakilan Pendekar Pedang** / Wakil Perwakilan | Jabatan resmi Asuna di Dewan Unifikasi Manusia |
+| Integrity Knight / Apprentice Integrity Knight | **Integrity Knight** / **Integrity Knight Magang** | Gelar resmi ksatria Katedral (`Integrity Knight` tetap Inggris sesuai Bahasa Sakral; Ronie & Tiese berstatus magang) |
+| Knight Commander | **Komandan Integrity Knight** / Komandan | Pemimpin Ordo Integrity Knight (Bercouli → Fanatio) |
+| Elite Disciple / Primary Trainee | **Murid Elit** / **Murid Tingkat Dasar** | Peringkat akademi pedang |
+| Pontifex / Prime Senator / Senate | **Pontifeks** / **Senator Utama** / senat | Gelar tertinggi & majelis Gereja Axiom (Administrator & Chudelkin) |
+| Arsenal Master / Stablemaster | **Kepala Gudang Senjata** / **Kepala Kandang** | Jabatan Sadore & Hainag di Katedral |
+| Sacred Artificers Brigade / Brigade Leader | **Brigade Perajin Ilmu Sakral** / **Pemimpin Brigade** | Divisi perajin ilmu sakral pimpinan Ayuha Furia |
+| Ambassador Plenipotentiary | **Duta Besar Berkuasa Penuh** | Gelar diplomatik Sheyta di Obsidia |
+| Supreme Commander of the Dark Army | **Panglima Tertinggi Pasukan Kegelapan** | Gelar Iskahn |
+| Chamberlain | **Kepala Pelayan Istana** | Jabatan resmi Zeppos |
+| Silent Knight / Sheyta the Unarmed | **Ksatria Bisu** / **Sheyta Tanpa Senjata** | Julukan lama & julukan baru Sheyta |
+| Osmanthus Knight / Golden Knight | **Ksatria Osmanthus** / **Ksatria Emas** | Julukan Alice Synthesis Thirty |
+| Green Swordswoman | **Pendekar Pedang Hijau** | Julukan Leafa di Underworld |
+| Goddess of Creation Stacia / Sun Goddess Solus / Earth Goddess Terraria / Lunaria | **Dewi Pencipta**, **Stacia** / **Dewi Surya**, **Solus** / **Dewi Bumi**, **Terraria** / **Dewi Bulan**, **Lunaria** | Tiga Dewi Pencipta Underworld (+ Dewi Bulan Lunaria dalam mitologi) |
+| Vecta, God of Darkness | **Vecta** sang **Dewa Kegelapan** | Dewa Kegelapan dalam kepercayaan penduduk Human Empire |
+| pugilist / dark knight / dark mage | petarung tangan kosong (*pugilist*) / ksatria kegelapan / penyihir kegelapan | Faksi tempur Dark Territory (terjemahkan alami dalam prosa; `*pugilist*` bila merujuk istilah khusus guild) |
+
+## Underworld — Istilah Sistem, Hukum, Peristiwa, Satuan, Flora, & Jurus
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Human Empire Calendar (HEC) / Human Era | **Human Empire Calendar** (HEC) | Bahasa Sakral (tetap Inggris) untuk kalender resmi Human Empire (mis. `Bulan 7 Tahun 372 Human Empire Calendar`, `382 HEC`) |
+| Stacia Window | **Stacia Window** / Stacia Window | Bahasa Sakral (tetap Inggris) untuk jendela status transparan penampil nilai hayat |
+| Life | *life* / "hayat" / hayat | Diperkenalkan berdampingan (`<em>life</em>—"hayat"`), lalu memakai padanan lokal `hayat` untuk nilai daya tahan/umur makhluk & objek |
+| Sacred Arts / Forbidden Arts / Dark Arts | ilmu sakral / ilmu terlarang / ilmu kegelapan | Sistem perintah berbasis *System Call* di Underworld (huruf kecil di tengah kalimat sesuai patokan `vol-09`) |
+| Sacred Tongue / Sacred Language / Sacred Letters | bahasa sakral / huruf sakral | Bahasa Inggris dan aksara sistem yang digunakan untuk mantra, label sistem, & angka pada Stacia Window |
+| Sacred Power / Spatial Sacred Resources | energi sakral / energi sakral ruang | Energi ruang bahan baku ilmu sakral |
+| Taboo Index | **Indeks Tabu** / Indeks Tabu | Kitab hukum larangan absolut bersampul kulit putih terbitan Gereja Axiom |
+| Rulid Village Charter | **Tata Tertib Desa Rulid** / Tata Tertib Desa Rulid | Kitab adat desa setebal 2 cen yang disimpan di kediaman Kepala Desa Rulid |
+| Basic Imperial Law / Basic Human Law | **Undang-Undang Dasar Imperium** (UUD) / **Undang-Undang Dasar Manusia** | Hukum dasar imperium (lama) vs. undang-undang baru Dewan Unifikasi |
+| Calling / Sacred Task | "pekerjaan mulia" / pekerjaan mulia | Profesi/tugas seumur hidup yang dianugerahkan kepada penduduk Human Empire sejak usia 10 tahun |
+| *Bercouli and the Northern White Dragon* | ***Bercouli dan Naga Putih Utara*** | Judul legenda rakyat Desa Rulid tentang Bercouli, Sungai Ruhr, gua es Pegunungan Ujung, dan naga putih |
+| War of the Underworld / Otherworld War | **Perang Underworld** / **Perang Dunia Lain** | Perang besar melawan Pasukan Kegelapan & pemain dunia luar (380 HEC) |
+| Rebellion of the Four Empires | **Pemberontakan Empat Imperium** | Pemberontakan para kaisar pada Februari 381 HEC |
+| Age of Blood and Iron | **Zaman Darah dan Besi** | Era perang purba sebelum berdirinya Gereja Axiom |
+| Four-Empire Unification Tournament | **Turnamen Unifikasi Empat Imperium** | Turnamen pedang akbar antar-imperium |
+| Incarnation / Incarnate Sword / Incarnate Arms | **Inkarnasi** / **Pedang Inkarnasi** / **Senjata Inkarnasi** | Kekuatan kehendak jiwa yang menimpa realitas/sistem Underworld |
+| Perfect Weapon Control | **Seni Pengendalian Senjata Sempurna** | Jurus tertinggi pembebasan Artefak Suci |
+| Enhance Armament | ***Enhance Armament*** | Tahap pertama Seni Pengendalian Senjata Sempurna (perintah Bahasa Sakral cetak miring) |
+| Memory Release (Release Recollection) | **Pelepasan Ingatan** (*Memory Release*) | Tahap kedua Seni Pengendalian Senjata Sempurna (sumber Yen Press memakai `Memory Release`) |
+| Object Control Authority | **Otoritas Kendali Objek** | Nilai batas kendali senjata/objek pada Stacia Window (label bahasa sakral tetap kapital `"OBJECT CONTROL AUTHORITY"`) |
+| Priority Level | **tingkat prioritas** | Tingkat kekokohan/kekuasaan suatu objek/senjata dalam sistem |
+| judicial authority | wewenang hukum | Hak hukum semena-mena kaum bangsawan tinggi atas kaum berderajat lebih rendah |
+| Law of Power | **Hukum Kekuatan** | Prinsip mutlak Dark Territory bahwa yang kuat berkuasa |
+| Peace Pact of the Five Peoples | **Pakta Perdamaian Lima Bangsa** | Perjanjian damai baru antar-ras di Dark Territory |
+| Synthesis Ritual | **Ritual Sintesis** / Ritual Sintesis | Ritual pencucian ingatan Administrator untuk menciptakan Integrity Knight |
+| Seal of the Right Eye / Code 871 | **Segel Mata Kanan** / **Kode 871** | Segel pencegah pelanggaran Indeks Tabu pada mata kanan penduduk Underworld |
+| Moving Object | ***Moving Object*** | Klasifikasi sistem untuk entitas bergerak/hewan liar |
+| Main Visualizer / Cardinal System / The Seed | **Main Visualizer** / **Sistem Cardinal** / **The Seed** | Infrastruktur teknis penyusun Underworld |
+| fluctlight / artificial fluctlights | *fluctlight* / *fluctlight* buatan | Jiwa kuantum manusia / jiwa buatan penghuni Underworld |
+| First Four | Empat Orang Pertama | Empat insinyur awal Rath yang membesarkan generasi pertama *fluctlight* buatan di Underworld |
+| maximum acceleration phase | fase akselerasi maksimum | Kondisi percepatan waktu Underworld hingga lima juta kali lipat waktu dunia nyata |
+| super-account | akun super | Akun tingkat dewa di Underworld (seperti Kaisar Vecta dan Dewi Pencipta Stacia) |
+| Unlimited Landscape Manipulation | **Manipulasi Lanskap Tanpa Batas** | Kemampuan dewi Stacia (Asuna) mengubah bentuk daratan |
+| Body-Spirit Unity & Synchronized Casting | **Penyatuan Raga-Jiwa** & **Pelafalan Serempak** | Teknik tempur & perapalan ilmu sakral tingkat lanjut |
+| Deep Freeze | ***Deep Freeze*** | Ilmu sakral pembeku tidur panjang milik Chudelkin |
+| past-scrying | **penerawangan masa lalu** | Ilmu sakral cermin untuk melihat rekaman kejadian masa lampau di suatu tempat |
+| Incarnate Lock-Picking | **Pembuka Kunci Inkarnasi** | Trik membuka kunci memakai Inkarnasi milik Kirito |
+| Pole Isolation / Element Communing / Seated Meditation | **Isolasi Tiang** / **Komuni Elemen** / **Meditasi Duduk** | Tiga metode latihan Integrity Knight |
+| Aincrad-style / Norkia-style / High-Norkia | **Gaya Aincrad** / **Gaya Norkia** / **Gaya Norkia Tinggi** | Aliran teknik berpedang |
+| Lightning Slash | **Lightning Slash** | Jurus tebasan vertikal Gaya Norkia (padanan *Vertical* Gaya Aincrad) |
+| heat breath | napas api | Semburan api pamungkas milik naga terbang yang menguras nilai hayat secara besar |
+| mel / cen / kilor / milice / lir / kilom / shia / vec | `mel` / `cen` / `kilor` / `milice` / `lir` / `kilom` / `shia` / `vec` | Satuan panjang (≈ m, cm, km, mm), volume (≈ liter), berat (≈ kg), & mata uang Underworld (`shia` Human Empire, `vec` Dark Territory; tegak biasa, JANGAN dikonversi ke metrik) |
+| squamels / squakilors | `melper` / `kilorper` | Singkatan satuan luas Underworld (`mel persegi` / `kilor persegi`) |
+| siral water | air Siral | Minuman air lokal khas Underworld (tegak biasa dengan `S` kapital sesuai patokan `vol-09`) |
+| marigo fruit | buah marigo | Buah berwarna kuning yang biasa dikeringkan sebagai bekal di Desa Rulid |
+| silve tree / silve leaf | pohon silve / daun silve | Pohon jarang di hutan utara Desa Rulid; daunnya beraroma segar menyengat & bersensasi dingin untuk obat memar |
+| snowplum cake | kue prem salju | Kue favorit Kirito dari dapur lantai 10 Katedral Pusat |
+| cofil tea | teh *cofil* | Minuman teh khas Underworld yang biasa diseduh di Akademi Pedang |
+| Obsidia Soup / OBSIDIA SOUP | sup Obsidia / `"OBSIDIA SOUP"` | Sup kental cokelat tua khas gerobak alun-alun Obsidia yang konon terus mendidih selama lebih dari 200 tahun |
+| phibo-tree nuts / phibo nuts | buah pohon *phibo* / buah *phibo* | Buah berongga tembus pandang yang berubah menyerupai botol susu bayi saat dipanaskan |
+| rico onion | bawang *rico* | Sayuran daun bawang unggul khas Wesdarath (asal-usul monster bawang bahan Budding Storm Spear) |
+| snow-white hemp / white hemp paper | rami putih salju / kertas rami putih | Tanaman pegunungan utara bahan kertas tahan lama hasil pengembangan Kirito & Asuna |
+| white-thread grass | rumput benang putih | Bahan kertas murah biasa yang hayatnya habis dalam seminggu |
+| leafy lotus ink | tinta teratai daun | Tinta larut air yang digunakan anak bangsawan rendah pada perkamen kulit domba agar bisa dicuci ulang |
+| Axiom script | aksara Axiom | Aksara resmi bermutu tinggi yang dipakai pada kitab Indeks Tabu |
+| black apples / ice figs | apel hitam / buah ara es | Buah-buahan musim dingin di kebun buah pekarangan Katedral Pusat |
+| zephilia flowers | bunga *zephilia* | Bunga kesayangan yang dahulu ditumbuhkan Kirito di Akademi Pedang Centoria Utara |
+| "By the Light of Solus" | "Dalam Cahaya Solus" | Himne resmi yang dimainkan ribuan lonceng penanda waktu di seluruh Human Empire |
+
+## Underworld — Perintah `System Call` / Ilmu Sakral & Ilmu Kegelapan
+*(Dalam file `translated-id/`, seluruh perintah bahasa sakral yang diucapkan ditulis tetap dalam bahasa Inggris, diapit tanda kutip, dan dibungkus tag `<em>...</em>`.)*
+
+| Perintah (EN) | Format Terjemahan HTML (`translated-id/`) | Catatan |
+| :--- | :--- | :--- |
+| "System Call!" | `"<em>System Call!</em>"` | Perintah pembuka ilmu sakral (`vol-19/ch-01`) |
+| "System Call, Generate Luminous Element." | `"<em>System Call, Generate Luminous Element.</em>"` | Pembentukan elemen cahaya (`vol-19/ch-05`) |
+| "System Call, Generate Thermal Element!" / "System Call! Generate Thermal Element!" | `"<em>System Call, Generate Thermal Element!</em>"` / `"<em>System Call! Generate Thermal Element!</em>"` | Pembentukan elemen panas (`vol-19/ch-06`, `vol-20/ch-09`) |
+| "System Call, Generate Umbra Element." | `"<em>System Call, Generate Umbra Element.</em>"` | Pembentukan elemen kegelapan (`vol-20/ch-06`) |
+| "Form Element, Hollow Sphere Shape!" | `"<em>Form Element, Hollow Sphere Shape!</em>"` | Membentuk elemen menjadi bola berongga (`vol-20/ch-03`) |
+| "Form Element, Mist Shape," | `"<em>Form Element, Mist Shape,</em>"` | Membentuk elemen menjadi kabut (`vol-20/ch-06`) |
+| "Form Element! Arrow Shape!" | `"<em>Form Element! Arrow Shape!</em>"` | Membentuk elemen menjadi panah (`vol-20/ch-09`) |
+| "Discharge." / "Discharge!!" | `"<em>Discharge.</em>"` / `"<em>Discharge!!</em>"` | Pelepasan daya elemen (`vol-19/ch-01`, `ch-06`; `vol-20/ch-06`, `ch-09`) |
+| "Burst!" | `"<em>Burst!</em>"` | Perintah bahasa sakral untuk melepaskan elemen angin pada platform layang Katedral (`vol-20/ch-07`) |
+| Adhere / Enlarge / Sphere Shape / Hollow Sphere Shape / Arrow Shape / Bird Shape / Mist Shape *(dalam narasi)* | perintah `<em>Adhere</em>` / `<em>Enlarge</em>` / `<em>Sphere Shape</em>` / `<em>Hollow Sphere Shape</em>` / `<em>Arrow Shape</em>` / `<em>Bird Shape</em>` / `<em>Mist Shape</em>` | Nama perintah perekat, pembesar, & pembentuk wujud elemen dalam narasi (`vol-20/ch-03`, `ch-06`, `ch-09`) |
+| "Activate!!" | `"<em>Activate!!</em>"` | Perintah bahasa sakral penutup komando Kaisar Cruiga untuk mengaktifkan *minion* tipe fusi (`vol-20/ch-09`) |
+| "Enhance Armament!" | `"<em>Enhance Armament!</em>"` | Perintah aktivasi tahap pertama Seni Pengendalian Senjata Sempurna (`vol-20/ch-09`) |
+| "Connect All Circuits! Open Gate!" | `"<em>Connect All Circuits! Open Gate!</em>"` | Perintah ilmu kegelapan milik Kaisar Cruiga (`vol-20/ch-09`) |
