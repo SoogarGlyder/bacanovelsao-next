@@ -22,6 +22,7 @@ const ALLOWED_TAGS = Array.from(
     'em',
     'a',
     'p',
+    'bdi',
   ])
 );
 
@@ -43,6 +44,7 @@ const ALLOWED_ATTRIBUTES = {
   strong: ['class', 'style'],
   i: ['class', 'style'],
   em: ['class', 'style'],
+  bdi: ['class', 'style', 'dir'],
 };
 
 const SANITIZE_OPTIONS = {
@@ -50,6 +52,18 @@ const SANITIZE_OPTIONS = {
   allowedAttributes: ALLOWED_ATTRIBUTES,
   allowedSchemes: ['http', 'https', 'data', 'mailto'],
 };
+
+/**
+ * Isolate Hebrew/RTL glyphs (such as "א" in Unital Ring) inside <bdi> tags
+ * so adjacent Latin punctuation does not flip direction in browsers.
+ */
+function isolateRtlGlyphs(html) {
+  return html.replace(
+    /(<bdi\b[^>]*>[\s\S]*?<\/bdi>|<[^>]+>)|([\u0590-\u05FF]+)/g,
+    (match, existingTag, hebrew) =>
+      existingTag ? existingTag : `<bdi class="ur-glyph">${hebrew}</bdi>`
+  );
+}
 
 /**
  * Sanitize raw HTML content from MongoDB while keeping 100% compatibility with
@@ -62,7 +76,9 @@ export function sanitizeContent(rawHtml, { convertNewlines = true } = {}) {
     ? rawHtml.toString().replace(/\r?\n/g, '<div style="height: 0.75em;"></div>')
     : rawHtml.toString();
 
-  return sanitizeHtml(prepared, SANITIZE_OPTIONS);
+  const withIsolatedBidi = isolateRtlGlyphs(prepared);
+
+  return sanitizeHtml(withIsolatedBidi, SANITIZE_OPTIONS);
 }
 
 /**

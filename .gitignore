@@ -47,3 +47,6 @@ src/middleware.backup
 moon-cradle.html
 support.html
 unital-ring.html
+
+# cloudinary migration map (local state)
+scripts/.cloudinary-migration-map.json

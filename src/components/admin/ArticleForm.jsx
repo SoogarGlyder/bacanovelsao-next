@@ -1,9 +1,21 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import RichContentRenderer from '@/components/RichContentRenderer';
+import CloudinaryUploadButton from '@/components/admin/CloudinaryUploadButton';
 import { sanitizeContent } from '@/lib/sanitizeContent';
 import { slugify } from '@/utils/slugify';
+
+const IMAGE_CENTER_SNIPPET =
+  '<div class="chapter-image-center"><img src="https://res.cloudinary.com/URL-GAMBAR.webp" alt="Ilustrasi Artikel" /></div>';
+
+function escapeHtmlAttr(value) {
+  return String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
 
 function createInitialArticleState() {
   return {
@@ -37,7 +49,11 @@ export default function ArticleForm({
   const [message, setMessage] = useState(null);
   const [editorTab, setEditorTab] = useState('edit');
   const [isSlugManual, setIsSlugManual] = useState(false);
+  const [uploadError, setUploadError] = useState(null);
+  const [uploadNotice, setUploadNotice] = useState(null);
 
+  const contentTextareaRef = useRef(null);
+  const selectionRef = useRef(null);
   const isEditing = !!articleToEdit;
 
   useEffect(() => {
@@ -87,6 +103,57 @@ export default function ArticleForm({
     } else {
       setFormData((prev) => ({ ...prev, [name]: value }));
     }
+  };
+
+  const captureCursorPosition = () => {
+    const textarea = contentTextareaRef.current;
+    if (textarea && typeof textarea.selectionStart === 'number') {
+      selectionRef.current = {
+        start: textarea.selectionStart,
+        end: textarea.selectionEnd,
+      };
+    }
+  };
+
+  const insertArticleSnippet = (snippet, savedSelection = null) => {
+    const textarea = contentTextareaRef.current;
+    const current = formData.content || '';
+    const selection =
+      savedSelection ||
+      (textarea && typeof textarea.selectionStart === 'number'
+        ? { start: textarea.selectionStart, end: textarea.selectionEnd }
+        : selectionRef.current);
+
+    if (selection && typeof selection.start === 'number') {
+      const start = Math.min(selection.start, current.length);
+      const end = Math.min(selection.end ?? start, current.length);
+      const before = current.slice(0, start);
+      const after = current.slice(end);
+      const needsLeadingNewline = before.length > 0 && !before.endsWith('\n');
+      const needsTrailingNewline = after.length > 0 && !after.startsWith('\n');
+      const inserted = `${needsLeadingNewline ? '\n' : ''}${snippet}${
+        needsTrailingNewline ? '\n' : ''
+      }`;
+      const nextValue = `${before}${inserted}${after}`;
+      const cursorPos = start + inserted.length;
+
+      selectionRef.current = { start: cursorPos, end: cursorPos };
+      setFormData((prev) => ({ ...prev, content: nextValue }));
+
+      requestAnimationFrame(() => {
+        if (textarea) {
+          textarea.focus();
+          textarea.setSelectionRange(cursorPos, cursorPos);
+        }
+      });
+      return;
+    }
+
+    const prefix = current.length > 0 && !current.endsWith('\n') ? '\n' : '';
+    setFormData((prev) => ({
+      ...prev,
+      content: `${current}${prefix}${snippet}\n`,
+    }));
   };
 
   // Mencegah form ke-submit otomatis kalau kepencet 'Enter' di input teks
@@ -223,22 +290,39 @@ export default function ArticleForm({
           </div>
         </div>
 
-        <label htmlFor="article-image">URL Gambar (Copy dari Postimages)</label>
-        <input
-          id="article-image"
-          type="text"
-          name="image"
-          value={formData.image}
-          onChange={handleChange}
-          placeholder="https://i.postimg.cc/..../gambar.jpg"
-        />
+        <label htmlFor="article-image">URL Gambar Cover (Cloudinary / URL Eksternal)</label>
+        <div className={styles.inputWithAction}>
+          <input
+            id="article-image"
+            type="text"
+            name="image"
+            value={formData.image}
+            onChange={handleChange}
+            placeholder="https://res.cloudinary.com/..."
+          />
+          <CloudinaryUploadButton
+            category="articles"
+            label="Upload Cover"
+            className={styles.uploadBtn}
+            onUploaded={(uploaded) => {
+              setFormData((prev) => ({ ...prev, image: uploaded.url }));
+              setUploadError(null);
+              setUploadNotice('Cover artikel berhasil diunggah ke Cloudinary.');
+            }}
+            onError={(msg) => {
+              setUploadNotice(null);
+              setUploadError(msg);
+            }}
+          />
+        </div>
+        {uploadError && <div className={styles.uploadErrorInline}>{uploadError}</div>}
+        {uploadNotice && <div className={styles.uploadNoticeInline}>{uploadNotice}</div>}
         {formData.image && (
-          <div style={{ margin: '8px 0 12px' }}>
+          <div className={styles.coverPreview}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={formData.image}
               alt="Preview Cover Artikel"
-              style={{ maxHeight: '100px', maxWidth: '100%', borderRadius: '6px' }}
             />
           </div>
         )}
@@ -295,16 +379,50 @@ export default function ArticleForm({
 
           {editorTab === 'edit' ? (
             <>
+              <div className={styles.snippetBar}>
+                <span className={styles.snippetLabel}>Sisip di kursor:</span>
+                <CloudinaryUploadButton
+                  category="articles"
+                  label="+ Upload Gambar (Cloudinary)"
+                  className={styles.snippetBtnPrimary}
+                  onBeforeSelect={captureCursorPosition}
+                  onUploaded={(uploaded) => {
+                    const altText = escapeHtmlAttr(formData.title || 'Ilustrasi Artikel');
+                    insertArticleSnippet(
+                      `<div class="chapter-image-center"><img src="${uploaded.url}" alt="${altText}" /></div>`,
+                      selectionRef.current
+                    );
+                    setUploadError(null);
+                    setUploadNotice('Gambar artikel berhasil diunggah & disisipkan di posisi kursor.');
+                  }}
+                  onError={(msg) => {
+                    setUploadNotice(null);
+                    setUploadError(msg);
+                  }}
+                />
+                <button
+                  type="button"
+                  className={styles.snippetBtn}
+                  onClick={() => insertArticleSnippet(IMAGE_CENTER_SNIPPET)}
+                >
+                  + Gambar Manual
+                </button>
+              </div>
               <small className={styles.fieldHint} style={{ marginTop: 0 }}>
                 Tips: Gunakan class <code>math-inline</code> / <code>math-block</code> dengan atribut <code>data-math</code> untuk rumus KaTeX.
               </small>
               <textarea
+                ref={contentTextareaRef}
                 id="article-content"
                 name="content"
                 rows={16}
                 required
                 value={formData.content}
                 onChange={handleChange}
+                onSelect={captureCursorPosition}
+                onClick={captureCursorPosition}
+                onKeyUp={captureCursorPosition}
+                onBlur={captureCursorPosition}
                 className={styles.htmlTextarea}
                 spellCheck="false"
                 data-gramm="false"
@@ -368,14 +486,30 @@ export default function ArticleForm({
           <label htmlFor="article-aff-img" style={{ fontSize: '0.88rem' }}>
             URL Gambar Produk
           </label>
-          <input
-            id="article-aff-img"
-            name="affiliate_image"
-            type="text"
-            value={formData.affiliate_image}
-            onChange={handleChange}
-            placeholder="URL gambar produk..."
-          />
+          <div className={styles.inputWithAction}>
+            <input
+              id="article-aff-img"
+              name="affiliate_image"
+              type="text"
+              value={formData.affiliate_image}
+              onChange={handleChange}
+              placeholder="URL gambar produk..."
+            />
+            <CloudinaryUploadButton
+              category="affiliates"
+              label="Upload Gambar"
+              className={styles.uploadBtn}
+              onUploaded={(uploaded) => {
+                setFormData((prev) => ({ ...prev, affiliate_image: uploaded.url }));
+                setUploadError(null);
+                setUploadNotice('Gambar afiliasi berhasil diunggah ke Cloudinary.');
+              }}
+              onError={(msg) => {
+                setUploadNotice(null);
+                setUploadError(msg);
+              }}
+            />
+          </div>
         </div>
 
         <div className={styles.formActions}>

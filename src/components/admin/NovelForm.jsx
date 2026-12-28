@@ -1,10 +1,22 @@
 'use client';
 
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import RichContentRenderer from '@/components/RichContentRenderer';
+import CloudinaryUploadButton from '@/components/admin/CloudinaryUploadButton';
 import { sanitizeContent } from '@/lib/sanitizeContent';
 import { NOVEL_SERIES, DEFAULT_SERIE_ID } from '@/constants/series';
 import { slugify } from '@/utils/slugify';
+
+const IMAGE_CENTER_SNIPPET =
+  '<div class="chapter-image-center"><img src="https://res.cloudinary.com/URL-GAMBAR.webp" alt="Ilustrasi Novel" /></div>';
+
+function escapeHtmlAttr(value) {
+  return String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
 
 const initialFormState = {
   title: '',
@@ -24,7 +36,11 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
   const [success, setSuccess] = useState(null);
   const [editorTab, setEditorTab] = useState('edit');
   const [isSlugManual, setIsSlugManual] = useState(false);
+  const [uploadError, setUploadError] = useState(null);
+  const [uploadNotice, setUploadNotice] = useState(null);
 
+  const synopsisRef = useRef(null);
+  const selectionRef = useRef(null);
   const isEditing = !!novelToEdit;
 
   useEffect(() => {
@@ -75,6 +91,57 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
     }
 
     setFormData((prev) => ({ ...prev, [name]: value }));
+  };
+
+  const captureCursorPosition = () => {
+    const textarea = synopsisRef.current;
+    if (textarea && typeof textarea.selectionStart === 'number') {
+      selectionRef.current = {
+        start: textarea.selectionStart,
+        end: textarea.selectionEnd,
+      };
+    }
+  };
+
+  const insertSynopsisSnippet = (snippet, savedSelection = null) => {
+    const textarea = synopsisRef.current;
+    const current = formData.synopsis || '';
+    const selection =
+      savedSelection ||
+      (textarea && typeof textarea.selectionStart === 'number'
+        ? { start: textarea.selectionStart, end: textarea.selectionEnd }
+        : selectionRef.current);
+
+    if (selection && typeof selection.start === 'number') {
+      const start = Math.min(selection.start, current.length);
+      const end = Math.min(selection.end ?? start, current.length);
+      const before = current.slice(0, start);
+      const after = current.slice(end);
+      const needsLeadingNewline = before.length > 0 && !before.endsWith('\n');
+      const needsTrailingNewline = after.length > 0 && !after.startsWith('\n');
+      const inserted = `${needsLeadingNewline ? '\n' : ''}${snippet}${
+        needsTrailingNewline ? '\n' : ''
+      }`;
+      const nextValue = `${before}${inserted}${after}`;
+      const cursorPos = start + inserted.length;
+
+      selectionRef.current = { start: cursorPos, end: cursorPos };
+      setFormData((prev) => ({ ...prev, synopsis: nextValue }));
+
+      requestAnimationFrame(() => {
+        if (textarea) {
+          textarea.focus();
+          textarea.setSelectionRange(cursorPos, cursorPos);
+        }
+      });
+      return;
+    }
+
+    const prefix = current.length > 0 && !current.endsWith('\n') ? '\n' : '';
+    setFormData((prev) => ({
+      ...prev,
+      synopsis: `${current}${prefix}${snippet}\n`,
+    }));
   };
 
   const handleCancel = () => {
@@ -186,15 +253,39 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
         </div>
       </div>
 
-      <label htmlFor="cover_image">URL Cover Image</label>
-      <input
-        id="cover_image"
-        name="cover_image"
-        type="text"
-        value={formData.cover_image}
-        onChange={handleChange}
-        placeholder="https://..."
-      />
+      <label htmlFor="cover_image">URL Cover Image (Cloudinary / URL Eksternal)</label>
+      <div className={styles.inputWithAction}>
+        <input
+          id="cover_image"
+          name="cover_image"
+          type="text"
+          value={formData.cover_image}
+          onChange={handleChange}
+          placeholder="https://res.cloudinary.com/..."
+        />
+        <CloudinaryUploadButton
+          category="covers"
+          label="Upload Cover"
+          className={styles.uploadBtn}
+          onUploaded={(uploaded) => {
+            setFormData((prev) => ({ ...prev, cover_image: uploaded.url }));
+            setUploadError(null);
+            setUploadNotice('Cover novel berhasil diunggah ke Cloudinary.');
+          }}
+          onError={(msg) => {
+            setUploadNotice(null);
+            setUploadError(msg);
+          }}
+        />
+      </div>
+      {uploadError && <div className={styles.uploadErrorInline}>{uploadError}</div>}
+      {uploadNotice && <div className={styles.uploadNoticeInline}>{uploadNotice}</div>}
+      {formData.cover_image && (
+        <div className={styles.coverPreview}>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={formData.cover_image} alt="Preview Cover Novel" />
+        </div>
+      )}
 
       <div className={styles.editorBlock}>
         <div className={styles.editorHeader}>
@@ -226,19 +317,55 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
         </div>
 
         {editorTab === 'edit' ? (
-          <textarea
-            id="synopsis"
-            name="synopsis"
-            value={formData.synopsis}
-            onChange={handleChange}
-            rows={7}
-            className={styles.htmlTextarea}
-            placeholder="Tulis sinopsis novel (HTML diperbolehkan)..."
-            spellCheck="false"
-            data-gramm="false"
-            data-gramm_editor="false"
-            data-enable-grammarly="false"
-          />
+          <>
+            <div className={styles.snippetBar}>
+              <span className={styles.snippetLabel}>Sisip di kursor:</span>
+              <CloudinaryUploadButton
+                category="covers"
+                label="+ Upload Gambar (Cloudinary)"
+                className={styles.snippetBtnPrimary}
+                onBeforeSelect={captureCursorPosition}
+                onUploaded={(uploaded) => {
+                  const altText = escapeHtmlAttr(formData.title || 'Ilustrasi Novel');
+                  insertSynopsisSnippet(
+                    `<div class="chapter-image-center"><img src="${uploaded.url}" alt="${altText}" /></div>`,
+                    selectionRef.current
+                  );
+                  setUploadError(null);
+                  setUploadNotice('Gambar sinopsis berhasil diunggah & disisipkan.');
+                }}
+                onError={(msg) => {
+                  setUploadNotice(null);
+                  setUploadError(msg);
+                }}
+              />
+              <button
+                type="button"
+                className={styles.snippetBtn}
+                onClick={() => insertSynopsisSnippet(IMAGE_CENTER_SNIPPET)}
+              >
+                + Gambar Manual
+              </button>
+            </div>
+            <textarea
+              ref={synopsisRef}
+              id="synopsis"
+              name="synopsis"
+              value={formData.synopsis}
+              onChange={handleChange}
+              onSelect={captureCursorPosition}
+              onClick={captureCursorPosition}
+              onKeyUp={captureCursorPosition}
+              onBlur={captureCursorPosition}
+              rows={7}
+              className={styles.htmlTextarea}
+              placeholder="Tulis sinopsis novel (HTML diperbolehkan)..."
+              spellCheck="false"
+              data-gramm="false"
+              data-gramm_editor="false"
+              data-enable-grammarly="false"
+            />
+          </>
         ) : (
           <div className={styles.previewBox}>
             <div className={styles.previewNotice}>
@@ -294,14 +421,30 @@ function NovelForm({ novelToEdit, onSaveSuccess, onCancelEdit, styles }) {
         <label htmlFor="affiliate_image" style={{ fontSize: '0.88rem' }}>
           URL Gambar Produk
         </label>
-        <input
-          id="affiliate_image"
-          name="affiliate_image"
-          type="text"
-          value={formData.affiliate_image}
-          onChange={handleChange}
-          placeholder="URL gambar produk..."
-        />
+        <div className={styles.inputWithAction}>
+          <input
+            id="affiliate_image"
+            name="affiliate_image"
+            type="text"
+            value={formData.affiliate_image}
+            onChange={handleChange}
+            placeholder="URL gambar produk..."
+          />
+          <CloudinaryUploadButton
+            category="affiliates"
+            label="Upload Gambar"
+            className={styles.uploadBtn}
+            onUploaded={(uploaded) => {
+              setFormData((prev) => ({ ...prev, affiliate_image: uploaded.url }));
+              setUploadError(null);
+              setUploadNotice('Gambar afiliasi berhasil diunggah ke Cloudinary.');
+            }}
+            onError={(msg) => {
+              setUploadNotice(null);
+              setUploadError(msg);
+            }}
+          />
+        </div>
       </div>
 
       <div className={styles.formActions}>

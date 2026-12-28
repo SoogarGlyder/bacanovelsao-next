@@ -7,12 +7,12 @@
 | :--- | :--- | :--- | :--- |
 | Kirito | Kirito | Aku / Kau | Narator (level 23 per akhir lantai tujuh, berubah menjadi **Civis Nocte** / Warga Malam setelah membiarkan Nirrnir meminum darahnya—penglihatan malam & *proficiency* beberapa *skill* meningkat tajam serta dapat menghunus Doleful Nocturne tanpa penalti EXP dan menembakkan bilah cahaya merah jarak >10 m bila diayunkan dua tangan, namun lemah terhadap sinar matahari & perak termasuk koin 100 Cor; berhasil mengerahkan *kelpie* bos **Mor / Morvarc'h** lewat tatapan kuasa Pengerahan & bertemu kembali dengan Klein di Frieven lantai delapan; 5 *skill slot* penuh: One-Handed Sword, Martial Arts + **Empty Wheel** & **Relax Equipment Conditions**, Search, Hiding, serta **Meditation** *proficiency* 500 + *mod* pasif **Awakening**); santai tapi analitis, canggung bersosialisasi; perlengkapan per akhir vol. 9: Doleful Nocturne (Sword of Volupta), Sword of Eventide +3 (+7 AGI, +2 *Accuracy*, +1 *Durability*), Coat of Midnight +6, Fortified Breastplate +4, Skintight Shirt +2, Trousers of Shadowthread +5, Spiked Short Boots +3, Ring of Brawn, & Sigil of Lyusula; menyimpan Flag of Valor, 30 botol ramuan darah naga (sisa olahan Fire Dragon Blood), botol **Droplets of Villi**, & `"NAMNEPENTH'S POISON JAR (0)"` |
 | Kazuto Kirigaya | Kirigaya Kazuto | — | Nama asli Kirito (urutan Jepang) |
-| Suguha | Suguha | — | Adik sepupu/angkat Kirito di dunia nyata (lahir 19 April 2009) |
+| Suguha / Suguha Kirigaya | Suguha / Kirigaya Suguha | Aku / Kak / Kakak (ke Kazuto); Aku / Kau | Adik sepupu/angkat Kirito di dunia nyata (lahir 19 April 2009), atlet kendo; hangat, ekspresif, menyapa Kazuto `"Kak"`/`"Kakak"` (dan kadang keceplosan di dalam gim); dipanggil `"Sugu"` oleh Kazuto |
 | Klein | Klein | Aku / Kau | Pendekar pedang lengkung berbandana dan berjanggut pendek rapi; ramah, ekspresif, santai, sering bercanda & panikan; kembali bertemu Kirito secara tak terduga di kedai biji ek Frieven (lantai delapan) bersama Argo pada akhir `prog-vol-09` |
 | Akihiko Kayaba | Kayaba Akihiko | Aku / Kalian | Formal, tenang, dingin, monoton ("para pemain sekalian"); `<strong>` hanya saat perkenalan dramatis |
-| Argo / Argo the Rat | Argo / Argo si Tikus | Aku / Kau | Pialang Informasi (*Information Broker*), dijuluki "si Tikus", lincah, ceplas-ceplos, licik namun peduli, bermuka kumis tikus (memanggil Kirito "Bocah" / "Ki-boy", Asuna "A-chan", Liten "Li-chan", Kio "Kiocchi", Kizmel "Kizucchi", dan dirinya "Kakak") |
+| Argo / Argo the Rat | Argo / Argo si Tikus | Aku / Kau | Pialang Informasi (*Information Broker*), dijuluki "si Tikus", lincah, ceplas-ceplos, licik namun peduli, bermuka kumis tikus (memanggil Kirito "Bocah" / "Ki-boy", Asuna "A-chan", Liten "Li-chan", Kio "Kiocchi", Kizmel "Kizucchi", dan dirinya "Kakak"); di `vol-21` pindah ke Sekolah Penyintas SAO (petakan `"Kiri-boy"` / `"Big Sis"` Yen Press ke `"Ki-boy"` / `"Bocah"` & `"Kakak"`) |
 | Asuna / Asuna Yuuki | Asuna / Yuuki Asuna | Aku / Kau | Pendekar *rapier* level 22 (5 *skill slot*: Rapier, Light Metal Armor, Tailoring, Sprint, & **Two-Handed Lance**, ditambah **Meditation** via Crystal Bottle of Kales'Oh); perlengkapan per akhir lantai tujuh: Chivalric Rapier +7, Woven Hooded Cape +2, Thinly Made Breastplate +6, Fencer's Tunic +4, Pleated Leather Skirt +4, Prancing Boots +3, Earrings of Ripples, Ring of Candlelight, & Sigil of Lyusula; telah menggunakan **kristal penyembuh** dari Dataran Verdia pada Kirito saat melawan Aghyellr & kini menyimpan hampir 10 guci Fire Dragon Blood; awal SAO dingin & lelah, mulai lantai dua makin terbuka, tajam/logis, lugas, dan sesekali menyindir Kirito; urutan Jepang Yuuki Asuna |
-| Kouichirou | Kouichirou | — | Kakak laki-laki Asuna, pembeli asli NerveGear dan SAO |
+| Kouichirou / Kouichirou Yuuki | Kouichirou / Yuuki Kouichirou | — | Kakak laki-laki Asuna, pembeli asli NerveGear dan SAO; memasang jalur internet mandiri di rumah yang dipinjam Asuna di `vol-21` |
 | Coper | Coper | Aku / Kau | Mantan *beta tester*, mencoba melakukan *MPK* terhadap Kirito di Hutan Horunka dan tewas |
 | Bron | Bron | Aku / Kau | Pemain pengguna Flail berambut acak-acakan, pemimpin *party* 4 orang di Horunka, diduga mantan *beta tester* |
 | Korpis | Korpis | — | Rekan *party* Bron, *main tank* bertubuh besar berbalut zirah sisik penuh |
@@ -85,7 +85,7 @@
 | Keita | Keita | Aku / Kau (awal: Kami / Anda) | Ketua guild Moonlit Black Cats (pengguna tongkat dua tangan, teman satu klub komputer SMP di dunia nyata); ramah, idealis; bunuh diri melompat dari tepi Aincrad setelah seluruh anggotanya tewas di ruang perangkap |
 | Tetsuo | Tetsuo | Aku / Kita | Anggota Moonlit Black Cats pengguna gada dan perisai (satu-satunya penyerang depan sebelum Kirito bergabung); tewas di ruang perangkap antikristal |
 | Sachi | Sachi | Aku / Kau (awal: Aku / Anda) | Satu-satunya anggota perempuan Moonlit Black Cats berambut hitam sebahu (pengguna tombak panjang dua tangan); pendiam, penakut, amat takut mati; gugur di ruang perangkap antikristal |
-| Silica | Silica | Aku / Kau (Kak Kirito) | Narator `prog-audio-drama/silica-edition`; gadis pengguna belati yang memenangkan NerveGear dari undian *online* dan sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal; di `vol-02` kini berusia 13 tahun (level 44), ayahnya seorang reporter di dunia nyata, dijuluki "Dragon Master Silica", dikenal sebagai *beast tamer* langka yang menjinakkan Pina (Feathered Little Dragon) di lantai 8 dekat Frieven; menyapa Kirito `"Kak Kirito"` & menerima perlengkapan langka Silverthread Armor serta Ebon Dagger |
+| Silica / Keiko Ayano | Silica / Ayano Keiko | Aku / Kau (Kak Kirito) | Nama asli Ayano Keiko (urutan Jepang; kakeknya tinggal di Saga); narator `prog-audio-drama/silica-edition`; gadis pengguna belati yang memenangkan NerveGear dari undian *online* dan sempat mengalami perundungan di sekolah dunia nyata sebelum menemukan peti harta karun berisi koin perak dan belati bersarung merah di ruang bawah tanah Kota Awal; di `vol-02` berusia 13 tahun (level 44), ayahnya reporter, dijuluki "Dragon Master Silica", *beast tamer* langka pemilik Pina; di ALO/UR bermain sebagai *cait sith* pengguna belati *Ancient* **Issreidr**; menyapa Kirito `"Kak Kirito"` |
 | Pina | Pina | — | Kucing berbulu abu-abu peliharaan Silica di dunia nyata (sekaligus nama sementara yang diberikan Silica kepada kucing abu-abu yang dikejarnya di Kota Awal); di Aincrad (`vol-02`) menjadi nama *familiar spirit* bersayap biru muda pucat teman satu-satunya Silica yang sempat mengorbankan diri melindunginya hingga menyisakan sehelai bulu |
 | Lisbeth / Shinozaki Rika | Lisbeth / Shinozaki Rika | Aku / Kau | Narator `prog-audio-drama/lisbeth-edition`; gadis pengguna gada yang sempat terpuruk tiga minggu setelah SAO dimulai sebelum tergerak kembali oleh tekad Asuna di tengah hujan; urutan nama Jepang Shinozaki Rika |
 | Mito / Misumi Tozawa | Mito / Tozawa Misumi | Aku / Kau | Teman sekelas Asuna di Akademi Putri Aeterna, mantan *beta tester* pengguna sabit besar yang mengajarkan dasar bertarung SAO kepada Asuna sebelum terpisah akibat insiden Little Nepenthe berbuah di Hutan Horunka; urutan nama Jepang Tozawa Misumi |
@@ -98,7 +98,7 @@
 | Godfree | Godfree | — | Pengurus guild Knights of the Blood sekaligus pemimpin Tim A tim utama; pengguna pedang dua tangan |
 | Uzala | Uzala | — | Pengurus guild Knights of the Blood sekaligus pemimpin Tim C tim utama yang baru dibentuk saat markas pindah ke Nolfret; pengguna *glaive* |
 | Daizen | Daizen | — | Pengurus guild Knights of the Blood berwatak periang yang mengelola seluruh sumber daya guild seorang diri sehingga jarang bertarung di garis terdepan |
-| Professor Shigemura Tetsuhiro / Professor Shigemura | Profesor Shigemura Tetsuhiro / Profesor Shigemura | — | Nama lengkap ayah kandung Shigemura Yuuna (urutan Jepang) sekaligus profesor pembimbing Kayaba Akihiko semasa kuliah; peneliti elektrofisiologi & teknologi *Brain-Machine Interface* yang membantu memperoleh dua paket SAO bagi Eiji dan Yuuna, serta pencipta perangkat **Augma** dan AI **YUNA** yang merancang "rencana" mengumpulkan serpihan ingatan para penyintas SAO demi membangkitkan kembali Yuuna; berwatak tegas dan hanya mengizinkan Yuuna mempelajari musik klasik |
+| Professor Shigemura Tetsuhiro / Professor Shigemura | Profesor Shigemura Tetsuhiro / Profesor Shigemura | — | Nama lengkap ayah kandung Shigemura Yuuna (urutan Jepang; **perhatian:** Yen Press `vol-21` keliru menulis `"Professor Tamotsu Shigemura"` — tetap petakan ke `Profesor Shigemura Tetsuhiro`) sekaligus profesor pembimbing Kayaba Akihiko semasa kuliah; peneliti elektrofisiologi & teknologi *Brain-Machine Interface* yang membantu memperoleh dua paket SAO bagi Eiji dan Yuuna, serta pencipta perangkat **Augma** dan AI **YUNA** yang merancang "rencana" mengumpulkan serpihan ingatan para penyintas SAO demi membangkitkan kembali Yuuna; berwatak tegas dan hanya mengizinkan Yuuna mempelajari musik klasik |
 | YUNA | **YUNA** / YUNA | Aku / Kau | AI idola AR sekaligus *data crawler* ciptaan Profesor Shigemura Tetsuhiro yang wujudnya direproduksi menyerupai Shigemura Yuuna (bergaun hitam-ungu futuristik, rambut putih lurus amat panjang, *tights* hitam, mata merah); mendekap botol kaca virtual berisi serpihan ingatan para penyintas SAO dalam rupa permen berkilau |
 | Rosalia | Rosalia | Aku / Kau | Pemain perempuan berambut merah keriting berlebihan pengguna tombak dari bekas *party* Silica sekaligus ketua guild jingga **Titan's Hand** (berkursor hijau sebagai pemancing mangsa); bersikap sinis, merendahkan, gemar menyindir, & dalang penyerangan Silver Flags sebelum dilempar Kirito ke koridor menuju penjara Istana Besi Hitam |
 
@@ -880,7 +880,7 @@
 | Nama (EN) | Nama (ID) | Sapaan | Catatan Karakter |
 | :--- | :--- | :--- | :--- |
 | Eugeo | Eugeo | Aku / Kau (Kirito, Alice) | Penebang Gigas Cedar generasi ketujuh di Desa Rulid (putra ketiga petani Orick, suara kalbu di trio masa kecil); kelak Murid Elit Akademi Pedang & pemilik awal Blue Rose Sword yang gugur melawan Administrator |
-| Alice / Alice Zuberg / Alice Synthesis Thirty | Alice / Alice Zuberg / Alice Synthesis Thirty | Aku / Kau (Eugeo, Kirito) | Putri Kepala Desa Rulid & pelajar ilmu sakral bimbingan Suster Azalia (teladan di luar namun diam-diam provokator kenakalan trio); kelak Integrity Knight ke-30 (*Ksatria Osmanthus* / *Ksatria Emas*) yang meninggalkan Underworld menuju dunia nyata seusai Perang Underworld |
+| Alice / Alice Zuberg / Alice Synthesis Thirty / A.L.I.C.E. | Alice / Alice Zuberg / Alice Synthesis Thirty / A.L.I.C.E. | Aku / Kau | Putri Kepala Desa Rulid & pelajar ilmu sakral bimbingan Suster Azalia; kelak Integrity Knight ke-30 (*Ksatria Osmanthus* / *Ksatria Emas*) yang meninggalkan Underworld menuju dunia nyata memakai tubuh mekanis buatan Higa (diperkenalkan ke publik sebagai **A.L.I.C.E.**); di ALO bermain sebagai *cait sith* (berzirah emas demi mengejar kelas *dragoon*) tanpa kehilangan sikap formal-ksatria yang tegas, sedikit lebih luwes & gemar menyindir halus Kirito |
 | Garitta / Grandpa Garitta | Kek Garitta | — | Mantan penebang Gigas Cedar generasi keenam di Desa Rulid sekaligus guru kapak Eugeo |
 | Sister Azalia | Suster Azalia | — | Biarawati gereja Desa Rulid yang memberikan pendidikan khusus ilmu sakral kepada Alice Zuberg |
 | Orick | Orick | — | Ayah Eugeo, petani gandum turun-temurun di lahan budidaya selatan Desa Rulid |
@@ -930,11 +930,11 @@
 | Oroi | Oroi | Aku / Kau | Pemuda *goblin* dari klan Ubori (Bukit Gergaji) yang dituduh membunuh Yazen di Centoria Selatan; polos, ketakutan, jujur |
 | Hagashi & Kosogi | Hagashi & Kosogi | — | Dua generasi kepala klan *goblin* yang gugur dalam Perang Underworld |
 | Gaihol & Gude | Gaihol & Gude | Saya / Panglima / Duta Besar | Dua pengawal di Istana Obsidia yang menjaga kamar bayi Leazetta |
-| Leafa | Leafa | — | Avatar Suguha di dunia VR (*Pendekar Pedang Hijau* yang turun ke Underworld saat perang; namanya menginspirasi nama Leazetta) |
-| Sinon | Sinon | — | Rekan dekat Kirito & Asuna di dunia nyata/VR (identitas dewi pemanah Solus saat perang) |
-| Yui | Yui | — | AI pemandu/putri virtual Kirito dan Asuna dari SAO |
-| Seijirou Kikuoka | Kikuoka Seijirou | — | Pejabat utama Rath di Ocean Turtle (urutan nama Jepang) |
-| Takeru Higa | Higa Takeru | — | Insinyur utama Rath pengembang Underworld (urutan nama Jepang) |
+| Leafa | Leafa | Aku / Kau (Kirito); Aku / Kakak (saat keceplosan) | Avatar Suguha di ALO/UR (pendekar sihir *sylph* berjuluk **Speedaholic**, bersenjata katana panjang *bastard sword* **Lysavindr**; *Pendekar Pedang Hijau* saat Perang Dunia Lain yang namanya menginspirasi nama Leazetta); hangat, ekspresif, memanggil `"Kirito"` di dalam gim namun kadang keceplosan `"Kakak"` |
+| Sinon / Shino Asada | Sinon / Asada Shino | Aku / Kau | Rekan dekat Kirito & Asuna di dunia nyata/VR (nama asli Asada Shino, urutan Jepang; akun utamanya di GGO ikut terkonversi ke UR; identitas dewi pemanah Solus saat perang); tenang, dewasa, tajam tanpa partikel ceria berlebihan |
+| Yui | Yui | Aku / Papa / Mama; Aku / Kau | AI pemandu/putri virtual Kirito dan Asuna dari SAO (sebelumnya *navigation pixie* di ALO, lalu kehilangan hak akses sistem & berubah menjadi avatar pemain manusia ber-HP di *Unital Ring*, mampu mendekode bahasa `א` suku Bashin); sopan, ceria, namun kadang mengomeli layaknya kakak perempuan |
+| Seijirou Kikuoka / Chrysheight | Kikuoka Seijirou / Chrysheight | Aku / Kau | Pejabat utama Rath di Ocean Turtle & Letnan Kolonel Pasukan Bela Diri Darat (menyamarkan diri di Divisi Virtual Kementerian Dalam Negeri & Komunikasi; avatar *undine* ALO: **Chrysheight**; menghilang pascainsiden Ocean Turtle; urutan nama Jepang); santai, licin, nyentrik |
+| Takeru Higa | Higa Takeru | Aku / Kau | Insinyur utama (*Chief Technical Officer*) Rath pengembang Underworld & tubuh mekanis Alice (urutan nama Jepang); santai, cerdas, bergaya insinyur kutu buku |
 
 ## Underworld — Naga & Makhluk
 | Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
@@ -1139,3 +1139,100 @@
 | "Activate!!" | `"<em>Activate!!</em>"` | Perintah bahasa sakral penutup komando Kaisar Cruiga untuk mengaktifkan *minion* tipe fusi (`vol-20/ch-09`) |
 | "Enhance Armament!" | `"<em>Enhance Armament!</em>"` | Perintah aktivasi tahap pertama Seni Pengendalian Senjata Sempurna (`vol-20/ch-09`) |
 | "Connect All Circuits! Open Gate!" | `"<em>Connect All Circuits! Open Gate!</em>"` | Perintah ilmu kegelapan milik Kaisar Cruiga (`vol-20/ch-09`) |
+
+---
+
+# Glosarium Arc Unital Ring (`vol-21+`)
+*(Melengkapi glosarium `vol-01` & Arc Underworld untuk 3 latar: Dunia Nyata, MMO Survival Unital Ring / bawaan ALO–GGO, & Underworld Era HEC 582. Urutan nama Jepang Dunia Nyata: `Marga + Nama Depan`; Barat & Underworld: `Nama Depan + Marga`; avatar/NPC UR sesuai nama gimnya.)*
+
+## Unital Ring — Dunia Nyata: Tokoh, Organisasi, Lokasi, & Peristiwa
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Yukito Narusaka & Aoi Narusaka | Narusaka Yukito & Narusaka Aoi | Ayah dan ibu kandung Kazuto yang meninggal dalam kecelakaan mobil saat Kazuto masih bayi (urutan Jepang) |
+| Midori / Midori Kirigaya | Midori / Kirigaya Midori | Ibu angkat Kazuto sekaligus pemimpin redaksi majalah IT; ketat soal etika pemakaian perangkat di meja makan |
+| Kyouko / Kyouko Yuuki | Kyouko / Yuuki Kyouko | Ibu kandung Asuna; memantau koneksi *full dive* lewat layar admin server rumah namun sudah berdamai dengan Asuna |
+| Nagata | Nagata | Teman sekolah Suguha (mengirim banyak surel & panggilan saat insiden *Unital Ring*) |
+| Dr. Rinko Koujiro | Dr. Koujiro Rinko / Koujiro Rinko | Pimpinan baru Rath menggantikan Kikuoka, peneliti perjuangan hak asasi AI bersama Alice (urutan Jepang) |
+| Shikimi Kamura | Kamura Shikimi | Siswi pindahan baru misterius di Sekolah Penyintas SAO pada akhir `vol-21/ch-09` (rambut hitam panjang sehitam bulu gagak, kulit seputih salju, blazer abu-abu berkerah biru tua; urutan Jepang) |
+| Johnny Black | Johnny Black | Anggota guild pembunuh **Laughing Coffin** & salah satu dalang Insiden Death Gun yang menyuntik Kazuto dengan *succinylcholine* |
+| Gabriel Miller | Gabriel Miller | Komandan tim penyerbu Ocean Turtle & musuh akhir di Underworld (nama Barat) |
+| Yuuki | Yuuki | Pendekar legendaris pewaris *Original Sword Skill* **Mother's Rosario** kepada Asuna yang telah berpulang setengah tahun sebelum `vol-21` |
+| Mutasina *(keputusan register lintas-arc)* | Mutasina | Antagonis arc *Unital Ring* (belum muncul langsung di teks `vol-21`; register terkunci: elegan-dingin & manipulatif, `aku–kalian/kau` atau `saya–Anda` saat mode formal) |
+| Virtual Research Society *(keputusan padanan)* | **Virtual Research Society** / Virtual Research Society | Organisasi riset virtual (tetap bahasa Inggris; mulai aktif pada volume lanjutan) |
+| Ymir | **Ymir** / Ymir | Perusahaan rintisan pengembang & pengelola *ALfheim Online* saat ini (menggantikan RCT Progress; menghapus batas terbang & merilis lantai New Aincrad hingga lantai 50) |
+| RCT Progress | **RCT Progress** / RCT Progress | Mantan anak perusahaan RCT pengelola awal ALO |
+| Ministry of Internal Affairs and Communications' Virtual Division | Divisi Virtual Kementerian Dalam Negeri dan Komunikasi | Instansi tempat Kikuoka menyamar sebagai pegawai negeri |
+| Ground Self-Defense Force / Ground SDF / SDF | Pasukan Bela Diri Darat (JSDF) / Pasukan Bela Diri (SDF) | Kesatuan militer tempat Kikuoka berpangkat Letnan Kolonel; kini mengawasi Ocean Turtle |
+| Department of Defense | Kementerian Pertahanan | Kementerian yang faksi konservatif anti-Rath-nya tersingkir pasca-langkah Kikuoka |
+| returnee school / special school for SAO Survivors | Sekolah Penyintas SAO | Sekolah menengah khusus bagi para penyintas SAO di Nishitokyo (jam pelajaran pertama mulai pukul 09.00) |
+| Dicey Café | **Dicey Café** / Dicey Café | Kafe milik Agil di dunia nyata |
+| MMO Today | **MMO Today** / MMO Today | Situs portal berita gim daring terbesar di Jepang |
+| Laughing Coffin | **Laughing Coffin** / Laughing Coffin | Guild pembunuh *red player* legendaris dari Aincrad |
+| SAO Incident / Ordinal Scale incident / Death Gun incident | **Insiden SAO** / **Insiden Ordinal Scale** / **Insiden Death Gun** | Tiga peristiwa besar dunia nyata–VR terdahulu |
+| Miyasaka / Miyanosaka / Shimo-Takaido / Meidaimae / Kichijoji / Nishitokyo / Roppongi / Wakoshi / Ginza / Saga / Isanuma Park | Miyasaka (Setagaya) / Miyanosaka / Shimo-Takaido / Meidaimae / Kichijoji / Nishitokyo / Roppongi / Wakoshi / Ginza / Saga / Taman Isanuma | Lokasi & stasiun dunia nyata Jepang (rute kereta Asuna: Jalur Setagaya → Jalur Keio → Jalur Inokashira; kantor Rath di Roppongi; Taman Isanuma di Kawagoe) |
+| succinylcholine | *succinylcholine* | Senyawa pelumpuh otot yang disuntikkan Johnny Black kepada Kazuto (cetak miring) |
+
+## Unital Ring — Perangkat Keras & Infrastruktur Teknis
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| AmuSphere | **AmuSphere** / AmuSphere | Perangkat *full dive* VR generasi penerus NerveGear dengan lapisan fitur keamanan pengguna (`<strong>` saat perkenalan) |
+| AVIC (Audiovisual Interactive Communication) probe | **probe AVIC** (*Audiovisual Interactive Communication*) / *probe* AVIC | Kamera komunikasi rakitan sekolah buatan Kazuto untuk berinteraksi dengan Yui di dunia nyata sebelum Augma dirilis |
+| Lightcube Cluster | **Lightcube Cluster** / Lightcube Cluster | Klaster penyimpanan kubus cahaya wadah dunia Underworld di atas Ocean Turtle |
+| The Seed Package / The Seed Nexus | **The Seed Package** / **The Seed Nexus** | Paket pengembangan VRMMO terbuka buatan Kayaba & jejaring lebih dari seratus dunia VRMMO berbasis *The Seed* |
+| Unification | **Unifikasi** | Tahap penyatuan dunia-dunia *The Seed Nexus* yang dibahas dalam `log-07` |
+| converting ring | cincin konversi (*converting ring*) | Pusaran bercorak yang dilewati avatar saat konversi paksa menuju *Unital Ring* |
+| augmented reality / mixed reality | *augmented reality* / *mixed reality* | Teknologi realitas berimbuh & realitas campuran (cetak miring; singkatan `AR` tegak biasa) |
+
+## Unital Ring — Dunia Gim, Bawaan ALO/GGO, & Tokoh Baru
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Unital Ring / UR | **Unital Ring** / UR | Dunia VRMMO *survival* misterius hasil konversi massal *The Seed Nexus* (`UR` tegak biasa seperti `SAO`, `ALO`, `GGO`) |
+| ALfheim Online / ALO / Alfheim | **ALfheim Online** / ALO / Alfheim | Gim VRMMORPG peri penerus SAO (`ALO` tegak biasa; satu hari berdurasi 16 jam) |
+| Gun Gale Online / GGO / Bullet of Bullets | **Gun Gale Online** / GGO / **Bullet of Bullets** | VRMMO bertema tembak-menembak & turnamen utamanya (`GGO` tegak biasa) |
+| Asuka Empire / LunaSca / ApoDe | **Asuka Empire** / **LunaSca** / **ApoDe** | Tiga VRMMO populer lain di *The Seed Nexus* yang ikut terkonversi ke *Unital Ring* |
+| New Aincrad | **New Aincrad** / New Aincrad | Kastel layang Aincrad yang di-porting ke langit Alfheim (terbuka hingga lantai 50); runtuh menghantam daratan UR hingga lantai 1–25 hancur total |
+| Alne / Yggdrasil City / Jotunheim / Lindarth / Algade / Asgard / Vanaheim | **Alne** / **Yggdrasil City** / **Jotunheim** / **Lindarth** / **Algade** / **Asgard** / **Vanaheim** | Ibu kota/wilayah ALO & kota lantai 48/50 New Aincrad (beserta **Dewa-Dewa Sesat Jotunheim**, *Aesir*, & *Vanir*) |
+| Cypress Log Cabin | **Kabin Kayu Sipres** / kabin kayu | Rumah kayu lantai 22 New Aincrad milik Kirito & Asuna yang jatuh terpisah di hutan UR (HP awal pascajatuh `4.713/12.500`) |
+| spriggan / cait sith / leprechaun / salamander / imp | *spriggan* / *cait sith* / *leprechaun* / *salamander* / *imp* | Ras peri ALO (cetak miring, melengkapi *undine*, *sylph*, & *gnome* yang sudah ada) |
+| navigation pixie / dragoon / Berserk Healer / Speedaholic | *navigation pixie* / *dragoon* / **Berserk Healer** / **Speedaholic** | Peran lama Yui di ALO, kelas penunggang naga incaran Alice, julukan Asuna, & julukan Leafa |
+| Ancient weapon / Original Sword Skill / Mother's Rosario | senjata *Ancient* / *Original Sword Skill* / **Mother's Rosario** | Senjata langka kelas *Ancient* dari Jotunheim & *sword skill* orisinal warisan Yuuki milik Asuna |
+| Spellwords / "Ek skapa ljós!" | *Spellwords* / `"<em>Ek skapa ljós!</em>"` | Mantra sihir ALO (bahasa Nordik tetap miring dalam tanda kutip; `spell` di ALO/UR diterjemahkan **sihir**) |
+| Dual Blades / The Gleameyes | **Dual Blades** / **The Gleameyes** | *Skill* pedang ganda legendaris Kirito & bos lantai 74 Aincrad (disebut kilas balik `vol-21/ch-08`) |
+| Bashin / Bashin tribe | **Suku Bashin** / suku Bashin | Suku NPC nomaden berkulit cokelat keabu-abuan bertenda mirip *ger* Mongolia di dataran tinggi utara; berbahasa `א` (filter bahasa Jepang bawaan *The Seed*) |
+| Tajil | Tajil | Prajurit tombak pemimpin regu pengintai suku Bashin (berbahasa `א`); ramah setelah kesalahpahaman diurai Yui |
+| Yzelma | Yzelma | Pemimpin wanita bertubuh raksasa penuh cat perang di perkemahan suku Bashin (lebih tinggi daripada Agil); menguji Silica membelah kayu |
+| Fel / Fel girl | kaum **Fel** / gadis **Fel** | Nama etnis/kaum dalam latar UR yang disangkakan suku Bashin sebagai asal Silica dkk. |
+| Bolan | Bolan | Pemimpin kelompok 8 pemain eks-ALO berzirah kulit & *longsword* baja; dingin, pragmatis, menganggap UR perlombaan demi *"segalanya"* (`aku–kau/kalian`) |
+| Mocri | Mocri | Anggota kelompok Bolan bertubuh pendek berponi panjang pengguna belati; licik, bermuka dua, menikam Kirito saat berjabat tangan; mengutip ajaran `"Sensei"` (`aku–kau`) |
+| Tetsuriki | Tetsuriki | Anggota kelompok Bolan bertubuh besar berzirah sisik & palu perang dua tangan (dipanggil `"pak tua"` oleh Mocri) |
+| Ten, Garth, Doarn, Meito, Chap | Ten, Garth, Doarn, Meito, Chap | Lima anggota lain kelompok Bolan |
+| "Sensei" | `"Sensei"` | Sosok mentor misterius yang ajaran bertarungnya dikutip Mocri di `vol-21/ch-08` |
+
+## Unital Ring — Mekanik *Survival*, UI, *Skill*, *Ability*, Monster, & Material
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| MP / TP (Thirst Points) / SP (Stamina Points) | MP / TP (*Thirst Points* / poin dahaga) / SP (*Stamina Points* / poin stamina) | Singkatan bilah status ditulis tegak biasa tanpa `<em>` (selaras dengan `HP`, `EXP`); *Hunger*/*Thirst* → rasa lapar/haus |
+| crafting | *crafting* / kerajinan | `*crafting*` untuk aktivitas mekanik gim, `kerajinan` untuk prosa umum |
+| Voice of the System / mysterious voice | **Suara Sistem** / "suara misterius" | Di `vol-21` ikuti teks sumber (`suara misterius` yang mengumumkan *"semuanya akan diberikan"*); gunakan **Suara Sistem** saat istilah resmi *Voice of the System* muncul |
+| ring menu / Tips / Equip Weight / Carry Weight / grace period | *ring menu* (menu cincin) / *Tips* / *Equip Weight* (beban perlengkapan) / *Carry Weight* (beban bawaan) / masa tenggang (*grace period*) | Antarmuka & sistem dasar UR (masa tenggang 4 jam dari 17.05 hingga 21.05; penghitung waktu bertahan hidup `0000:01:03:24`) |
+| ghost-display mode / construction mode / pinch controls / rotating log-outs | mode bayangan (*ghost-display mode*) / mode konstruksi / kendali cubit (*pinch controls*) / *log out* bergilir | Mekanik pembangunan struktur & *log out* saat avatar tetap tertinggal di dunia |
+| BRAWN / TOUGHNESS / SAGACITY / SWIFTNESS | `"BRAWN"` / `"TOUGHNESS"` / `"SAGACITY"` / `"SWIFTNESS"` | Empat cabang utama pohon *ability* berbentuk salib (`"BONE BREAKER"`, `"STOUT"`, `"PERSEVERANCE"`, `"ANTIVENOM"`; *ability points*, *re-spec*) |
+| Stoneworking / Weaving / Woodworking / Physique / Beginner Carpentry / Dismantling / Smelting / Metal-Casting / Pottery / Magic / Short Sword / Mace / Beast-Taming | **Stoneworking** / **Weaving** / **Woodworking** / **Physique** / **Beginner Carpentry** / **Dismantling** / **Smelting** / **Metal-Casting** / **Pottery** / **Magic** / **Short Sword** / **Mace** / **Beast-Taming** | *Skill* kerajinan, fisik, & tempur di UR/ALO (`<strong>` hanya saat perkenalan pertama per bab; *Carry Limit Expansion* dipetakan ke **Weight Limit Expansion**) |
+| Savage Fulcrum | **Savage Fulcrum** | *Sword skill* pedang satu tangan 3-serangan (tebasan horizontal → merobek ke atas → tusukan eksplosif) milik Kirito |
+| Thornspike Cave Bear | **Thornspike Cave Bear** | Monster beruang gua raksasa berpola bulu petir putih di dada yang menembakkan ratusan duri logam (di dunia cerita kursornya berbahasa Jepang) |
+| Long-billed Giant Agamid / Aga | **Long-billed Giant Agamid** / Aga | Monster reptil berkaki dua mirip platipus-dinosaurus berparuh bebek bertaring yang dijinakkan Asuna dengan daging beruang & tali rumput, lalu diberi nama **Aga** |
+| Blárkveld / Excalibur / Cloak of Harald | **Blárkveld** / **Excalibur** / **Cloak of Harald** | Pedang satu tangan tempaan Lisbeth, pedang suci dari Jotunheim, & mantel zirah utama Kirito bawaan ALO |
+| Lysavindr / Issreidr | **Lysavindr** / **Issreidr** | Katana panjang *bastard sword* senjata *Ancient* milik Leafa & belati *Ancient* dari Jotunheim milik Silica |
+| favillite / viridacutite / ubiquigrass / whithergrass / spiral pine | *favillite* / *viridacutite* / *ubiquigrass* / *whithergrass* / pinus spiral (*spiral pine*) | Material alam khas UR; nama *item* kerajinan umum diterjemahkan alami di prosa (`pisau <em>viridacutite</em> kasar`, `tali <em>ubiquigrass</em> kasar`, `batang pinus spiral gergajian`), label properti rapi |
+| Stone Furnace / casting table / bisque-firing kiln / linseed oil | tungku batu (**Stone Furnace**) / meja tuang (*casting table*) / tanur pembakaran (*bisque-firing kiln*) / minyak biji rami | Perkakas & bahan *crafting* perbaikan kabin kayu |
+| shirodatsu / niimoji / nutria / tanuki | *shirodatsu* / *niimoji* / *nutria* / *tanuki* | Nama daerah Jepang untuk batang talas kering (*taro stalk*) yang dibandingkan Lisbeth–Silica, serta hewan asing (cetak miring) |
+
+## Unital Ring — Underworld Era HEC 582
+*(Mengikuti ketat Kaidah Bahasa Sakral vs. Bahasa Umum Underworld yang sudah terkunci.)*
+| Bahasa Inggris | Format Terjemahan Indonesia | Catatan |
+| :--- | :--- | :--- |
+| Star King & Star Queen | **Raja Bintang** & **Ratu Bintang** | Bahasa Umum Underworld (gelar legendaris Kirito & Asuna yang dikisahkan wafat 30 tahun sebelum 582 HEC) |
+| Integrity Pilot | **Integrity Pilot** | Bahasa Sakral (tetap Inggris, selaras dengan **Integrity Knight**); penerbang *dragoncraft* era 582 HEC |
+| Laurannei & Stica | Laurannei & Stica | Dua Integrity Pilot muda yang menolong Kirito, Asuna, & Alice di ruang angkasa saat kunjungan 18 Agustus (urutan nama Underworld `Nama Depan + Marga`; marga belum disebut di `vol-21`) |
+| Amayori & Takiguri | **Amayori** & **Takiguri** | Naga terbang milik Alice dan saudara seinduknya yang dikembalikan ke wujud telur sebelum pertempuran melawan Gabriel Miller |
+| Zakkaria | **Zakkaria** / Zakkaria | Kota agraris di Underworld yang disebut berdampingan dengan Desa Rulid (`vol-21/ch-07`) |

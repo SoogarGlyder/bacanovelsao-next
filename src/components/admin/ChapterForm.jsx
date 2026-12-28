@@ -2,6 +2,7 @@
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import RichContentRenderer from '@/components/RichContentRenderer';
+import CloudinaryUploadButton from '@/components/admin/CloudinaryUploadButton';
 import { sanitizeContent } from '@/lib/sanitizeContent';
 import { slugify } from '@/utils/slugify';
 
@@ -15,7 +16,15 @@ const initialChapterState = {
 
 const DINKUS_SNIPPET = '<div class="dinkus">* * *</div>';
 const IMAGE_CENTER_SNIPPET =
-  '<div class="chapter-image-center"><img src="https://i.postimg.cc/URL-GAMBAR.webp" alt="Ilustrasi Chapter" /></div>';
+  '<div class="chapter-image-center"><img src="https://res.cloudinary.com/URL-GAMBAR.webp" alt="Ilustrasi Chapter" /></div>';
+
+function escapeHtmlAttr(value) {
+  return String(value || '')
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
 
 function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
   const [formData, setFormData] = useState(initialChapterState);
@@ -26,9 +35,17 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
   const [editorTab, setEditorTab] = useState('edit');
   const [isSlugManual, setIsSlugManual] = useState(false);
   const [isNumberManual, setIsNumberManual] = useState(false);
+  const [uploadError, setUploadError] = useState(null);
+  const [uploadNotice, setUploadNotice] = useState(null);
 
   const textareaRef = useRef(null);
+  const selectionRef = useRef(null);
   const isEditing = !!chapterToEdit;
+
+  const selectedNovelSlug = useMemo(() => {
+    const matched = novelOptions.find((item) => item._id === formData.novel);
+    return matched?.novel_slug || '';
+  }, [novelOptions, formData.novel]);
 
   useEffect(() => {
     let active = true;
@@ -161,13 +178,28 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const insertSnippet = (snippet) => {
+  const captureCursorPosition = () => {
+    const textarea = textareaRef.current;
+    if (textarea && typeof textarea.selectionStart === 'number') {
+      selectionRef.current = {
+        start: textarea.selectionStart,
+        end: textarea.selectionEnd,
+      };
+    }
+  };
+
+  const insertSnippet = (snippet, savedSelection = null) => {
     const textarea = textareaRef.current;
     const current = formData.content || '';
+    const selection =
+      savedSelection ||
+      (textarea && typeof textarea.selectionStart === 'number'
+        ? { start: textarea.selectionStart, end: textarea.selectionEnd }
+        : selectionRef.current);
 
-    if (textarea && typeof textarea.selectionStart === 'number') {
-      const start = textarea.selectionStart;
-      const end = textarea.selectionEnd;
+    if (selection && typeof selection.start === 'number') {
+      const start = Math.min(selection.start, current.length);
+      const end = Math.min(selection.end ?? start, current.length);
       const before = current.slice(0, start);
       const after = current.slice(end);
       const needsLeadingNewline = before.length > 0 && !before.endsWith('\n');
@@ -176,13 +208,16 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
         needsTrailingNewline ? '\n' : ''
       }`;
       const nextValue = `${before}${inserted}${after}`;
+      const cursorPos = start + inserted.length;
 
+      selectionRef.current = { start: cursorPos, end: cursorPos };
       setFormData((prev) => ({ ...prev, content: nextValue }));
 
       requestAnimationFrame(() => {
-        textarea.focus();
-        const cursorPos = start + inserted.length;
-        textarea.setSelectionRange(cursorPos, cursorPos);
+        if (textarea) {
+          textarea.focus();
+          textarea.setSelectionRange(cursorPos, cursorPos);
+        }
       });
       return;
     }
@@ -192,6 +227,16 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
       ...prev,
       content: `${current}${prefix}${snippet}\n`,
     }));
+  };
+
+  const handleChapterImageUploaded = (uploaded) => {
+    const altText = escapeHtmlAttr(
+      formData.title ? `Ilustrasi ${formData.title}` : 'Ilustrasi Chapter'
+    );
+    const snippet = `<div class="chapter-image-center"><img src="${uploaded.url}" alt="${altText}" /></div>`;
+    insertSnippet(snippet, selectionRef.current);
+    setUploadError(null);
+    setUploadNotice('Gambar berhasil diunggah ke Cloudinary dan disisipkan di posisi kursor.');
   };
 
   const handleCancel = () => {
@@ -353,7 +398,19 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
             {editorTab === 'edit' ? (
               <>
                 <div className={styles.snippetBar}>
-                  <span className={styles.snippetLabel}>Sisip cepat:</span>
+                  <span className={styles.snippetLabel}>Sisip di kursor:</span>
+                  <CloudinaryUploadButton
+                    category="chapters"
+                    novelSlug={selectedNovelSlug}
+                    label="+ Upload Gambar (Cloudinary)"
+                    className={styles.snippetBtnPrimary}
+                    onBeforeSelect={captureCursorPosition}
+                    onUploaded={handleChapterImageUploaded}
+                    onError={(msg) => {
+                      setUploadNotice(null);
+                      setUploadError(msg);
+                    }}
+                  />
                   <button
                     type="button"
                     className={styles.snippetBtn}
@@ -366,9 +423,16 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
                     className={styles.snippetBtn}
                     onClick={() => insertSnippet(IMAGE_CENTER_SNIPPET)}
                   >
-                    + Gambar Center
+                    + Gambar Manual
                   </button>
                 </div>
+
+                {uploadError && (
+                  <div className={styles.uploadErrorInline}>{uploadError}</div>
+                )}
+                {uploadNotice && (
+                  <div className={styles.uploadNoticeInline}>{uploadNotice}</div>
+                )}
 
                 <textarea
                   ref={textareaRef}
@@ -377,8 +441,12 @@ function ChapterForm({ chapterToEdit, onSaveSuccess, onCancelEdit, styles }) {
                   rows={16}
                   value={formData.content}
                   onChange={handleChange}
+                  onSelect={captureCursorPosition}
+                  onClick={captureCursorPosition}
+                  onKeyUp={captureCursorPosition}
+                  onBlur={captureCursorPosition}
                   className={styles.htmlTextarea}
-                  placeholder="Tempel atau tulis kode HTML chapter di sini..."
+                  placeholder="Tempel atau tulis kode HTML chapter di sini. Letakkan kursor di antara paragraf lalu klik '+ Upload Gambar (Cloudinary)'..."
                   spellCheck="false"
                   data-gramm="false"
                   data-gramm_editor="false"

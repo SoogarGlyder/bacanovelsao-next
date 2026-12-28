@@ -6,6 +6,7 @@ export const DEFAULT_COVER_PLACEHOLDER = '/images/placeholder-cover.svg';
 
 // Must stay in sync with `images.remotePatterns` in next.config.mjs
 export const ALLOWED_IMAGE_HOSTS = [
+  'res.cloudinary.com',
   'i.postimg.cc',
   'i.imgur.com',
 ];

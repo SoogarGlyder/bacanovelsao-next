@@ -14,14 +14,14 @@ export const WIKI_DATA = {
       'Star King',
     ],
     images: [
-      { label: 'SAO', url: '/images/wiki/kirito-sao.svg' },
-      { label: 'ALO #1', url: '/images/wiki/kirito-alo-old.svg' },
-      { label: 'ALO #2', url: '/images/wiki/kirito-alo-new.svg' },
-      { label: 'GGO', url: '/images/wiki/kirito-ggo.svg' },
-      { label: 'PA #1', url: '/images/wiki/kirito-pa.svg' },
-      { label: 'PA #2', url: '/images/wiki/kirito-pa-valet.svg' },
-      { label: 'PA #3', url: '/images/wiki/kirito-pa-elite.svg' },
-      { label: 'PA #4', url: '/images/wiki/kirito-pa-offline.svg' },
+      { label: 'SAO', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455324/linkstart/wiki/kirito-sao.webp' },
+      { label: 'ALO #1', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455324/linkstart/wiki/kirito-alo-old.webp' },
+      { label: 'ALO #2', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455325/linkstart/wiki/kirito-alo-new.webp' },
+      { label: 'GGO', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455326/linkstart/wiki/kirito-ggo.webp' },
+      { label: 'PA #1', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455327/linkstart/wiki/kirito-pa.webp' },
+      { label: 'PA #2', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455328/linkstart/wiki/kirito-pa-valet.webp' },
+      { label: 'PA #3', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455329/linkstart/wiki/kirito-pa-elite.webp' },
+      { label: 'PA #4', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455330/linkstart/wiki/kirito-pa-offline.webp' },
     ],
     info: [
       { label: 'Nama (Jepang)', value: '桐ヶ谷 和人\n鳴坂 和人 (Nama Lahir)' },
@@ -64,10 +64,10 @@ export const WIKI_DATA = {
       'Stacia',
     ],
     images: [
-      { label: 'SAO', url: '/images/wiki/asuna-sao.svg' },
-      { label: 'ALO #1', url: '/images/wiki/asuna-alo-old.svg' },
-      { label: 'ALO #2', url: '/images/wiki/asuna-alo-new.svg' },
-      { label: 'PA', url: '/images/wiki/asuna-pa.svg' },
+      { label: 'SAO', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455330/linkstart/wiki/asuna-sao.webp' },
+      { label: 'ALO #1', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455331/linkstart/wiki/asuna-alo-old.webp' },
+      { label: 'ALO #2', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455332/linkstart/wiki/asuna-alo-new.webp' },
+      { label: 'PA', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455333/linkstart/wiki/asuna-pa.webp' },
     ],
     info: [
       { label: 'Name (Jap)', value: '結城 明日奈 (Yuuki Asuna)' },
@@ -103,7 +103,7 @@ export const WIKI_DATA = {
       'KoB',
     ],
     images: [
-      { label: 'Lambang Guild', url: '/images/wiki/kob.svg' },
+      { label: 'Lambang Guild', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455334/linkstart/wiki/kob.webp' },
     ],
     description: 'Guild pemelopor yang memimpin garis depan penaklukan Aincrad. Memiliki seragam khas berwarna Merah-Putih. Dipimpin oleh Heathcliff yang misterius.',
     stats: [
@@ -128,7 +128,7 @@ export const WIKI_DATA = {
       'An Incarnating Radius',
     ],
     images: [
-      { label: 'Floating Castle', url: '/images/wiki/aincrad.svg' },
+      { label: 'Floating Castle', url: 'https://res.cloudinary.com/zx83uw8z/image/upload/f_auto,q_auto/v1798455334/linkstart/wiki/aincrad.webp' },
     ],
     description: 'Kastil terapung raksasa yang terbuat dari besi dan batu, melayang di langit tanpa batas. Terdiri dari 100 lantai yang masing-masing memiliki kota, hutan, dan dungeon.',
     stats: [
