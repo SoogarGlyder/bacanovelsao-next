@@ -35,6 +35,7 @@ function createInitialArticleState() {
     affiliate_title: '',
     affiliate_link: '',
     affiliate_image: '',
+    isPublished: true,
   };
 }
 
@@ -54,10 +55,24 @@ export default function ArticleForm({
 
   const contentTextareaRef = useRef(null);
   const selectionRef = useRef(null);
+  const prevArticleToEditRef = useRef(null);
   const isEditing = !!articleToEdit;
 
   useEffect(() => {
     if (articleToEdit) {
+      if (
+        articleToEdit._statusOnlySync &&
+        prevArticleToEditRef.current &&
+        prevArticleToEditRef.current._id === articleToEdit._id
+      ) {
+        setFormData((prev) => ({
+          ...prev,
+          isPublished: articleToEdit.isPublished !== false,
+        }));
+        prevArticleToEditRef.current = articleToEdit;
+        return;
+      }
+
       setFormData({
         title: articleToEdit.title || '',
         slug: articleToEdit.slug || '',
@@ -73,14 +88,17 @@ export default function ArticleForm({
         affiliate_title: articleToEdit.affiliate_title || '',
         affiliate_link: articleToEdit.affiliate_link || '',
         affiliate_image: articleToEdit.affiliate_image || '',
+        isPublished: articleToEdit.isPublished !== false,
       });
       setIsSlugManual(true);
       setEditorTab('edit');
       setMessage(null);
+      prevArticleToEditRef.current = articleToEdit;
     } else {
       setFormData(createInitialArticleState());
       setIsSlugManual(false);
       setEditorTab('edit');
+      prevArticleToEditRef.current = null;
     }
   }, [articleToEdit]);
 
@@ -181,6 +199,7 @@ export default function ArticleForm({
 
     const payload = {
       ...formData,
+      isPublished: formData.isPublished !== false,
       slug: slugify(formData.slug || formData.title),
       tags: formData.tags
         .split(',')
@@ -533,13 +552,61 @@ export default function ArticleForm({
           </div>
         </div>
 
+        <div className={styles.publishControlBox}>
+          <div className={styles.publishControlInfo}>
+            <div className={styles.publishControlHeader}>
+              <span className={styles.publishControlTitle}>
+                Status Tayang Artikel
+              </span>
+              <span
+                className={`${styles.statusBadge} ${
+                  formData.isPublished
+                    ? styles.statusBadgePublished
+                    : styles.statusBadgeDraft
+                }`}
+              >
+                {formData.isPublished ? 'Tayang (ON)' : 'Nonaktif / Draf (OFF)'}
+              </span>
+            </div>
+            <p className={styles.publishControlDesc}>
+              {formData.isPublished
+                ? 'Artikel langsung tampil di halaman /blog, artikel terkait, dan sitemap.xml.'
+                : 'Artikel disimpan sebagai draf tersembunyi (pengunjung & Googlebot menerima 404).'}
+            </p>
+          </div>
+          <div className={styles.publishControlAction}>
+            <button
+              id="article-is-published"
+              type="button"
+              role="switch"
+              aria-checked={formData.isPublished}
+              aria-label="Status tayang artikel"
+              onClick={() =>
+                setFormData((prev) => ({
+                  ...prev,
+                  isPublished: !prev.isPublished,
+                }))
+              }
+              className={`${styles.toggleSwitchBtn} ${
+                formData.isPublished
+                  ? styles.toggleSwitchBtnOn
+                  : styles.toggleSwitchBtnOff
+              }`}
+            >
+              <span className={styles.toggleSwitchThumb} />
+            </button>
+          </div>
+        </div>
+
         <div className={styles.formActions}>
           <button type="submit" disabled={loading} className={styles.btnPrimary}>
             {loading
               ? 'Menyimpan...'
               : isEditing
                 ? 'Update Artikel'
-                : 'Publish Artikel'}
+                : formData.isPublished
+                  ? 'Publish Artikel'
+                  : 'Simpan sebagai Draf (OFF)'}
           </button>
           {isEditing && (
             <button

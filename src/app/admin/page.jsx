@@ -95,6 +95,14 @@ export default function AdminDashboard() {
     scrollToElement('edit-article-form');
   };
 
+  const handleArticleStatusChange = (articleId, nextIsPublished) => {
+    setArticleToEdit((prev) =>
+      prev && prev._id === articleId
+        ? { ...prev, isPublished: nextIsPublished, _statusOnlySync: true }
+        : prev
+    );
+  };
+
   return (
     <div className={styles.adminContainer}>
       <header className={styles.adminHeader}>
@@ -218,6 +226,7 @@ export default function AdminDashboard() {
             </h2>
             <ArticleListAdmin
               onEditArticle={handleEditArticle}
+              onArticleStatusChange={handleArticleStatusChange}
               refreshToggle={refreshCounter}
               styles={styles}
             />

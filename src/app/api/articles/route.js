@@ -9,6 +9,31 @@ import {
 
 export const dynamic = 'force-dynamic';
 
+function isLocalAdminAllowed() {
+  return process.env.ADMIN_ENABLED === 'true' && !process.env.VERCEL;
+}
+
+function normalizeStatusParam(rawStatus) {
+  if (rawStatus === 'published' || rawStatus === 'draft' || rawStatus === 'all') {
+    return rawStatus;
+  }
+  return 'all';
+}
+
+function revalidateArticleCaches(...slugs) {
+  revalidateTag('articles', { expire: 0 });
+  revalidatePath('/');
+  revalidatePath('/blog');
+
+  const uniqueSlugs = new Set(slugs.filter(Boolean));
+  for (const slug of uniqueSlugs) {
+    revalidatePath(`/blog/${slug}`);
+  }
+
+  revalidatePath('/blog/[slug]', 'page');
+  revalidatePath('/sitemap.xml');
+}
+
 export async function POST(request) {
   try {
     const body = await request.json();
@@ -22,15 +47,9 @@ export async function POST(request) {
 
     const newArticle = await createArticle(body);
 
-    revalidateTag('articles', { expire: 0 });
-    revalidatePath('/blog');
-    if (newArticle.slug) {
-      revalidatePath(`/blog/${newArticle.slug}`);
-    }
-    revalidatePath('/blog/[slug]', 'page');
-    revalidatePath('/sitemap.xml');
+    revalidateArticleCaches(newArticle.slug);
 
-    if (newArticle.slug) {
+    if (newArticle.slug && newArticle.isPublished !== false) {
       await pingIndexNow(`/blog/${newArticle.slug}`);
     }
 
@@ -59,10 +78,26 @@ export async function POST(request) {
 export async function GET(request) {
   try {
     const { searchParams } = new URL(request.url);
+    const isAdminScope = searchParams.get('scope') === 'admin';
+
+    if (isAdminScope && !isLocalAdminAllowed()) {
+      return NextResponse.json(
+        {
+          success: false,
+          error: 'Admin access is disabled outside local environment',
+        },
+        { status: 403 }
+      );
+    }
+
     const search =
       searchParams.get('search') || searchParams.get('q') || undefined;
     const pageParam = searchParams.get('page');
     const limitParam = searchParams.get('limit');
+    const publishedOnly = !isAdminScope;
+    const status = isAdminScope
+      ? normalizeStatusParam(searchParams.get('status'))
+      : undefined;
 
     if (pageParam || limitParam) {
       const result = await getArticlesPaginated({
@@ -70,24 +105,38 @@ export async function GET(request) {
         page: pageParam || 1,
         limit: limitParam || 15,
         includeContent: false,
+        publishedOnly,
+        status,
+        includeStatusCounts: isAdminScope,
       });
+
+      const meta = {
+        total: result.total,
+        page: result.page,
+        limit: result.limit,
+        totalPages: result.totalPages,
+      };
+
+      if (result.counts) {
+        meta.counts = result.counts;
+      }
 
       return NextResponse.json(
         {
           success: true,
           data: result.items,
-          meta: {
-            total: result.total,
-            page: result.page,
-            limit: result.limit,
-            totalPages: result.totalPages,
-          },
+          meta,
         },
         { status: 200 }
       );
     }
 
-    const articles = await getArticles({ search, includeContent: false });
+    const articles = await getArticles({
+      search,
+      includeContent: false,
+      publishedOnly,
+      status,
+    });
 
     return NextResponse.json(
       {

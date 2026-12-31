@@ -7,6 +7,8 @@ import { WIKI_DATA } from '@/data/wikiData';
 // ⚠️ UBAH INI: Tambahkan www
 const BASE_URL = 'https://www.linkstart.id';
 
+export const revalidate = 3600;
+
 export default async function sitemap() {
   await dbConnect();
 
@@ -25,7 +27,7 @@ export default async function sitemap() {
       .limit(5000)
       .lean(),
 
-    Article.find({})
+    Article.find({ isPublished: { $ne: false } })
       .select('slug updatedAt createdAt')
       .sort({ createdAt: -1 })
       .lean()

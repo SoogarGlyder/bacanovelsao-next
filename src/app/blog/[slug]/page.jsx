@@ -16,7 +16,9 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const article = await getArticleBySlug(slug);
 
-  if (!article) return { title: `Artikel Tidak Ditemukan | ${SITE_NAME}` };
+  if (!article || article.isPublished === false) {
+    notFound();
+  }
 
   const ogImage = article.image || DEFAULT_OG_IMAGE;
 
@@ -62,7 +64,7 @@ export default async function ArticleDetailPage({ params }) {
     getRelatedArticles(slug, 3),
   ]);
 
-  if (!article) return notFound();
+  if (!article || article.isPublished === false) return notFound();
 
   const sanitizedContent = sanitizeContent(article.content || '');
   const headings = extractHeadings(sanitizedContent, { isSanitized: true });

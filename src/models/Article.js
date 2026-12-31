@@ -10,6 +10,7 @@ const ArticleSchema = new mongoose.Schema({
   tags: { type: [String], default: [] }, 
   excerpt: { type: String, required: true },
   content: { type: String, required: true },
+  isPublished: { type: Boolean, default: true },
   views: { type: Number, default: 0 },
   affiliate_title: { type: String, default: '' },
   affiliate_link: { type: String, default: '' },
